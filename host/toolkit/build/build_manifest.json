@@ -1,0 +1,184 @@
+{
+ "scope": "OFFLINE_STATIC_AND_CROSS_COMPILE_ONLY_NO_DEVICE_IO",
+ "generated_by": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\tools\\build_port_so_full.py",
+ "target": "ILCE-7RM4A FW 1.11",
+ "zig": {
+  "path": "analysis\\a9_astra_port_20261120\\toolchain\\zig-x86_64-windows-0.14.1\\zig.exe",
+  "version": "0.14.1"
+ },
+ "sysroot_libs": [
+  {
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libc-2.11.2.so",
+   "sha256": "bc93700df79ac8f67356e4dbf5ab5c4c656865455e18ef2860acc178f5186bc2",
+   "bytes": 984292
+  },
+  {
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libdl-2.11.2.so",
+   "sha256": "95fe18dcdd946a26b3b3b80f67386ed9b46349115b53c6ef2a23a1b433f61eca",
+   "bytes": 13976
+  },
+  {
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libpthread-2.11.2.so",
+   "sha256": "c70038f68c104b4b9b26fb623db08be4dce7725bb597f9706bed185b3f257f21",
+   "bytes": 67996
+  }
+ ],
+ "ko_blob_header_sha256": "e5d970e9154d26e1a7aac4fd65abd68c6a6c39069bd6c3abd9757b04e90a87d7",
+ "flags": "no A7R4A_PORT define; full modules enabled; -fvisibility=hidden -Wl,-z,now -Wl,-Bsymbolic",
+ "builds": {
+  "stage1": {
+   "sha256": "49b23c0d6ea507908004bbd2d7649dcfa358e11a69d258cc5f76d067c3bca61c",
+   "bytes": 187444,
+   "e_type": 3,
+   "e_machine": 40,
+   "e_flags": "0x05000200",
+   "eabi_version": 5,
+   "needed": [
+    "libc.so.6",
+    "libdl.so.2",
+    "libpthread.so.0"
+   ],
+   "relcount": 0,
+   "relacount": 0,
+   "textrel": false,
+   "init_array": true,
+   "exports_count": 0,
+   "exports": [],
+   "undef_strong": [],
+   "undef_strong_missing_in_sysroot": [],
+   "undef_weak": [
+    "a7r4_fbr_main_tick",
+    "pthread_create"
+   ],
+   "checks": {
+    "elf32": true,
+    "et_dyn": true,
+    "arm": true,
+    "eabi5": true,
+    "soft_float": true,
+    "no_relcount": true,
+    "no_textrel": true,
+    "needed_known_sonames": true,
+    "needed_libc": true,
+    "needed_libpthread": true,
+    "strong_undef_resolved": true,
+    "constructor_init_array": true
+   },
+   "ok": true,
+   "libs": [
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libc-2.11.2.so",
+     "sha256": "bc93700df79ac8f67356e4dbf5ab5c4c656865455e18ef2860acc178f5186bc2",
+     "bytes": 984292
+    },
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libdl-2.11.2.so",
+     "sha256": "95fe18dcdd946a26b3b3b80f67386ed9b46349115b53c6ef2a23a1b433f61eca",
+     "bytes": 13976
+    },
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libpthread-2.11.2.so",
+     "sha256": "c70038f68c104b4b9b26fb623db08be4dce7725bb597f9706bed185b3f257f21",
+     "bytes": 67996
+    }
+   ],
+   "relcount_fixed": 1,
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\port\\build\\addon_a7r4a_stage1.so",
+   "sources": [
+    "port\\src\\core\\a7r3_sys.c",
+    "port\\src\\core\\a7r3_input.c",
+    "port\\src\\modules\\a7r3_shutter_sfx.c",
+    "port\\src\\entries\\a7r4_stage1.c"
+   ],
+   "fail_closed_markers": {
+    "A7R4A_KMOD_DISABLED": 0,
+    "A7R4A_LUT_DISABLED": 0,
+    "A7R4A_DUAL_HUD_DISABLED": 0,
+    "A7R4A_FBPROBE_DISABLED": 0,
+    "A7R4A_PORT": 0
+   }
+  },
+  "stage2": {
+   "sha256": "21dc4e15e3cb6db760df2e18ce266aecd4bec1c81898fa1f2d7d117fcad303b0",
+   "bytes": 711268,
+   "e_type": 3,
+   "e_machine": 40,
+   "e_flags": "0x05000200",
+   "eabi_version": 5,
+   "needed": [
+    "libc.so.6",
+    "libdl.so.2",
+    "libpthread.so.0"
+   ],
+   "relcount": 0,
+   "relacount": 0,
+   "textrel": false,
+   "init_array": true,
+   "exports_count": 0,
+   "exports": [],
+   "undef_strong": [],
+   "undef_strong_missing_in_sysroot": [],
+   "undef_weak": [
+    "pthread_create"
+   ],
+   "checks": {
+    "elf32": true,
+    "et_dyn": true,
+    "arm": true,
+    "eabi5": true,
+    "soft_float": true,
+    "no_relcount": true,
+    "no_textrel": true,
+    "needed_known_sonames": true,
+    "needed_libc": true,
+    "needed_libpthread": true,
+    "strong_undef_resolved": true,
+    "constructor_init_array": true
+   },
+   "ok": true,
+   "libs": [
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libc-2.11.2.so",
+     "sha256": "bc93700df79ac8f67356e4dbf5ab5c4c656865455e18ef2860acc178f5186bc2",
+     "bytes": 984292
+    },
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libdl-2.11.2.so",
+     "sha256": "95fe18dcdd946a26b3b3b80f67386ed9b46349115b53c6ef2a23a1b433f61eca",
+     "bytes": 13976
+    },
+    {
+     "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\rootfs\\lib\\libpthread-2.11.2.so",
+     "sha256": "c70038f68c104b4b9b26fb623db08be4dce7725bb597f9706bed185b3f257f21",
+     "bytes": 67996
+    }
+   ],
+   "relcount_fixed": 1,
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\port\\build\\addon_a7r4a_stage2.so",
+   "sources": [
+    "port\\src\\core\\a7r3_sys.c",
+    "port\\src\\core\\a7r3_input.c",
+    "port\\src\\modules\\a7r3_shutter_sfx.c",
+    "port\\src\\modules\\a7r3_native_tab7.c",
+    "port\\src\\modules\\a7r3_frame_mask.c",
+    "port\\src\\modules\\a7r3_gesture.c",
+    "port\\src\\modules\\a7r3_menu_touch.c",
+    "port\\src\\modules\\a7r4_dual_hud.c",
+    "port\\src\\modules\\a7r4_pbctx.c",
+    "port\\src\\modules\\a7r4_fb.c",
+    "port\\src\\modules\\a7r4_pb_focus.c",
+    "port\\src\\modules\\a7r4_lut.c",
+    "port\\src\\modules\\a7r4_focus_bracket.c",
+    "port\\src\\modules\\a7r4_kmod.c",
+    "port\\src\\entries\\a7r4_stage2.c"
+   ],
+   "fail_closed_markers": {
+    "A7R4A_KMOD_DISABLED": 0,
+    "A7R4A_LUT_DISABLED": 0,
+    "A7R4A_DUAL_HUD_DISABLED": 0,
+    "A7R4A_FBPROBE_DISABLED": 0,
+    "A7R4A_PORT": 0
+   }
+  }
+ }
+}

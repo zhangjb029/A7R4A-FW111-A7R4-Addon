@@ -1,0 +1,2767 @@
+{
+ "scope": "OFFLINE_STATIC_ONLY_NO_DEVICE_IO",
+ "target": "ILCE-7RM4A FW 1.11",
+ "generated_by": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\tools\\port_sources_full.py",
+ "offsets_json_sha256": "b8babf047df67b089438b6ea34c8c1329f283f2f9587843eacd36b423f13d88a",
+ "ko_blob_sha256": "e5d970e9154d26e1a7aac4fd65abd68c6a6c39069bd6c3abd9757b04e90a87d7",
+ "rewrites": [
+  {
+   "file": "core/a7r3_fb.h",
+   "line": 17,
+   "name": "A7R3_LIBOBJ_IOCTL_GOT",
+   "old": 20584444,
+   "new": 20657616,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 5,
+   "name": "LIBOBJ_OSAL_RCV_GOT",
+   "old": 20583916,
+   "new": 20657084,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 6,
+   "name": "LIBOBJ_OSAL_FREE_GOT",
+   "old": 20583624,
+   "new": 20656788,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 7,
+   "name": "LIBOBJ_OSAL_VALLOC_GOT",
+   "old": 20582504,
+   "new": 20655660,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 8,
+   "name": "LIBOBJ_OSAL_SND_GOT",
+   "old": 20584388,
+   "new": 20657560,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 9,
+   "name": "LIBOBJ_GET_PHY_GOT",
+   "old": 20584116,
+   "new": 20657288,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 10,
+   "name": "LIBOBJ_GET_EV_GOT",
+   "old": 20576472,
+   "new": 20649604,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 11,
+   "name": "LIBOBJ_GET_PHY_REAL",
+   "old": 9152437,
+   "new": 9233197,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 12,
+   "name": "LIBOBJ_GET_EV_REAL",
+   "old": 9156633,
+   "new": 9237393,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 13,
+   "name": "LIBOBJ_INFRATP_PTR",
+   "old": 21360908,
+   "new": 21435600,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "core/a7r3_input.c",
+   "line": 14,
+   "name": "LIBOBJ_INFRAINPUT_PTR",
+   "old": 21360952,
+   "new": 21435644,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 42,
+   "old": 20489848,
+   "new": 20562968,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 42,
+   "old": 9257125,
+   "new": 9339069,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 43,
+   "old": 20333656,
+   "new": 20436176,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 43,
+   "old": 2764325,
+   "new": 3206797,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 44,
+   "old": 20333688,
+   "new": 20436208,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 44,
+   "old": 2764041,
+   "new": 3206513,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 45,
+   "old": 20333692,
+   "new": 20436212,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 45,
+   "old": 2763609,
+   "new": 3206081,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 47,
+   "old": 10795228,
+   "new": 10823196,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 47,
+   "old": 7177609,
+   "new": 7220665,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 48,
+   "old": 10795232,
+   "new": 10823200,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 48,
+   "old": 7174611,
+   "new": 7217667,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 49,
+   "old": 10795236,
+   "new": 10823204,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 49,
+   "old": 7174539,
+   "new": 7217595,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 51,
+   "old": 10864412,
+   "new": 10892380,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 51,
+   "old": 7607157,
+   "new": 7650245,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 52,
+   "old": 10864416,
+   "new": 10892384,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 52,
+   "old": 7604521,
+   "new": 7647609,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 53,
+   "old": 10808596,
+   "new": 10836564,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 53,
+   "old": 7263513,
+   "new": 7306569,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 54,
+   "old": 10808600,
+   "new": 10836568,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 54,
+   "old": 7262957,
+   "new": 7306013,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 56,
+   "old": 10434040,
+   "new": 10462144,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 56,
+   "old": 2511857,
+   "new": 2525725,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 57,
+   "old": 10434044,
+   "new": 10462148,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 57,
+   "old": 2511965,
+   "new": 2525833,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 58,
+   "old": 10434288,
+   "new": 10462400,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 58,
+   "old": 2571553,
+   "new": 2585593,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 60,
+   "old": 10423816,
+   "new": 10426376,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 60,
+   "old": 2364069,
+   "new": 1595689,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 61,
+   "old": 10423820,
+   "new": 10426380,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 61,
+   "old": 2364157,
+   "new": 1595777,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 62,
+   "old": 10423996,
+   "new": 10426564,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 62,
+   "old": 2411709,
+   "new": 1643757,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 63,
+   "old": 10424000,
+   "new": 10426568,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 63,
+   "old": 2411871,
+   "new": 1643919,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 64,
+   "old": 10424016,
+   "new": 10426584,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 64,
+   "old": 2413609,
+   "new": 1645657,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 65,
+   "old": 10424064,
+   "new": 10426632,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 65,
+   "old": 2418361,
+   "new": 1650409,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 66,
+   "old": 10424076,
+   "new": 10426644,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 66,
+   "old": 2427929,
+   "new": 1660497,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 68,
+   "old": 469336,
+   "new": 469712,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 68,
+   "old": 354569,
+   "new": 354865,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 69,
+   "old": 469340,
+   "new": 469716,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 69,
+   "old": 354641,
+   "new": 354937,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 70,
+   "old": 469584,
+   "new": 469968,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 70,
+   "old": 368773,
+   "new": 369069,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 72,
+   "old": 10949164,
+   "new": 10876636,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 72,
+   "old": 5483001,
+   "new": 5419201,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 83,
+   "old": 20576068,
+   "new": 20649192,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 84,
+   "old": 20579608,
+   "new": 20652748,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 85,
+   "old": 20581712,
+   "new": 20654864,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 86,
+   "old": 20578656,
+   "new": 20651792,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 87,
+   "old": 20581840,
+   "new": 20654996,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 88,
+   "old": 20574792,
+   "new": 20647904,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 89,
+   "old": 20574628,
+   "new": 20647740,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 90,
+   "old": 21360908,
+   "new": 21435600,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 91,
+   "old": 21360952,
+   "new": 21435644,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 92,
+   "old": 10434008,
+   "new": 10462112,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 93,
+   "old": 10449416,
+   "new": 10477144,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 94,
+   "old": 10892404,
+   "new": 10919448,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 95,
+   "old": 469304,
+   "new": 469680,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage1.c",
+   "line": 96,
+   "old": 10949136,
+   "new": 10876608,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 54,
+   "old": 20489848,
+   "new": 20562968,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 54,
+   "old": 9257125,
+   "new": 9339069,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 55,
+   "old": 20333656,
+   "new": 20436176,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 55,
+   "old": 2764325,
+   "new": 3206797,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 56,
+   "old": 20333688,
+   "new": 20436208,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 56,
+   "old": 2764041,
+   "new": 3206513,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 57,
+   "old": 20333692,
+   "new": 20436212,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 57,
+   "old": 2763609,
+   "new": 3206081,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 59,
+   "old": 10795228,
+   "new": 10823196,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 59,
+   "old": 7177609,
+   "new": 7220665,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 60,
+   "old": 10795232,
+   "new": 10823200,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 60,
+   "old": 7174611,
+   "new": 7217667,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 61,
+   "old": 10795236,
+   "new": 10823204,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 61,
+   "old": 7174539,
+   "new": 7217595,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 63,
+   "old": 10864412,
+   "new": 10892380,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 63,
+   "old": 7607157,
+   "new": 7650245,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 64,
+   "old": 10864416,
+   "new": 10892384,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 64,
+   "old": 7604521,
+   "new": 7647609,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 65,
+   "old": 10808596,
+   "new": 10836564,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 65,
+   "old": 7263513,
+   "new": 7306569,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 66,
+   "old": 10808600,
+   "new": 10836568,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 66,
+   "old": 7262957,
+   "new": 7306013,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 68,
+   "old": 10434040,
+   "new": 10462144,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 68,
+   "old": 2511857,
+   "new": 2525725,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 69,
+   "old": 10434044,
+   "new": 10462148,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 69,
+   "old": 2511965,
+   "new": 2525833,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 70,
+   "old": 10434288,
+   "new": 10462400,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 70,
+   "old": 2571553,
+   "new": 2585593,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 72,
+   "old": 10423816,
+   "new": 10426376,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 72,
+   "old": 2364069,
+   "new": 1595689,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 73,
+   "old": 10423820,
+   "new": 10426380,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 73,
+   "old": 2364157,
+   "new": 1595777,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 74,
+   "old": 10423996,
+   "new": 10426564,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 74,
+   "old": 2411709,
+   "new": 1643757,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 75,
+   "old": 10424000,
+   "new": 10426568,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 75,
+   "old": 2411871,
+   "new": 1643919,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 76,
+   "old": 10424016,
+   "new": 10426584,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 76,
+   "old": 2413609,
+   "new": 1645657,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 77,
+   "old": 10424064,
+   "new": 10426632,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 77,
+   "old": 2418361,
+   "new": 1650409,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 78,
+   "old": 10424076,
+   "new": 10426644,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 78,
+   "old": 2427929,
+   "new": 1660497,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 80,
+   "old": 469336,
+   "new": 469712,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 80,
+   "old": 354569,
+   "new": 354865,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 81,
+   "old": 469340,
+   "new": 469716,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 81,
+   "old": 354641,
+   "new": 354937,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 82,
+   "old": 469584,
+   "new": 469968,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 82,
+   "old": 368773,
+   "new": 369069,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 84,
+   "old": 10949164,
+   "new": 10876636,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 84,
+   "old": 5483001,
+   "new": 5419201,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 95,
+   "old": 20576068,
+   "new": 20649192,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 96,
+   "old": 20579608,
+   "new": 20652748,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 97,
+   "old": 20581712,
+   "new": 20654864,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 98,
+   "old": 20578656,
+   "new": 20651792,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 99,
+   "old": 20581840,
+   "new": 20654996,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 100,
+   "old": 20574792,
+   "new": 20647904,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 101,
+   "old": 20574628,
+   "new": 20647740,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 102,
+   "old": 21360908,
+   "new": 21435600,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 103,
+   "old": 21360952,
+   "new": 21435644,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 104,
+   "old": 10434008,
+   "new": 10462112,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 105,
+   "old": 10449416,
+   "new": 10477144,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 106,
+   "old": 10892404,
+   "new": 10919448,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 107,
+   "old": 469304,
+   "new": 469680,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "entries/a7r4_stage2.c",
+   "line": 108,
+   "old": 10949136,
+   "new": 10876608,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 9,
+   "name": "VU2_GRID_VT_DTOR1",
+   "old": 10763360,
+   "new": 10791328,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 10,
+   "name": "VU2_GRID_VT_DTOR0",
+   "old": 10763364,
+   "new": 10791332,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 11,
+   "name": "VU2_GRID_VT_UPDATE",
+   "old": 10763680,
+   "new": 10791648,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 12,
+   "name": "VU2_GRID_DTOR1_REAL",
+   "old": 6825977,
+   "new": 6869033,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 13,
+   "name": "VU2_GRID_DTOR0_REAL",
+   "old": 6826053,
+   "new": 6869109,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 14,
+   "name": "VU2_GRID_UPDATE_REAL",
+   "old": 6474497,
+   "new": 6517497,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 15,
+   "name": "VU2_GRID_UPDATE_IMPL",
+   "old": 6473873,
+   "new": 6516873,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 16,
+   "name": "VU2_GRID_HAS_DIRTY",
+   "old": 6474409,
+   "new": 6517409,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 17,
+   "name": "VU2_PAS_GRID_SET_SIZE",
+   "old": 7438319,
+   "new": 7481407,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 20,
+   "name": "OBJ_GET_EVENT_ID",
+   "old": 4442365,
+   "new": 1452993,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 21,
+   "name": "OBJ_SET_DISP_STATE",
+   "old": 4443169,
+   "new": 1453797,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 22,
+   "name": "OBJ_LINES_DRAW",
+   "old": 4481293,
+   "new": 1493685,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 23,
+   "name": "OBJ_LINES_SET_NUM",
+   "old": 4481685,
+   "new": 1494077,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_frame_mask.c",
+   "line": 24,
+   "name": "OBJ_SPRITE_SET_COLOR",
+   "old": 6525821,
+   "new": 6529405,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 9,
+   "name": "VU2_CAUTION_WORD_OFF",
+   "old": 12321540,
+   "new": 12348948,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 11,
+   "name": "VU2_VIEW_SETTING_VPTR",
+   "old": 10434008,
+   "new": 10462112,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 12,
+   "name": "VU2_VIEW_SETTING_D1_SLOT",
+   "old": 10434040,
+   "new": 10462144,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 13,
+   "name": "VU2_VIEW_SETTING_D0_SLOT",
+   "old": 10434044,
+   "new": 10462148,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 14,
+   "name": "VU2_VIEW_SETTING_EV_SLOT",
+   "old": 10434288,
+   "new": 10462400,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 15,
+   "name": "VU2_VIEW_SETTING_D1_REAL",
+   "old": 2511857,
+   "new": 2525725,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 16,
+   "name": "VU2_VIEW_SETTING_D0_REAL",
+   "old": 2511965,
+   "new": 2525833,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 17,
+   "name": "VU2_VIEW_SETTING_EV_REAL",
+   "old": 2571553,
+   "new": 2585593,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 26,
+   "name": "VU2_MLT_VPTR",
+   "old": 10794800,
+   "new": 10822768,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 27,
+   "name": "VU2_MLT_NAV_SLOT",
+   "old": 10795232,
+   "new": 10823200,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 28,
+   "name": "VU2_MLT_CAT_SLOT",
+   "old": 10795236,
+   "new": 10823204,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 29,
+   "name": "VU2_MLT_NAV_REAL",
+   "old": 7174611,
+   "new": 7217667,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 30,
+   "name": "VU2_MLT_CAT_REAL",
+   "old": 7174539,
+   "new": 7217595,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 36,
+   "name": "VU2_CAT_VPTR",
+   "old": 10863984,
+   "new": 10891952,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 37,
+   "name": "VU2_CAT_UPD_SLOT",
+   "old": 10864412,
+   "new": 10892380,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 38,
+   "name": "VU2_CAT_NAV_SLOT",
+   "old": 10864416,
+   "new": 10892384,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 39,
+   "name": "VU2_CAT_UPD_REAL",
+   "old": 7607157,
+   "new": 7650245,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 40,
+   "name": "VU2_CAT_NAV_REAL",
+   "old": 7604521,
+   "new": 7647609,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 46,
+   "name": "VU2_GRP_VPTR",
+   "old": 10808168,
+   "new": 10836136,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 47,
+   "name": "VU2_GRP_UPD_SLOT",
+   "old": 10808596,
+   "new": 10836564,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 48,
+   "name": "VU2_GRP_NAV_SLOT",
+   "old": 10808600,
+   "new": 10836568,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 49,
+   "name": "VU2_GRP_UPD_REAL",
+   "old": 7263513,
+   "new": 7306569,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 50,
+   "name": "VU2_GRP_NAV_REAL",
+   "old": 7262957,
+   "new": 7306013,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 56,
+   "name": "VU2_BELT_VPTR",
+   "old": 10811936,
+   "new": 10839904,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 65,
+   "name": "VU7_VIEW_WB_VPTR",
+   "old": 469304,
+   "new": 469680,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 66,
+   "name": "VU7_VIEW_WB_D1_SLOT",
+   "old": 469336,
+   "new": 469712,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 67,
+   "name": "VU7_VIEW_WB_D0_SLOT",
+   "old": 469340,
+   "new": 469716,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 68,
+   "name": "VU7_VIEW_WB_EV_SLOT",
+   "old": 469584,
+   "new": 469968,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 69,
+   "name": "VU7_VIEW_WB_D1_REAL",
+   "old": 354569,
+   "new": 354865,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 70,
+   "name": "VU7_VIEW_WB_D0_REAL",
+   "old": 354641,
+   "new": 354937,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_menu_touch.c",
+   "line": 71,
+   "name": "VU7_VIEW_WB_EV_REAL",
+   "old": 368773,
+   "new": 369069,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 14,
+   "name": "VU2_MLT_UPDATE_SLOT",
+   "old": 10795228,
+   "new": 10823196,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 15,
+   "name": "VU2_MLT_UPDATE_REAL",
+   "old": 7177609,
+   "new": 7220665,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 16,
+   "name": "VU2_MLT_PLACE_WGT_REAL",
+   "old": 7170491,
+   "new": 7213547,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 17,
+   "name": "VU2_MLT_GET_ROW_CNT_REAL",
+   "old": 7170147,
+   "new": 7213203,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 34,
+   "name": "VU2_PROC_MGR_VPTR",
+   "old": 10449416,
+   "new": 10477144,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 36,
+   "name": "VU2_POPUP_OPEN_GOT",
+   "old": 10892404,
+   "new": 10919448,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 37,
+   "name": "VU2_POPUP_OPEN_REAL",
+   "old": 7203281,
+   "new": 7246337,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 38,
+   "name": "VU2_POPUP_OPEN_PLT0",
+   "old": 1523048,
+   "new": 1526216,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 41,
+   "name": "LIBOBJ_TEXT_SETSTR_ID_GOT",
+   "old": 20576068,
+   "new": 20649192,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 42,
+   "name": "LIBOBJ_TEXT_SETSTR_ID_REAL",
+   "old": 6501921,
+   "new": 6505505,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 43,
+   "name": "LIBOBJ_TEXT_SETSTR_CSTR_REAL",
+   "old": 6502329,
+   "new": 6505913,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 44,
+   "name": "LIBOBJ_ICON_SET_SCALING",
+   "old": 4238071,
+   "new": 1243335,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 45,
+   "name": "LIBOBJ_ICON_SET_FILTER",
+   "old": 4238649,
+   "new": 1243913,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 46,
+   "name": "LIBOBJ_RES_GET_IMG_SIZE",
+   "old": 6413305,
+   "new": 6416889,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 1807,
+   "name": "A7R4_VU2_RW_OFF",
+   "old": 10297344,
+   "new": 10323708,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 1808,
+   "name": "A7R4_VU2_RW_SIZE",
+   "old": 2481608,
+   "new": 2482720,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 1809,
+   "name": "A7R4_VU2_DRRO_OFF",
+   "old": 10304160,
+   "new": 10330544,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 1810,
+   "name": "A7R4_VU2_DRRO_SIZE",
+   "old": 582152,
+   "new": 582784,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 1811,
+   "name": "A7R4_VU2_BSS_OFF",
+   "old": 12220448,
+   "new": 12247816,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2188,
+   "old": 10297344,
+   "new": 10323708,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2188,
+   "old": 2481608,
+   "new": 2482720,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2189,
+   "old": 14503936,
+   "new": 14503936,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2189,
+   "old": 2288756,
+   "new": 2288916,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2190,
+   "old": 2994176,
+   "new": 3010560,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2190,
+   "old": 204376,
+   "new": 206252,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2191,
+   "old": 856172,
+   "new": 857272,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2191,
+   "old": 57212,
+   "new": 57484,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2192,
+   "old": 454464,
+   "new": 454760,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2192,
+   "old": 135276,
+   "new": 135364,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2193,
+   "old": 532564,
+   "new": 562364,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2193,
+   "old": 61776,
+   "new": 63412,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2194,
+   "old": 286720,
+   "new": 286720,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_native_tab7.c",
+   "line": 2194,
+   "old": 19152,
+   "new": 19260,
+   "verdict": "inline",
+   "kind": "inline"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 6,
+   "name": "LIBOBJ_RECCNT_PARSE_SLOT",
+   "old": 20489848,
+   "new": 20562968,
+   "verdict": "CROSS_VERIFIED",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 7,
+   "name": "LIBOBJ_RECCNT_PARSE_REAL",
+   "old": 9257125,
+   "new": 9339069,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 8,
+   "name": "LIBOBJ_OBJMSG_GETID_GOT",
+   "old": 20581712,
+   "new": 20654864,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 9,
+   "name": "LIBOBJ_OBJMSG_GETPRM_GOT",
+   "old": 20578656,
+   "new": 20651792,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 10,
+   "name": "LIBOBJ_BACKUP_READ_GOT",
+   "old": 20581840,
+   "new": 20654996,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 11,
+   "name": "LIBOBJ_SYSSND_STOP_SLOT",
+   "old": 20333656,
+   "new": 20436176,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 12,
+   "name": "LIBOBJ_SYSSND_STOP_REAL",
+   "old": 2764325,
+   "new": 3206797,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 13,
+   "name": "LIBOBJ_SYSSND_RESUME_SLOT",
+   "old": 20333688,
+   "new": 20436208,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 14,
+   "name": "LIBOBJ_SYSSND_RESUME_REAL",
+   "old": 2764041,
+   "new": 3206513,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 15,
+   "name": "LIBOBJ_SYSSND_SUSPEND_SLOT",
+   "old": 20333692,
+   "new": 20436212,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 16,
+   "name": "LIBOBJ_SYSSND_SUSPEND_REAL",
+   "old": 2763609,
+   "new": 3206081,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 43,
+   "name": "FSYS_GET_DRV_FROM_PATH",
+   "old": 94509,
+   "new": 94617,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 44,
+   "name": "FSYS_GET_DEV_MUTEX_ID",
+   "old": 94285,
+   "new": 94393,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 45,
+   "name": "FSYS_UNLOCK_DEVICE",
+   "old": 157897,
+   "new": 157633,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 46,
+   "name": "FSYS_SET_CONTEXT",
+   "old": 158229,
+   "new": 157965,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 47,
+   "name": "FSYS_GET_MOUNT_DRIVES",
+   "old": 100209,
+   "new": 100317,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 48,
+   "name": "FSYS_PRFILE_FSFIRST",
+   "old": 137545,
+   "new": 137657,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 49,
+   "name": "FSYS_PRFILE_FSNEXT",
+   "old": 138045,
+   "new": 138157,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 50,
+   "name": "FSYS_PF2_FOPEN",
+   "old": 191125,
+   "new": 190861,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 51,
+   "name": "FSYS_PF2_FREAD",
+   "old": 191297,
+   "new": 191033,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 52,
+   "name": "FSYS_PF2_FCLOSE",
+   "old": 190729,
+   "new": 190465,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 53,
+   "name": "FSYS_TNTFS_FOPEN_GOT",
+   "old": 450392,
+   "new": 449768,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 54,
+   "name": "FSYS_TNTFS_FREAD_GOT",
+   "old": 450948,
+   "new": 450324,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 55,
+   "name": "FSYS_TNTFS_FCLOSE_GOT",
+   "old": 450728,
+   "new": 450104,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 56,
+   "name": "FSYS_TNTFS_OPENDIR_GOT",
+   "old": 452576,
+   "new": 451948,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 57,
+   "name": "FSYS_TNTFS_READDIR_GOT",
+   "old": 451040,
+   "new": 450416,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 58,
+   "name": "FSYS_TNTFS_CLOSEDIR_GOT",
+   "old": 451188,
+   "new": 450564,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 59,
+   "name": "FSYS_PLT0_OFF",
+   "old": 64512,
+   "new": 64464,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 1736,
+   "name": "LIBOBJ_BACKUP_WRITE_GOT",
+   "old": 20574496,
+   "new": 20647608,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r3_shutter_sfx.c",
+   "line": 1737,
+   "name": "LIBOBJ_BACKUP_WRITE_PLT",
+   "old": 1081836,
+   "new": 1085740,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 12,
+   "name": "LIBOBJ_GET_RESID_GOT",
+   "old": 20574792,
+   "new": 20647904,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 13,
+   "name": "LIBOBJ_REC_DTOR_GOT",
+   "old": 20574628,
+   "new": 20647740,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 14,
+   "name": "LIBOBJ_GET_RESID_REAL",
+   "old": 8391817,
+   "new": 8837857,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 15,
+   "name": "LIBOBJ_REC_DTOR_REAL",
+   "old": 8391803,
+   "new": 8837843,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 16,
+   "name": "LIBOBJ_PARSER_CALL_RET",
+   "old": 6255938,
+   "new": 6251886,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 18,
+   "name": "VU2_GET_LAYOUT_MODE_GOT",
+   "old": 10895912,
+   "new": 10922968,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 19,
+   "name": "VU2_GET_LAYOUT_REAL",
+   "old": 4195925,
+   "new": 4229377,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 20,
+   "name": "VU2_LEVEL_ROUTE_SLOT",
+   "old": 10418748,
+   "new": 10430156,
+   "verdict": "CROSS_VERIFIED",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 21,
+   "name": "VU2_LEVEL_ROUTE_REAL",
+   "old": 1889437,
+   "new": 1679253,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_dual_hud.c",
+   "line": 22,
+   "name": "VU2_GATE1_CALL_RET",
+   "old": 2106332,
+   "new": 2183268,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_fb.c",
+   "line": 14,
+   "name": "LIBOBJ_IOCTL_GOT",
+   "old": 20584444,
+   "new": 20657616,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_fbprobe.c",
+   "line": 14,
+   "name": "LIBOBJ_IOCTL_GOT",
+   "old": 20584444,
+   "new": 20657616,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_focus_bracket.c",
+   "line": 26,
+   "name": "VU2_STUB_NEW",
+   "old": 1526968,
+   "new": 1530176,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_focus_bracket.c",
+   "line": 27,
+   "name": "VU2_STUB_PL_CTOR",
+   "old": 1547672,
+   "new": 1550932,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_focus_bracket.c",
+   "line": 28,
+   "name": "VU2_STUB_PL_ADD",
+   "old": 1544872,
+   "new": 1548132,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_focus_bracket.c",
+   "line": 29,
+   "name": "VU2_FN_PARAMINT_CTR",
+   "old": 1566377,
+   "new": 1569697,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_focus_bracket.c",
+   "line": 30,
+   "name": "VU2_FN_REQ_EXEC",
+   "old": 4349913,
+   "new": 4383209,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 28,
+   "name": "FSYS_GET_DRV_FROM_PATH",
+   "old": 94509,
+   "new": 94617,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 29,
+   "name": "FSYS_GET_DEV_MUTEX_ID",
+   "old": 94285,
+   "new": 94393,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 30,
+   "name": "FSYS_UNLOCK_DEVICE",
+   "old": 157897,
+   "new": 157633,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 31,
+   "name": "FSYS_GET_MOUNT_DRIVES",
+   "old": 100209,
+   "new": 100317,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 32,
+   "name": "FSYS_SET_CONTEXT",
+   "old": 158229,
+   "new": 157965,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 33,
+   "name": "FSYS_PRFILE_FSFIRST",
+   "old": 137545,
+   "new": 137657,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 34,
+   "name": "FSYS_PRFILE_FSNEXT",
+   "old": 138045,
+   "new": 138157,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 35,
+   "name": "FSYS_PF2_FOPEN",
+   "old": 191125,
+   "new": 190861,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 36,
+   "name": "FSYS_PF2_FREAD",
+   "old": 191297,
+   "new": 191033,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_lut.c",
+   "line": 37,
+   "name": "FSYS_PF2_FCLOSE",
+   "old": 190729,
+   "new": 190465,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 21,
+   "name": "MPR_FEACORE_PTR_OFF",
+   "old": 9177264,
+   "new": 9090112,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 22,
+   "name": "MPR_FEACORE_VPTR_OFF",
+   "old": 10949136,
+   "new": 10876608,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 23,
+   "name": "MPR_FEACORE_SENDCB_REAL",
+   "old": 5483001,
+   "new": 5419201,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 27,
+   "name": "VU2_CUR_PB_BASE_OFF",
+   "old": 12321540,
+   "new": 12348948,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 28,
+   "name": "VU2_MOVIE_PB_OFF",
+   "old": 12321592,
+   "new": 12349004,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 32,
+   "name": "VU2_GET_DISP_TYPE_GOT",
+   "old": 10893880,
+   "new": 10920924,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 33,
+   "name": "VU2_GET_DISP_TYPE_REAL",
+   "old": 4447985,
+   "new": 4481909,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 34,
+   "name": "VU2_GROUP_PB_STAT_OFF",
+   "old": 12330918,
+   "new": 12358356,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pb_focus.c",
+   "line": 35,
+   "name": "VU2_CONT_PB_GRP_OFF",
+   "old": 12330919,
+   "new": 12358357,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 20,
+   "name": "VU2_VSPB_SLOT_DTOR1",
+   "old": 10423816,
+   "new": 10426376,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 21,
+   "name": "VU2_VSPB_SLOT_DTOR2",
+   "old": 10423820,
+   "new": 10426380,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 22,
+   "name": "VU2_VSPB_SLOT_OPEN",
+   "old": 10423996,
+   "new": 10426564,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 23,
+   "name": "VU2_VSPB_SLOT_CLOSE",
+   "old": 10424000,
+   "new": 10426568,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 24,
+   "name": "VU2_VSPB_SLOT_EXIT",
+   "old": 10424016,
+   "new": 10426584,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 25,
+   "name": "VU2_VSPB_SLOT_EV",
+   "old": 10424064,
+   "new": 10426632,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 26,
+   "name": "VU2_VSPB_SLOT_ACT",
+   "old": 10424076,
+   "new": 10426644,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 27,
+   "name": "VU2_VSPB_DTOR1_REAL",
+   "old": 2364069,
+   "new": 1595689,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 28,
+   "name": "VU2_VSPB_DTOR2_REAL",
+   "old": 2364157,
+   "new": 1595777,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 29,
+   "name": "VU2_VSPB_OPEN_REAL",
+   "old": 2411709,
+   "new": 1643757,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 30,
+   "name": "VU2_VSPB_CLOSE_REAL",
+   "old": 2411871,
+   "new": 1643919,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 31,
+   "name": "VU2_VSPB_EXIT_REAL",
+   "old": 2413609,
+   "new": 1645657,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 32,
+   "name": "VU2_VSPB_EV_REAL",
+   "old": 2418361,
+   "new": 1650409,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 33,
+   "name": "VU2_VSPB_ACT_REAL",
+   "old": 2427929,
+   "new": 1660497,
+   "verdict": "STRUCT_OK",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 35,
+   "name": "LIBOBJ_PLAY_SINGLE_GOT",
+   "old": 20579608,
+   "new": 20652748,
+   "verdict": "FIX",
+   "kind": "define"
+  },
+  {
+   "file": "modules/a7r4_pbctx.c",
+   "line": 36,
+   "name": "MPR_PLAY_SINGLE_REAL",
+   "old": 9236645,
+   "new": 9060073,
+   "verdict": "FIX",
+   "kind": "define"
+  }
+ ],
+ "rewrite_counts": {
+  "total": 299,
+  "defines": 157,
+  "inline": 142,
+  "extra_literals": 0,
+  "guards": 0
+ },
+ "defines_unchanged": 248,
+ "failures": [],
+ "files": [
+  {
+   "path": "src/core/a7r3_fb.h",
+   "bytes": 3521,
+   "sha256": "167179066d0a99b311dbcebf7b0c4ffffbd8f3cf7b3d3fac254fa2bd1cf59e31"
+  },
+  {
+   "path": "src/core/a7r3_input.c",
+   "bytes": 36208,
+   "sha256": "7167f4b1457fa233e840c6e6e221d47307e9c4bbb02bfdf2a2aff3a163323970"
+  },
+  {
+   "path": "src/core/a7r3_input.h",
+   "bytes": 4556,
+   "sha256": "c28d906459998d87dde34d87ebab81e0ef8cde990fd15fd00efa432aa79298b4"
+  },
+  {
+   "path": "src/core/a7r3_sys.c",
+   "bytes": 10967,
+   "sha256": "5e4b1fabdf4b235b241c86bec136bb9ccec59d1231be1e772b095a82d88cc899"
+  },
+  {
+   "path": "src/core/a7r3_sys.h",
+   "bytes": 2606,
+   "sha256": "36bf70c8692b2511d5a1beba319cca36b5e0e4437d6bd749c21c9e387b9dc1e8"
+  },
+  {
+   "path": "src/entries/a7r4_stage1.c",
+   "bytes": 14081,
+   "sha256": "6782b0f1de6256a6de003c8530145672037c6dcf7b11df9caf8f4410452c63fd"
+  },
+  {
+   "path": "src/entries/a7r4_stage2.c",
+   "bytes": 25984,
+   "sha256": "0d3cd1484f03532f5ce937b0b45d7e9152b5cebc0a4711cbfd8e3835429c3785"
+  },
+  {
+   "path": "src/modules/a7r3_dual_hud.h",
+   "bytes": 702,
+   "sha256": "ea3471389270de73d0a87a88258bc17410b27d30c9cc83c956f0d20129649a1e"
+  },
+  {
+   "path": "src/modules/a7r3_frame_mask.c",
+   "bytes": 18461,
+   "sha256": "c696f46194fedf74946d0ebc2687031c79f7067852574a02a93932cb8e09c641"
+  },
+  {
+   "path": "src/modules/a7r3_frame_mask.h",
+   "bytes": 737,
+   "sha256": "79e45b1abd4dbe34227727f6909539eb48c80c19d7244d30a32d3a2648f6d091"
+  },
+  {
+   "path": "src/modules/a7r3_gesture.c",
+   "bytes": 13314,
+   "sha256": "581e0758059907b115202b89ee1fb3413fe00ce685c75c522bf1e98eca8dd2a8"
+  },
+  {
+   "path": "src/modules/a7r3_gesture.h",
+   "bytes": 453,
+   "sha256": "8ec33e22c720fad7dc2c60912549acef48905195206d9de6f65dde975655dfc2"
+  },
+  {
+   "path": "src/modules/a7r3_menu_touch.c",
+   "bytes": 29202,
+   "sha256": "1a1108a4f525212116d8c750fd94592108e78ad0207abd258fc1a9e37d86f745"
+  },
+  {
+   "path": "src/modules/a7r3_menu_touch.h",
+   "bytes": 1099,
+   "sha256": "a7683ad0c07a904822bdc756f8713783ebdcbfc4f96aa81e3d9b4ed2cf262be3"
+  },
+  {
+   "path": "src/modules/a7r3_native_tab7.c",
+   "bytes": 114144,
+   "sha256": "890aecd0f48d97ee498f51591b2341879391e57439bdf791012416ffa4abd8bc"
+  },
+  {
+   "path": "src/modules/a7r3_native_tab7.h",
+   "bytes": 1216,
+   "sha256": "b0d2bc9dae56d3175b6a6c13b91a14bc5039663222ed4af7cd99debb794283ba"
+  },
+  {
+   "path": "src/modules/a7r3_pb_focus.h",
+   "bytes": 1433,
+   "sha256": "e5cb47c43888e503aba1713727eb358d27626c4e480067bad76c393fa0aea2f6"
+  },
+  {
+   "path": "src/modules/a7r3_shutter_sfx.c",
+   "bytes": 62276,
+   "sha256": "70959fcc31742952d7a51ee748951a3b4cc41b0310a3f33d7b01758bebe7be61"
+  },
+  {
+   "path": "src/modules/a7r3_shutter_sfx.h",
+   "bytes": 1386,
+   "sha256": "f59218cbf951256251e10130de2eaf8e3a6317f98dfe971205c1b188ccd84825"
+  },
+  {
+   "path": "src/modules/a7r4_dual_hud.c",
+   "bytes": 10774,
+   "sha256": "28e870d706e787e2ba62056b1c933ee1cf61b083de1df4ba1d0cc60b1acbc980"
+  },
+  {
+   "path": "src/modules/a7r4_dual_hud_payload.h",
+   "bytes": 18201,
+   "sha256": "651d7d81fe418c6fc8cf317cecb5b7578f76c0b519aecd6c2bc23dd5714fbf2d"
+  },
+  {
+   "path": "src/modules/a7r4_fb.c",
+   "bytes": 18094,
+   "sha256": "907b52b5afa5354add8255b767005666cb12646f73341dbede31d4da78157744"
+  },
+  {
+   "path": "src/modules/a7r4_fb.h",
+   "bytes": 1695,
+   "sha256": "7c23535f5223d53443875f9c7cfd9f203cf8fb820125d7a5ae904d86ff34b88b"
+  },
+  {
+   "path": "src/modules/a7r4_fbprobe.c",
+   "bytes": 15240,
+   "sha256": "a1b4221a08ef428e470f3050a3e96d2ca173b856a638f6626cf0975d67d14e16"
+  },
+  {
+   "path": "src/modules/a7r4_fbprobe.h",
+   "bytes": 223,
+   "sha256": "783f5a9f8562e9ab3d72c1236c423bb19944f11a8e20b0ec7ccdc550aab7abce"
+  },
+  {
+   "path": "src/modules/a7r4_focus_bracket.c",
+   "bytes": 11264,
+   "sha256": "10683e373d93b882324d29240e41e12bc11efaae1bd901c2b5e857f6adb3e3a6"
+  },
+  {
+   "path": "src/modules/a7r4_focus_bracket.h",
+   "bytes": 1527,
+   "sha256": "9f0c16bdc7aab14e19d51e51b0ce57568aa8a887d52d93f508fedcbb8b8d7c9a"
+  },
+  {
+   "path": "src/modules/a7r4_kmod.c",
+   "bytes": 6180,
+   "sha256": "68179e1af04d275a94227dba7ab75fb0d441d32105b3352ed1bab1101c7caa32"
+  },
+  {
+   "path": "src/modules/a7r4_kmod.h",
+   "bytes": 403,
+   "sha256": "0f2d25235df721c648a4cd6b009dd93922eccaf5fac1609420469425635b697e"
+  },
+  {
+   "path": "src/modules/a7r4_lut.c",
+   "bytes": 59817,
+   "sha256": "d86b94310258e1ac57c952d75e5da7daa31221d903af640bfa8266a4717c25a7"
+  },
+  {
+   "path": "src/modules/a7r4_lut.h",
+   "bytes": 2196,
+   "sha256": "fa404397c8cbdc93bd3419ef7ada847a70998f9fbc7b79995f7108a0de5497dd"
+  },
+  {
+   "path": "src/modules/a7r4_pb_focus.c",
+   "bytes": 22673,
+   "sha256": "f948942274f577fcaf215616bf274b36aca35fb2de6a8b232429116eb915f489"
+  },
+  {
+   "path": "src/modules/a7r4_pb_focus.h",
+   "bytes": 412,
+   "sha256": "398b215181e4b6a9b140ffb5dcc43ef8818b44330b1c8992ae1de71bfa953be5"
+  },
+  {
+   "path": "src/modules/a7r4_pbctx.c",
+   "bytes": 11852,
+   "sha256": "a83fb8c64c2c6504cf7cdb76aab3eff07ea3ad6fa0a1c1d192240ebee7e42d4d"
+  },
+  {
+   "path": "src/modules/a7r4_pbctx.h",
+   "bytes": 542,
+   "sha256": "82666938f71e977213cdc12c23043bd3792faff04acad0148d98b0a6759efc4b"
+  },
+  {
+   "path": "src/modules/a7r4_stubs.c",
+   "bytes": 351,
+   "sha256": "017d3e618a460888bf670e8ea37f53294366697276eb2acefeae286e1992f272"
+  },
+  {
+   "path": "src/modules/a7r4_fl4_ko_blob.h",
+   "bytes": 109229,
+   "sha256": "e5d970e9154d26e1a7aac4fd65abd68c6a6c39069bd6c3abd9757b04e90a87d7",
+   "note": "generated from R4A-adapted a7r4_fl4.ko"
+  },
+  {
+   "path": "kmod/a7r4_fl4_abi.h",
+   "bytes": 8445,
+   "sha256": "75a21223bb2fda7d0996f8b45a15a9f54a81980815827cb2c44999e61fd64833",
+   "note": "unmodified upstream header (no R4 absolute addresses)"
+  },
+  {
+   "path": "kmod/a7r4_fl4_data.h",
+   "bytes": 1300,
+   "sha256": "7eb96f46349cf3e963db7f3af59a2a30fd01b4ec317c015fc6b3cc934bdfb482",
+   "note": "unmodified upstream header (no R4 absolute addresses)"
+  }
+ ]
+}

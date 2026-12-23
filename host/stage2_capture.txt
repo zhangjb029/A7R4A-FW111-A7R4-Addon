@@ -1,0 +1,3 @@
+
+===== capture start =====
+/usr/share/app # [   34.696390] Unhandled prefetch abort: breakpoint debug exception (0x002) at 0x149a4034

@@ -1,0 +1,74 @@
+{
+ "scope": "OFFLINE_STATIC_AND_CROSS_COMPILE_ONLY_NO_DEVICE_IO",
+ "generated_by": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\tools\\build_kmod_r4a.py",
+ "base": "A7R4A 1.11 av-cam.bin (base 0x635c6000)",
+ "hooks": {
+  "COORD_VA": "0x63dedafc",
+  "GRID_VA": "0x63df1654",
+  "PGAMMA_VA": "0x63e1d36a",
+  "GAMMA_SITE_VA": "0x63e2ac4c",
+  "GAMMA_CAVE_VA": "0x639c00d0",
+  "GAMMA_APPLY_R4": "0x63c36195"
+ },
+ "source_adaption": {
+  "src_dir": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\kmod\\src"
+ },
+ "ko": {
+  "bytes": 20520,
+  "sha256": "8bbb438a9f3d19f9e5593ad76412aa639501194c17f57741ea75a36569917762",
+  "reloc_types": [
+   "R_ARM_ABS32",
+   "R_ARM_CALL"
+  ],
+  "undefined": [
+   "kallsyms_lookup_name",
+   "on_each_cpu",
+   "printk",
+   "stop_machine"
+  ],
+  "module_section_size": "0x13c",
+  "module_name": "a7r4_fl4h",
+  "init_module": true,
+  "vermagic_present": true,
+  "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\kmod\\build\\a7r4_fl4.ko"
+ },
+ "firmware": {
+  "COORD": {
+   "va": "0x63dedafc",
+   "file_offset": "0x827afc",
+   "bytes": "23f506fa2846214600f0bdfb"
+  },
+  "GRID": {
+   "va": "0x63df1654",
+   "file_offset": "0x82b654",
+   "bytes": "38b50c46054650b101f19901"
+  },
+  "PGAMMA": {
+   "va": "0x63e1d36a",
+   "file_offset": "0x85736a",
+   "bytes": "21464ff4c072c7f8240407f51f70"
+  },
+  "GAMMA_SITE": {
+   "va": "0x63e2ac4c",
+   "file_offset": "0x864c4c",
+   "bytes": "0bf6a2ba"
+  },
+  "GAMMA_CAVE": {
+   "va": "0x639c00d0",
+   "file_offset": "0x3fa0d0",
+   "bytes": "000000000000000000000000"
+  },
+  "structure_checks": true,
+  "avcam": {
+   "path": "analysis\\a7r4a_extra_menu_v527_fw111_20261207\\inputs\\nflasha3\\av-cam.bin",
+   "bytes": 17561044,
+   "sha256": "44e0c17bde9477fca8e2b3b6c2b0c93f309491a78134a4ec230dceeecb9c49fa",
+   "base": "0x635c6000"
+  }
+ },
+ "blob": {
+  "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\kmod\\a7r4_fl4_ko_blob.h",
+  "bytes": 109229,
+  "sha256": "e5d970e9154d26e1a7aac4fd65abd68c6a6c39069bd6c3abd9757b04e90a87d7"
+ }
+}

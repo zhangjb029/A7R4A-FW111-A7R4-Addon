@@ -1,0 +1,378 @@
+{
+ "generated_by": "rev2/main/tools/adapt_host_full.py",
+ "scope": "OFFLINE_STATIC_AND_PACKAGING_ONLY_NO_DEVICE_IO",
+ "target": "ILCE-7RM4A FW 1.11 (build 39103_04.2025031501)",
+ "upstream": "analysis\\external_sources\\a7r4-addon_20261223",
+ "profile": {
+  "path": "toolkit/profiles/a7r4a_v111.json",
+  "sha256": "605a7b43dc5f03ebd6f69fc05e7e737cf197533923bbdfc207451513d53b8299"
+ },
+ "adapted_text_files": [
+  {
+   "file": "toolkit/tools/analyze_libs.py",
+   "source_sha256": "1622bdf0577af096f6671c2fb6525a26b10e0f7defdfe0b3a2d6492bbe590b0d",
+   "dest_sha256": "483b51aea69acef081c386e4e1ad71ffc2d56831ece95e25f91facd33c9908c2",
+   "bytes": 23999,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/build_sd_loader.py",
+   "source_sha256": "4e3eed5128ab8d4f7183b8b5e17b8b84e3deb2112685fc481ab67f6ff7a1353b",
+   "dest_sha256": "e212d73f1a2d94903f1a0ab94eec9217822c9ac74489c2b9c0588cebfe15a777",
+   "bytes": 7767,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 1
+    },
+    {
+     "from": "a7r4_v120.json",
+     "to": "a7r4a_v111.json",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/camera_link.py",
+   "source_sha256": "6fe87b181c4be483ed2f5ace83901a556b6fa7f2548e0929aa378baf6a72b2d1",
+   "dest_sha256": "2b5674002bc5f45e020fe1c889ffef7e6dafc7f9f8a0fa46efd8e6f1339a5013",
+   "bytes": 16026,
+   "replacements": [],
+   "reason": "reason: vendored-deps path"
+  },
+  {
+   "file": "toolkit/tools/gen_profile_header.py",
+   "source_sha256": "74c224e0fdaa4f6aedf50102e14445fabc68730eb6eb8a4f6ed6990e7098abaa",
+   "dest_sha256": "da178c22229f3d980d94f6518171991366573dc661ebcb854931bc827e29e2d0",
+   "bytes": 5960,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/inject_sd_loader.py",
+   "source_sha256": "9d22e07efa6c9e92180b713ea37c8271cdfac04b9c9d6afbd0753965b37df500",
+   "dest_sha256": "e4af6c3664dc406f6eeb03ad8dc16e1dd65c00d1376a8cae627dbda2cddd9662",
+   "bytes": 10712,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 2
+    },
+    {
+     "from": "a7r4_v120.json",
+     "to": "a7r4a_v111.json",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/make_sd_card.py",
+   "source_sha256": "15c8cfbde1bc548178c9b0519964ccbda75c95f27632d065d39edfd38b5d9dff",
+   "dest_sha256": "7b2a0c8b550dcb6c49d72bcb298664701e415f915e0d0ed05353f3cc4042ce97",
+   "bytes": 4700,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/probe_camera.py",
+   "source_sha256": "fb8494c4a9d20e40864733c7533f06ef8418a32d84840254b4f9695f1a17fafc",
+   "dest_sha256": "76e975206950100b1ebaf1067065c1265ade14d27fa7eb36e80f548244cc129a",
+   "bytes": 5707,
+   "replacements": [
+    {
+     "from": "profiles/a7r4_v120.json",
+     "to": "profiles/a7r4a_v111.json",
+     "count": 1
+    },
+    {
+     "from": "default=\"ILCE-7RM4\", help=",
+     "to": "default=\"ILCE-7RM4A\", help=",
+     "count": 1
+    },
+    {
+     "from": "ROOT / \"firmware\" / \"a7r4\"",
+     "to": "ROOT / \"firmware\" / \"a7r4a\"",
+     "count": 1
+    },
+    {
+     "from": "python tools/probe_camera.py --model-match ILCE-7RM4 --key-only",
+     "to": "python tools/probe_camera.py --model-match ILCE-7RM4A --key-only",
+     "count": 1
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "toolkit/tools/quick_push.py",
+   "source_sha256": "5f5b4d46fb12811c042f5656d12a0aa19fa430ed36bd5b6d4c2155401bfa45d3",
+   "dest_sha256": "735e43d039523a910ebf019f7379580ee68e387e66fe6313b93c0be35ba66f59",
+   "bytes": 4203,
+   "replacements": [
+    {
+     "from": "a7r4_v120.json",
+     "to": "a7r4a_v111.json",
+     "count": 1
+    },
+    {
+     "from": "addon_a7r4_stage2.so",
+     "to": "addon_a7r4a_stage2.so",
+     "count": 3
+    }
+   ],
+   "reason": "A7R4A 1.11 profile/defaults"
+  },
+  {
+   "file": "a7r4a.sh",
+   "source_sha256": "c8beb6d6bc842e67134cb2ce09882e606570cc6b13000dddd1e9631cff6046b1",
+   "dest_sha256": "d6bc676107a834ced2856358b16d7bbb83d5219f7d678c21ad98e6659be4d985",
+   "bytes": 1487,
+   "replacements": [
+    {
+     "from": "a7r4.sh",
+     "to": "a7r4a.sh"
+    }
+   ]
+  }
+ ],
+ "copied_files": [
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\tools\\extract_packman.py",
+   "dst": "host\\toolkit\\tools\\extract_packman.py",
+   "bytes": 2965,
+   "sha256": "52e410725b9d94518c9136e16d836b8526024ec0c3149168aec7ea1bc0ecdfcc"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\tools\\quick_opt.py",
+   "dst": "host\\toolkit\\tools\\quick_opt.py",
+   "bytes": 1717,
+   "sha256": "14e1fd4519aa60d2a298d9d6681a4e32f4c91eb657c4baaeb98b1f57bdc919c2"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\tools\\remote_key_probe.py",
+   "dst": "host\\toolkit\\tools\\remote_key_probe.py",
+   "bytes": 6083,
+   "sha256": "c18f22ba72d734b839df31222579a08091611b1b6fe544cff6380ba32500a671"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\tools\\show_addon_log.py",
+   "dst": "host\\toolkit\\tools\\show_addon_log.py",
+   "bytes": 2510,
+   "sha256": "f55c00d6fff66b6c18075644d1cb1ce7b030ced769cf8902de4575b8195229ff"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\env_config.py",
+   "dst": "host\\toolkit\\vendor\\env_config.py",
+   "bytes": 923,
+   "sha256": "48a77fe3f02231447de5f8e483fd8cd891391911e9e9fce8b57457709b696c9b"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\commands\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\commands\\__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\commands\\usb.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\commands\\usb.py",
+   "bytes": 4359,
+   "sha256": "0b271bfbc3acf6edf3c500c3e5f35013a7c617dd90d45b274113c5d0b6ddd067"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\LICENSE-MIT.txt",
+   "dst": "host\\toolkit\\vendor\\pmca\\LICENSE-MIT.txt",
+   "bytes": 1093,
+   "sha256": "f40fa84ebd3c1329fc6f4b75c11af9df6b19ae9a0485a02e85a5eeb476fcd94e"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\platform\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\platform\\__init__.py",
+   "bytes": 157,
+   "sha256": "14f6b8cfc417490c87e1798b280ac929a7c767c893663c535c43abfd978525a3"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\platform\\backend\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\platform\\backend\\__init__.py",
+   "bytes": 1373,
+   "sha256": "f8b5b055976db11df9206305f4d1846a26f6f2b87c993c73823b282c2a15912f"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\platform\\backend\\senser.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\platform\\backend\\senser.py",
+   "bytes": 1623,
+   "sha256": "a3d08a73871d2a1f268b84685b98efedaccc8d85d68cb8d6bb3cb3c38b6fc27d"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\README.md",
+   "dst": "host\\toolkit\\vendor\\pmca\\README.md",
+   "bytes": 1200,
+   "sha256": "92930e7572b41cb3e968ab21f723c5b8481fade3514432de9c95ae834ddf46b5"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\__init__.py",
+   "bytes": 4235,
+   "sha256": "f4c856b505a6c62bf841bb6f662990ba1ea12b46e7984430463bea4dca60eae6"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\constants.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\constants.py",
+   "bytes": 12380,
+   "sha256": "345f0184fe0127b61cd8ef6f861c513e43468b6f8f926304eda960450870a912"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\crypto.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\crypto.py",
+   "bytes": 1468,
+   "sha256": "4cae5195d85d20142f674c7073c7c5ae34c10b39fb834a6851f0b77fc55236b5"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\__init__.py",
+   "bytes": 1395,
+   "sha256": "bd855bc35a812e56e2ce9810390e75d5444890a47825d11ae6a51090b97bdbec"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\__init__.py",
+   "bytes": 7019,
+   "sha256": "4a521b34a320e2dc062977e81811b5f277faf87f5f4a928532ecc370a1ba167a"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\libusb.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\libusb.py",
+   "bytes": 3162,
+   "sha256": "eb77b4fdd42ab1eb079278afe99d00c4c70c6d29e73f485fb16e4071bd1d865d"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\osx.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\osx.py",
+   "bytes": 6854,
+   "sha256": "d970eb9ab76f0af64078d068376f06f6fc5d95be9391330dab347acd0966a5c2"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\__init__.py",
+   "bytes": 203,
+   "sha256": "6b1a46f814c2c8ede7d79217781e6a1c25ac311191038ff4ef4bc21cf1ca43c7"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\msc.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\msc.py",
+   "bytes": 4684,
+   "sha256": "5d4f114eff7fd87d8017f001a15dffb136414f0ee29493be66cc6ce134735b98"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\setupapi.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\setupapi.py",
+   "bytes": 4577,
+   "sha256": "553e0a9694cdaff6fa3e94ee82931e1ecf32bc39c7fb6e469619e293bff906e4"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\usb\\sony.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\usb\\sony.py",
+   "bytes": 37275,
+   "sha256": "ad3d7270070093d6a3415973f285921183589d33aa6ad6f6f43e84ac510ff29c"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\pmca\\util\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\pmca\\util\\__init__.py",
+   "bytes": 1548,
+   "sha256": "26b5d9bfb2155197edb949ec25f39fc62a87c6318f6a0057ad159331480ca493"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\ram_loader\\__init__.py",
+   "dst": "host\\toolkit\\vendor\\ram_loader\\__init__.py",
+   "bytes": 1147,
+   "sha256": "e98eb4897b20a43ceb56903805c413c058b16dab5cc879244840f260cb059b3e"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\ram_loader\\build_mem_writer.py",
+   "dst": "host\\toolkit\\vendor\\ram_loader\\build_mem_writer.py",
+   "bytes": 10828,
+   "sha256": "39f8cd9c8c2b88b0ce4c7fb69059ffe7bfecf69ca9561ac41ecc1446619e961c"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\ram_loader\\build_ram_tools.py",
+   "dst": "host\\toolkit\\vendor\\ram_loader\\build_ram_tools.py",
+   "bytes": 24434,
+   "sha256": "1559f70303550c1753d99b9d9cfcc2946cb752ff4229f7ba412fa812cc660728"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\ram_loader\\build_show_hex.py",
+   "dst": "host\\toolkit\\vendor\\ram_loader\\build_show_hex.py",
+   "bytes": 6786,
+   "sha256": "ef6f6b94595249056286086650f73f4ea30e47d97f754ccac234444fc8bdecd2"
+  },
+  {
+   "src": "external_sources\\a7r4-addon_20261223\\toolkit\\vendor\\ram_loader\\terminal_shell.py",
+   "dst": "host\\toolkit\\vendor\\ram_loader\\terminal_shell.py",
+   "bytes": 2331,
+   "sha256": "0b495b689d7266c2f30379547ed284ef37396b10fcc9e90da820548ae050ab97"
+  }
+ ],
+ "built_artifacts": [
+  {
+   "src": "a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\port\\build\\addon_a7r4a_stage1.so",
+   "dst": "host\\toolkit\\build\\addon_a7r4a_stage1.so",
+   "bytes": 187444,
+   "sha256": "49b23c0d6ea507908004bbd2d7649dcfa358e11a69d258cc5f76d067c3bca61c"
+  },
+  {
+   "src": "a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\port\\build\\addon_a7r4a_stage2.so",
+   "dst": "host\\toolkit\\build\\addon_a7r4a_stage2.so",
+   "bytes": 711268,
+   "sha256": "21dc4e15e3cb6db760df2e18ce266aecd4bec1c81898fa1f2d7d117fcad303b0"
+  },
+  {
+   "src": "a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\kmod\\build\\a7r4_fl4.ko",
+   "dst": "host\\toolkit\\build\\a7r4_fl4.ko",
+   "bytes": 20520,
+   "sha256": "8bbb438a9f3d19f9e5593ad76412aa639501194c17f57741ea75a36569917762"
+  }
+ ],
+ "not_copied": [
+  "toolkit/build/addon_a7r4_stage2.so (upstream R4 1.20 prebuilt; replaced by R4A full port build)",
+  "toolkit/build/a7r4_fl4.ko (upstream R4 1.20 prebuilt; replaced by R4A rebuilt module)"
+ ],
+ "unsupported_tools": [
+  {
+   "tool": "toolkit/tools/build_sd_loader.py / make_sd_card.py SD-boot loader",
+   "reason": "upstream repo does not ship src/sd_loader/sd_loader.c; SD loader not rebuilt; quick_push USB Service Mode route is the supported path"
+  }
+ ],
+ "host_facts": {
+  "libc_svc_off": "0x00024F78",
+  "libdl_dlopen_off": "0x00000BB1",
+  "libdl_dlerror_off": "0x00000DED",
+  "remote_key_probe_keys": "0x1a00000d..0x1a000031 present verbatim in R4A 1.11 libObj.so (e.g. file offsets 0x142e7f8/0x142e800/0x142e808) and in R4A focus_bracket constants; static-only, not device-verified"
+ }
+}

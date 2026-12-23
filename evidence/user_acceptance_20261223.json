@@ -1,0 +1,44 @@
+{
+ "scope": "USER_REPORTED_DEVICE_ACCEPTANCE_NOT_ASSISTANT_VERIFIED",
+ "date": "2026-12-23",
+ "device": "ILCE-7RM4A",
+ "firmware": "1.11",
+ "build": "39103_04.2025031501",
+ "verification_layer": "user_real_device_feedback",
+ "tested_artifacts": {
+  "mode": "USB Service Mode pure-RAM injection (quick_push.py / inject_sd_loader.py); no flash write",
+  "stage2": {
+   "bytes": 711268,
+   "sha256": "21dc4e15e3cb6db760df2e18ce266aecd4bec1c81898fa1f2d7d117fcad303b0"
+  },
+  "fl4_ko": {
+   "bytes": 20520,
+   "sha256": "8bbb438a9f3d19f9e5593ad76412aa639501194c17f57741ea75a36569917762"
+  },
+  "profile_sha256": "605a7b43dc5f03ebd6f69fc05e7e737cf197533923bbdfc207451513d53b8299"
+ },
+ "user_reported": {
+  "stage2_selftest": "PASS (A7R4_SELFTEST_PASS, A7R4_CHK_BAD=0x0, 22 mapped slot checks passed; 3 WB checks skipped because viewUnified7.so not mapped)",
+  "tab7": "appeared and all options worked; first page first four options worked",
+  "frame_mask": "both mask options worked",
+  "focus_bracket": "page 5 focus bracket worked",
+  "other_options": "operable normally",
+  "shutter_sfx": "passed acceptance: SD scan found 5 WAV files, custom sound selected and played on real shutter triggers (SDK_SFX_TRIG=1..5, SDK_SFX_PLAY=0x9070000, rc_p=0, rc_r=0)",
+  "shutter_sfx_preview_button": "known minor issue: pressing preview in Tab7 produced no response; no SDK_TAB7_EXEC=0x7f06 in log (UI style-4 dispatch not reached); actual shutter playback works",
+  "lut": "passed: LUT kernel module embedded KO loaded (KMDBG_RC=0, SDK_KMOD=FL4_EMBED_OK); custom-cubes.zplook found on SD, pack read 0x7000 bytes, ABI=2, CAPS=0xf, SDK_LUT_READY=0x1000b, selection/apply and kernel a7r4_fl4 hooks active",
+  "overall": "user stated: 全部功能通过验收 (all functions passed acceptance)"
+ },
+ "known_issues": [
+  "Tab7 shutter-sound preview button (PROC_ID_EXT_SFX_PREVIEW=0x7f06) did not respond; real shutter playback works"
+ ],
+ "limitations": [
+  "Record is user-reported real-device feedback; assistant did not connect to camera or verify device behavior directly",
+  "No long-term stability, repeated cold-boot reproducibility, other firmware/model, SD-loader, flash-write or update-path acceptance claimed",
+  "Offline report limitations (CONST_KEEP structural assumptions, SD loader source absent, etc.) remain recorded in REPORT.md"
+ ],
+ "offline_verification": {
+  "script": "rev2/main/tools/verify_full_port.py",
+  "result": "183 PASS / 0 FAIL",
+  "json": "rev2/main/evidence/verify_full_port.json"
+ }
+}

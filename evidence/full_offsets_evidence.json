@@ -1,0 +1,155 @@
+{
+ "scope": "OFFLINE_STATIC_ONLY_NO_DEVICE_IO",
+ "inputs": {
+  "base_offsets": {
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\evidence\\offsets_addon_r4a.json",
+   "sha256": "436ef36d7559cd2dd6fe40243f70f07291715c83307dcf7bddff76130e8f18c4"
+  },
+  "avcam_r4": {
+   "path": "analysis\\a7rm4_v120\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked\\av-cam.bin",
+   "bytes": 17404856,
+   "sha256": "3bef948899700830fb9da4dce716e3197e50f990395ab6a4f42e28d1fa70827c"
+  },
+  "avcam_r4a": {
+   "path": "analysis\\a7r4a_extra_menu_v527_fw111_20261207\\inputs\\nflasha3\\av-cam.bin",
+   "bytes": 17561044,
+   "sha256": "44e0c17bde9477fca8e2b3b6c2b0c93f309491a78134a4ec230dceeecb9c49fa"
+  },
+  "libobj_r4": {
+   "path": "analysis\\a7rm4_v120\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked\\lib\\libObj.so",
+   "sha256": "5b3a17ca22a959e369f65884690b115584b69921859278303b700aee22919999"
+  },
+  "libobj_r4a": {
+   "path": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\inputs\\r4a_111\\usr\\lib\\libObj.so",
+   "sha256": "609b39b530728ae68c3aa179c0cca290a109cd2a6711e1408ab7afe6ebbc9d43"
+  },
+  "nflasha15_backup": {
+   "path": "sessions\\ff01_backups\\ff01_backup_ILCE-7RM4A_1.11_20261207_130609\\nflasha15.bin",
+   "bytes": 314572800
+  },
+  "viewStlrec_r4": {
+   "path": "analysis\\a7rm4_v120\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked\\share\\app\\viewStlrec.uxc",
+   "bytes": 33852,
+   "sha256": "a62041d8f252b40d0a1576be3947e160b145942f1ad3db2bc3571ff4f306b9c2"
+  }
+ },
+ "checks": {
+  "COORD_VA": {
+   "va": "0x63dedafc",
+   "bytes": "23f506fa2846214600f0bdfb"
+  },
+  "GRID_VA": {
+   "va": "0x63df1654",
+   "bytes": "38b50c46054650b101f19901"
+  },
+  "PGAMMA_VA": {
+   "va": "0x63e1d36a",
+   "bytes": "21464ff4c072c7f8240407f51f70"
+  },
+  "GAMMA_SITE_VA": {
+   "va": "0x63e2ac4c",
+   "bytes": "0bf6a2ba"
+  },
+  "GAMMA_CAVE_VA": {
+   "va": "0x639c00d0",
+   "bytes": "000000000000000000000000"
+  },
+  "structure": {
+   "coord": "0x63dedafc: bl 0x63b10f0c; mov r0,r5; mov r1,r4; bl 0x63dee282",
+   "gamma_site": "0x63e2ac4c: b.w 0x63c36194 (inner gamma_apply R4A)",
+   "gamma_cave": "0x639c00d0: 16-byte zero gap between b.w at 0x639c00cc and prologue at 0x639c00e0"
+  },
+  "viewStlrec": {
+   "bytes": 33852,
+   "sha256": "a62041d8f252b40d0a1576be3947e160b145942f1ad3db2bc3571ff4f306b9c2",
+   "r4_equal": true,
+   "path": "/share/app/viewStlrec.uxc"
+  },
+  "libObj_display_table": {
+   "r4_offset": "0x13b3d38",
+   "r4a_offset": "0x13c5bd0",
+   "span": 360,
+   "equal": true
+  },
+  "inline_supplement": {
+   "rows_added": 6,
+   "total_inline_rows": 85,
+   "files": [
+    "src/entries/a7r4_stage1.c",
+    "src/entries/a7r4_stage2.c"
+   ],
+   "reason": "prior 79-row inline table omitted the 3 SYSSND self-check rows in each stage (36/39 rows)"
+  }
+ },
+ "overrides": {
+  "COORD_VA": {
+   "r4a": "0x63dedafc",
+   "verdict": "FIX",
+   "evidence": "R4A av-cam wrapper 0x63dedad6 block at 0x63dedafc; decodes bl 0x63b10f0c + mov/mov + bl 0x63dee282; callees match R4 roles"
+  },
+  "GRID_VA": {
+   "r4a": "0x63df1654",
+   "verdict": "FIX",
+   "evidence": "R4A av-cam exact 12-byte fingerprint match (same bytes as R4 0x63dda724; only subsequent thunk differs)"
+  },
+  "PGAMMA_VA": {
+   "r4a": "0x63e1d36a",
+   "verdict": "FIX",
+   "evidence": "R4A av-cam exact 14-byte fingerprint match (same bytes as R4 0x63e068cc; preview continues after blx at 0x63e1d378 -> 0x63e1d37c)"
+  },
+  "GAMMA_SITE_VA": {
+   "r4a": "0x63e2ac4c",
+   "verdict": "FIX",
+   "evidence": "R4A av-cam function tail b.w 0x63c36194; original bytes 0bf6a2ba; inner gamma_apply 0x63c36194 matches R4 0x63c2328c prologue"
+  },
+  "GAMMA_CAVE_VA": {
+   "r4a": "0x639c00d0",
+   "verdict": "FIX",
+   "evidence": "12 zero bytes in 16-byte .text alignment gap; preceded by unconditional b.w at 0x639c00cc and followed by next function at 0x639c00e0"
+  },
+  "GAMMA_APPLY_R4": {
+   "r4a": "0x63c36195",
+   "verdict": "FIX",
+   "evidence": "R4A inner gamma_apply 0x63c36194 | Thumb bit; same prologue/args as R4 0x63c2328d"
+  },
+  "FB_UNIT_TYPE_FLIP": {
+   "r4a": "0x4092e",
+   "verdict": "CARRY_R4",
+   "evidence": "R4 baseline constant carried; /proc/udm/dmm_units dynamic parser preferred; R4A dmm.ko present and libObj display table equal; runtime unit list not observed"
+  },
+  "FB_FALLBACK_FLIP_A": {
+   "r4a": "0x22a87000",
+   "verdict": "CARRY_R4",
+   "evidence": "R4 fallback physical address carried; only used when <2 dmm units parsed; runtime fallback not observed"
+  },
+  "FB_FALLBACK_FLIP_B": {
+   "r4a": "0x22b1d000",
+   "verdict": "CARRY_R4",
+   "evidence": "R4 fallback physical address carried; only used when <2 dmm units parsed; runtime fallback not observed"
+  },
+  "A7R3_PA_RENDER": {
+   "r4a": "0x202e0200",
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline"
+  },
+  "A7R3_PA_FLIP_A": {
+   "r4a": "0x23a80000",
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline"
+  },
+  "A7R3_PA_FLIP_B": {
+   "r4a": "0x23b16000",
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline"
+  }
+ },
+ "counts": {
+  "CONST_KEEP": 235,
+  "FIX": 100,
+  "CARRY_R4": 6,
+  "STRUCT_OK": 72,
+  "CROSS_VERIFIED": 2,
+  "CROSS_CHECK_UNUSED": 3
+ },
+ "unresolved": []
+}

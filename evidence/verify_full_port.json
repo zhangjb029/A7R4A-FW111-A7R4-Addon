@@ -1,0 +1,945 @@
+{
+ "scope": "OFFLINE_STATIC_ONLY_NO_DEVICE_IO",
+ "generated_by": "analysis\\a7r4a_fw111_a7r4_addon_port_20261223\\rev2\\main\\tools\\verify_full_port.py",
+ "ok": true,
+ "pass": 183,
+ "fail": 0,
+ "checks": [
+  {
+   "name": "inputs.r4a_avcam_sha",
+   "pass": true,
+   "detail": "17561044 bytes sha=44e0c17bde9477fca8e2b3b6c2b0c93f309491a78134a4ec230dceeecb9c49fa"
+  },
+  {
+   "name": "inputs.r4a_avcam_header",
+   "pass": true,
+   "detail": "ORIL header/base 0x635c6000"
+  },
+  {
+   "name": "inputs.backup_identity",
+   "pass": true,
+   "detail": "{'model': 'ILCE-7RM4A', 'firmware': '1.11', 'serial_sha256': '<redacted-camera-serial-sha256>'}"
+  },
+  {
+   "name": "inputs.nflasha15_manifest",
+   "pass": true,
+   "detail": "nflasha15 300MiB record"
+  },
+  {
+   "name": "inputs.lib_usr/lib/libObj.so",
+   "pass": true,
+   "detail": "usr:/lib/libObj.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/viewUnified2.so",
+   "pass": true,
+   "detail": "usr:/lib/viewUnified2.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/libInfraFsys.so",
+   "pass": true,
+   "detail": "usr:/lib/libInfraFsys.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/libInfraMediaCommon.so",
+   "pass": true,
+   "detail": "usr:/lib/libInfraMediaCommon.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/libmpr.so",
+   "pass": true,
+   "detail": "usr:/lib/libmpr.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/libmprctrl.so",
+   "pass": true,
+   "detail": "usr:/lib/libmprctrl.so"
+  },
+  {
+   "name": "inputs.lib_usr/lib/viewUnified7.so",
+   "pass": true,
+   "detail": "usr:/lib/viewUnified7.so"
+  },
+  {
+   "name": "inputs.lib_rootfs/lib/libc-2.11.2.so",
+   "pass": true,
+   "detail": "rootfs:/lib/libc-2.11.2.so"
+  },
+  {
+   "name": "inputs.lib_rootfs/lib/libdl-2.11.2.so",
+   "pass": true,
+   "detail": "rootfs:/lib/libdl-2.11.2.so"
+  },
+  {
+   "name": "offsets.total_418",
+   "pass": true,
+   "detail": "418"
+  },
+  {
+   "name": "offsets.no_fail_closed",
+   "pass": true,
+   "detail": "{'CONST_KEEP': 235, 'FIX': 100, 'CARRY_R4': 6, 'STRUCT_OK': 72, 'CROSS_VERIFIED': 2, 'CROSS_CHECK_UNUSED': 3}"
+  },
+  {
+   "name": "offsets.counts",
+   "pass": true,
+   "detail": "{'CONST_KEEP': 235, 'FIX': 100, 'CARRY_R4': 6, 'STRUCT_OK': 72, 'CROSS_VERIFIED': 2, 'CROSS_CHECK_UNUSED': 3}"
+  },
+  {
+   "name": "offsets.unresolved_empty",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "offsets.COORD_VA",
+   "pass": true,
+   "detail": "0x63dedafc verdict=FIX"
+  },
+  {
+   "name": "offsets.GRID_VA",
+   "pass": true,
+   "detail": "0x63df1654 verdict=FIX"
+  },
+  {
+   "name": "offsets.PGAMMA_VA",
+   "pass": true,
+   "detail": "0x63e1d36a verdict=FIX"
+  },
+  {
+   "name": "offsets.GAMMA_SITE_VA",
+   "pass": true,
+   "detail": "0x63e2ac4c verdict=FIX"
+  },
+  {
+   "name": "offsets.GAMMA_CAVE_VA",
+   "pass": true,
+   "detail": "0x639c00d0 verdict=FIX"
+  },
+  {
+   "name": "offsets.GAMMA_APPLY_R4",
+   "pass": true,
+   "detail": "0x63c36195 verdict=FIX"
+  },
+  {
+   "name": "offsets.FB_UNIT_TYPE_FLIP",
+   "pass": true,
+   "detail": "0x4092e verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.FB_FALLBACK_FLIP_A",
+   "pass": true,
+   "detail": "0x22a87000 verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.FB_FALLBACK_FLIP_B",
+   "pass": true,
+   "detail": "0x22b1d000 verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.A7R3_PA_RENDER",
+   "pass": true,
+   "detail": "0x202e0200 verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.A7R3_PA_FLIP_A",
+   "pass": true,
+   "detail": "0x23a80000 verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.A7R3_PA_FLIP_B",
+   "pass": true,
+   "detail": "0x23b16000 verdict=CARRY_R4"
+  },
+  {
+   "name": "offsets.inline_85_resolved",
+   "pass": true,
+   "detail": "85"
+  },
+  {
+   "name": "offsets.inline_supplement_6_rows",
+   "pass": true,
+   "detail": "{'rows_added': 6, 'total_inline_rows': 85, 'files': ['src/entries/a7r4_stage1.c', 'src/entries/a7r4_stage2.c'], 'reason': 'prior 79-row inline table omitted the 3 SYSSND self-check rows in each stage (36/39 rows)'}"
+  },
+  {
+   "name": "offsets.uxc_equal_evidence",
+   "pass": true,
+   "detail": "{'bytes': 33852, 'sha256': 'a62041d8f252b40d0a1576be3947e160b145942f1ad3db2bc3571ff4f306b9c2', 'r4_equal': True, 'path': '/share/app/viewStlrec.uxc'}"
+  },
+  {
+   "name": "offsets.libobj_table_equal_evidence",
+   "pass": true,
+   "detail": "{'r4_offset': '0x13b3d38', 'r4a_offset': '0x13c5bd0', 'span': 360, 'equal': True}"
+  },
+  {
+   "name": "evidence.override_count",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "name": "kmod.ko_manifest_hash",
+   "pass": true,
+   "detail": "20520 8bbb438a9f3d19f9e5593ad76412aa639501194c17f57741ea75a36569917762"
+  },
+  {
+   "name": "kmod.hook_values",
+   "pass": true,
+   "detail": "{'COORD_VA': '0x63dedafc', 'GRID_VA': '0x63df1654', 'PGAMMA_VA': '0x63e1d36a', 'GAMMA_SITE_VA': '0x63e2ac4c', 'GAMMA_CAVE_VA': '0x639c00d0', 'GAMMA_APPLY_R4': '0x63c36195'}"
+  },
+  {
+   "name": "kmod.fingerprint.COORD",
+   "pass": true,
+   "detail": "va=0x63dedafc got=23f506fa2846214600f0bdfb"
+  },
+  {
+   "name": "kmod.fingerprint.GRID",
+   "pass": true,
+   "detail": "va=0x63df1654 got=38b50c46054650b101f19901"
+  },
+  {
+   "name": "kmod.fingerprint.PGAMMA",
+   "pass": true,
+   "detail": "va=0x63e1d36a got=21464ff4c072c7f8240407f51f70"
+  },
+  {
+   "name": "kmod.fingerprint.GAMMA_SITE",
+   "pass": true,
+   "detail": "va=0x63e2ac4c got=0bf6a2ba"
+  },
+  {
+   "name": "kmod.fingerprint.GAMMA_CAVE",
+   "pass": true,
+   "detail": "va=0x639c00d0 got=000000000000000000000000"
+  },
+  {
+   "name": "kmod.disasm.coord_call_order",
+   "pass": true,
+   "detail": [
+    "bl #0x63b10f0c",
+    "mov r0, r5",
+    "mov r1, r4",
+    "bl #0x63dee282"
+   ]
+  },
+  {
+   "name": "kmod.disasm.photo_gamma_tail",
+   "pass": true,
+   "detail": "b.w #0x63c36194"
+  },
+  {
+   "name": "kmod.patch.gamma_site_to_cave",
+   "pass": true,
+   "detail": "b.w #0x639c00d0"
+  },
+  {
+   "name": "kmod.cave_context",
+   "pass": true,
+   "detail": "pre=b.w post=['ldr', 'push']"
+  },
+  {
+   "name": "kmod.elf_identity",
+   "pass": true,
+   "detail": "Container({'e_ident': Container({'EI_MAG': [127, 69, 76, 70], 'EI_CLASS': 'ELFCLASS32', 'EI_DATA': 'ELFDATA2LSB', 'EI_VERSION': 'EV_CURRENT', 'EI_OSABI': 'ELFOSABI_SYSV', 'EI_ABIVERSION': 0}), 'e_type': 'ET_REL', 'e_machine': 'EM_ARM', 'e_version': 'EV_CURRENT', 'e_entry': 0, 'e_phoff': 0, 'e_shoff': 19720, 'e_flags': 83886592, 'e_ehsize': 52, 'e_phentsize': 0, 'e_phnum': 0, 'e_shentsize': 40, 'e_shnum': 20, 'e_shstrndx': 18})"
+  },
+  {
+   "name": "kmod.elf_relocs",
+   "pass": true,
+   "detail": "['R_ARM_ABS32', 'R_ARM_CALL']"
+  },
+  {
+   "name": "kmod.elf_undef",
+   "pass": true,
+   "detail": "['kallsyms_lookup_name', 'on_each_cpu', 'printk', 'stop_machine']"
+  },
+  {
+   "name": "kmod.this_module",
+   "pass": true,
+   "detail": "size 0x13c / name a7r4_fl4h / vermagic"
+  },
+  {
+   "name": "kmod.blob_matches_ko",
+   "pass": true,
+   "detail": "20520 vs 20520"
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x63dedafc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x63df1654",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x63e1d36a",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x63e2ac4c",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x639c00d0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0xbaa2f60b",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0xb240f795",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.fl4_contains_0x23, 0xf5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_contains_0x63c36195u",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_contains_=0x63b10f0d",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_contains_=0x63dee283",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_contains_=0x63b133e9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_contains_=0x63e1d37d",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_no_old_0x63c2328d",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_no_old_0x63b001a5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_no_old_0x63dd7327",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_no_old_0x63b02681",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "kmod.src.stub_no_old_0x63e068df",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.manifest_failures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "port.manifest_counts",
+   "pass": true,
+   "detail": "{'total': 299, 'defines': 157, 'inline': 142, 'extra_literals': 0, 'guards': 0}"
+  },
+  {
+   "name": "port.manifest_files",
+   "pass": true,
+   "detail": "39"
+  },
+  {
+   "name": "port.file_hashes_all",
+   "pass": true,
+   "detail": "39 files"
+  },
+  {
+   "name": "port.no_fail_closed_markers",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "port.stage1.syssnd_no_stale_r4",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "port.stage1.SYSSND_STOP_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_STOP 0x0137d4d0, 0x0030ee8d"
+  },
+  {
+   "name": "port.stage1.SYSSND_RESUME_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_RESUME 0x0137d4f0, 0x0030ed71"
+  },
+  {
+   "name": "port.stage1.SYSSND_SUSPEND_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_SUSPEND 0x0137d4f4, 0x0030ebc1"
+  },
+  {
+   "name": "port.stage2.syssnd_no_stale_r4",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "port.stage2.SYSSND_STOP_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_STOP 0x0137d4d0, 0x0030ee8d"
+  },
+  {
+   "name": "port.stage2.SYSSND_RESUME_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_RESUME 0x0137d4f0, 0x0030ed71"
+  },
+  {
+   "name": "port.stage2.SYSSND_SUSPEND_r4a",
+   "pass": true,
+   "detail": "want row SYSSND_SUSPEND 0x0137d4f4, 0x0030ebc1"
+  },
+  {
+   "name": "port.dual_payload_identical",
+   "pass": true,
+   "detail": "len=2730"
+  },
+  {
+   "name": "port.dual_hud_define_0x013b0fe0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x013b0f3c",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x0086dae1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x0086dad3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x005f656e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x00a6abd8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x00408901",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x009f26cc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x00199f95",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x00215064",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x02008029u",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0xc96d8ddcu",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0xd1153927u",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.dual_hud_define_0x984516c0u",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.fb_define_0x013b35d0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.fb_define_0x0004092e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.fb_define_0x22a87000",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.fb_define_0x22b1d000",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.fbprobe_ioctl_got",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.blob_matches_kmod",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "port.uxc_r4a_equals_r4",
+   "pass": true,
+   "detail": "33852 a62041d8f252b40d0a1576be3947e160b145942f1ad3db2bc3571ff4f306b9c2"
+  },
+  {
+   "name": "build.stage1.manifest_hash",
+   "pass": true,
+   "detail": "187444 49b23c0d6ea507908004bbd2d7649dcfa358e11a69d258cc5f76d067c3bca61c"
+  },
+  {
+   "name": "build.stage1.ok",
+   "pass": true,
+   "detail": "{'elf32': True, 'et_dyn': True, 'arm': True, 'eabi5': True, 'soft_float': True, 'no_relcount': True, 'no_textrel': True, 'needed_known_sonames': True, 'needed_libc': True, 'needed_libpthread': True, 'strong_undef_resolved': True, 'constructor_init_array': True}"
+  },
+  {
+   "name": "build.stage1.no_markers",
+   "pass": true,
+   "detail": "{'A7R4A_KMOD_DISABLED': 0, 'A7R4A_LUT_DISABLED': 0, 'A7R4A_DUAL_HUD_DISABLED': 0, 'A7R4A_FBPROBE_DISABLED': 0, 'A7R4A_PORT': 0}"
+  },
+  {
+   "name": "build.stage1.absent_A7R4A_KMOD_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage1.absent_A7R4A_LUT_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage1.absent_A7R4A_DUAL_HUD_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage1.absent_A7R4A_FBPROBE_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage1.absent_A7R4A_PORT",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage1.elf_class",
+   "pass": true,
+   "detail": "ELF32 LE ET_DYN ARM"
+  },
+  {
+   "name": "build.stage2.manifest_hash",
+   "pass": true,
+   "detail": "711268 21dc4e15e3cb6db760df2e18ce266aecd4bec1c81898fa1f2d7d117fcad303b0"
+  },
+  {
+   "name": "build.stage2.ok",
+   "pass": true,
+   "detail": "{'elf32': True, 'et_dyn': True, 'arm': True, 'eabi5': True, 'soft_float': True, 'no_relcount': True, 'no_textrel': True, 'needed_known_sonames': True, 'needed_libc': True, 'needed_libpthread': True, 'strong_undef_resolved': True, 'constructor_init_array': True}"
+  },
+  {
+   "name": "build.stage2.no_markers",
+   "pass": true,
+   "detail": "{'A7R4A_KMOD_DISABLED': 0, 'A7R4A_LUT_DISABLED': 0, 'A7R4A_DUAL_HUD_DISABLED': 0, 'A7R4A_FBPROBE_DISABLED': 0, 'A7R4A_PORT': 0}"
+  },
+  {
+   "name": "build.stage2.absent_A7R4A_KMOD_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage2.absent_A7R4A_LUT_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage2.absent_A7R4A_DUAL_HUD_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage2.absent_A7R4A_FBPROBE_DISABLED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage2.absent_A7R4A_PORT",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "build.stage2.elf_class",
+   "pass": true,
+   "detail": "ELF32 LE ET_DYN ARM"
+  },
+  {
+   "name": "build.stage2_contains_ko",
+   "pass": true,
+   "detail": "embedded FL4.KO bytes present"
+  },
+  {
+   "name": "build.stage2_contains_payload",
+   "pass": true,
+   "detail": "dual HUD payload present"
+  },
+  {
+   "name": "build.stage2_contains_module_name",
+   "pass": true,
+   "detail": "module name string present"
+  },
+  {
+   "name": "build.stage1_differs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "host.target",
+   "pass": true,
+   "detail": "ILCE-7RM4A FW 1.11 (build 39103_04.2025031501)"
+  },
+  {
+   "name": "host.profile_hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "host.profile_identity",
+   "pass": true,
+   "detail": "ILCE-7RM4A"
+  },
+  {
+   "name": "host.profile_host",
+   "pass": true,
+   "detail": "{'im_process': 'im.elf', 'tmp_bt': '/tmp_bt', 'wake_lock': '/sys/power/wake_lock', 'required_libs': [], 'libc': {'map_suffix': '/libc-2.11.2.so', 'svc_off': '0x00024F78'}, 'libdl': {'map_suffix': '/libdl-2.11.2.so', 'dlopen_off': '0x00000BB1', 'dlerror_off': '0x00000DED'}, 'pthread_map_suffix': None, 'pthread_create_off': None}"
+  },
+  {
+   "name": "host.profile_fsys",
+   "pass": true,
+   "detail": "{'get_drv_from_path': '0x00017199', 'get_dev_mutex_id': '0x000170B9', 'unlock_device': '0x000267C1', 'set_context': '0x0002690D', 'get_mount_drives': '0x000187DD', 'prfile_fsfirst': '0x000219B9', 'prfile_fsnext': '0x00021BAD', 'pf2_fopen': '0x0002E98D', 'pf2_fread': '0x0002EA39', 'pf2_fclose': '0x0002E801', 'tntfs_fopen_got': '0x0006DCE8', 'tntfs_fread_got': '0x0006DF14', 'tntfs_fclose_got': '0x0006DE38'}"
+  },
+  {
+   "name": "host.fixture_libInfraFsys.so",
+   "pass": true,
+   "detail": "[WindowsPath('analysis/a7r4a_fw111_a7r4_addon_port_20261223/inputs/r4a_111/usr/lib/libInfraFsys.so')]"
+  },
+  {
+   "name": "host.fixture_libc-2.11.2.so",
+   "pass": true,
+   "detail": "[WindowsPath('analysis/a7r4a_fw111_a7r4_addon_port_20261223/inputs/r4a_111/rootfs/lib/libc-2.11.2.so')]"
+  },
+  {
+   "name": "host.fixture_libdl-2.11.2.so",
+   "pass": true,
+   "detail": "[WindowsPath('analysis/a7r4a_fw111_a7r4_addon_port_20261223/inputs/r4a_111/rootfs/lib/libdl-2.11.2.so')]"
+  },
+  {
+   "name": "host.fixture_libObj.so",
+   "pass": true,
+   "detail": "[WindowsPath('analysis/a7r4a_fw111_a7r4_addon_port_20261223/inputs/r4a_111/usr/lib/libObj.so')]"
+  },
+  {
+   "name": "host.fixture_viewUnified2.so",
+   "pass": true,
+   "detail": "[WindowsPath('analysis/a7r4a_fw111_a7r4_addon_port_20261223/inputs/r4a_111/usr/lib/viewUnified2.so')]"
+  },
+  {
+   "name": "host.built_host\\toolkit\\build\\addon_a7r4a_stage1.so",
+   "pass": true,
+   "detail": "host\\toolkit\\build\\addon_a7r4a_stage1.so"
+  },
+  {
+   "name": "host.built_host\\toolkit\\build\\addon_a7r4a_stage2.so",
+   "pass": true,
+   "detail": "host\\toolkit\\build\\addon_a7r4a_stage2.so"
+  },
+  {
+   "name": "host.built_host\\toolkit\\build\\a7r4_fl4.ko",
+   "pass": true,
+   "detail": "host\\toolkit\\build\\a7r4_fl4.ko"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/analyze_libs.py",
+   "pass": true,
+   "detail": "toolkit/tools/analyze_libs.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/build_sd_loader.py",
+   "pass": true,
+   "detail": "toolkit/tools/build_sd_loader.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/camera_link.py",
+   "pass": true,
+   "detail": "toolkit/tools/camera_link.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/gen_profile_header.py",
+   "pass": true,
+   "detail": "toolkit/tools/gen_profile_header.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/inject_sd_loader.py",
+   "pass": true,
+   "detail": "toolkit/tools/inject_sd_loader.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/make_sd_card.py",
+   "pass": true,
+   "detail": "toolkit/tools/make_sd_card.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/probe_camera.py",
+   "pass": true,
+   "detail": "toolkit/tools/probe_camera.py"
+  },
+  {
+   "name": "host.adapted_toolkit/tools/quick_push.py",
+   "pass": true,
+   "detail": "toolkit/tools/quick_push.py"
+  },
+  {
+   "name": "host.adapted_a7r4a.sh",
+   "pass": true,
+   "detail": "a7r4a.sh"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\tools\\extract_packman.py",
+   "pass": true,
+   "detail": "host\\toolkit\\tools\\extract_packman.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\tools\\quick_opt.py",
+   "pass": true,
+   "detail": "host\\toolkit\\tools\\quick_opt.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\tools\\remote_key_probe.py",
+   "pass": true,
+   "detail": "host\\toolkit\\tools\\remote_key_probe.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\tools\\show_addon_log.py",
+   "pass": true,
+   "detail": "host\\toolkit\\tools\\show_addon_log.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\env_config.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\env_config.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\commands\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\commands\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\commands\\usb.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\commands\\usb.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\LICENSE-MIT.txt",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\LICENSE-MIT.txt"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\platform\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\platform\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\platform\\backend\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\platform\\backend\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\platform\\backend\\senser.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\platform\\backend\\senser.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\README.md",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\README.md"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\constants.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\constants.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\crypto.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\crypto.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\libusb.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\generic\\libusb.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\osx.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\osx.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\msc.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\msc.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\setupapi.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\driver\\windows\\setupapi.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\usb\\sony.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\usb\\sony.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\pmca\\util\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\pmca\\util\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\ram_loader\\__init__.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\ram_loader\\__init__.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\ram_loader\\build_mem_writer.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\ram_loader\\build_mem_writer.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\ram_loader\\build_ram_tools.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\ram_loader\\build_ram_tools.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\ram_loader\\build_show_hex.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\ram_loader\\build_show_hex.py"
+  },
+  {
+   "name": "host.copied_host\\toolkit\\vendor\\ram_loader\\terminal_shell.py",
+   "pass": true,
+   "detail": "host\\toolkit\\vendor\\ram_loader\\terminal_shell.py"
+  },
+  {
+   "name": "host.camera_model_fallback",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "host.remote_probe_no_guard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "host.no_remote_guard_anywhere",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "host.python_syntax",
+   "pass": true,
+   "detail": "compiled=36 errors=[]"
+  },
+  {
+   "name": "host.manifest_profile_only",
+   "pass": true,
+   "detail": "[{'tool': 'toolkit/tools/build_sd_loader.py / make_sd_card.py SD-boot loader', 'reason': 'upstream repo does not ship src/sd_loader/sd_loader.c; SD loader not rebuilt; quick_push USB Service Mode route is the supported path'}]"
+  },
+  {
+   "name": "host.a7r4a_script",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "artifacts": {
+  "r4a_avcam_sha256": "44e0c17bde9477fca8e2b3b6c2b0c93f309491a78134a4ec230dceeecb9c49fa",
+  "ko": {
+   "bytes": 20520,
+   "sha256": "8bbb438a9f3d19f9e5593ad76412aa639501194c17f57741ea75a36569917762"
+  },
+  "stage1": {
+   "bytes": 187444,
+   "sha256": "49b23c0d6ea507908004bbd2d7649dcfa358e11a69d258cc5f76d067c3bca61c"
+  },
+  "stage2": {
+   "bytes": 711268,
+   "sha256": "21dc4e15e3cb6db760df2e18ce266aecd4bec1c81898fa1f2d7d117fcad303b0"
+  },
+  "profile_sha256": "605a7b43dc5f03ebd6f69fc05e7e737cf197533923bbdfc207451513d53b8299"
+ }
+}

@@ -1,0 +1,4721 @@
+{
+ "scope": "OFFLINE_STATIC_ONLY_NO_DEVICE_IO",
+ "base_r4": "A7R4 v1.20 (nflasha15)",
+ "base_r4a": "A7R4A v1.11 (FF01 backup nflasha15 ext2)",
+ "generated_by": "rev2/main/tools/derive_full_offsets.py",
+ "counts": {
+  "CONST_KEEP": 235,
+  "FIX": 100,
+  "CARRY_R4": 6,
+  "STRUCT_OK": 72,
+  "CROSS_VERIFIED": 2,
+  "CROSS_CHECK_UNUSED": 3
+ },
+ "inline_counts": {
+  "STRUCT_OK": 52,
+  "FIX": 27
+ },
+ "unresolved": [],
+ "entries": {
+  "A7R3_EV_EVENT_ID1": {
+   "k": "A7R3_EV_EVENT_ID1",
+   "r4": 352714800,
+   "r4a": 352714800,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:25"
+  },
+  "A7R3_EV_EVENT_ID2": {
+   "k": "A7R3_EV_EVENT_ID2",
+   "r4": 352714816,
+   "r4a": 352714816,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:26"
+  },
+  "A7R3_KEY_DOWN": {
+   "k": "A7R3_KEY_DOWN",
+   "r4": 48,
+   "r4a": 48,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:6"
+  },
+  "A7R3_KEY_ENTER": {
+   "k": "A7R3_KEY_ENTER",
+   "r4": 428,
+   "r4a": 428,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:9"
+  },
+  "A7R3_KEY_EVF_CLOSE": {
+   "k": "A7R3_KEY_EVF_CLOSE",
+   "r4": 470,
+   "r4a": 470,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:19"
+  },
+  "A7R3_KEY_EVF_OPEN": {
+   "k": "A7R3_KEY_EVF_OPEN",
+   "r4": 469,
+   "r4a": 469,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:18"
+  },
+  "A7R3_KEY_EV_DIAL1": {
+   "k": "A7R3_KEY_EV_DIAL1",
+   "r4": 28882,
+   "r4a": 28882,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:23"
+  },
+  "A7R3_KEY_EV_DIAL2": {
+   "k": "A7R3_KEY_EV_DIAL2",
+   "r4": 28883,
+   "r4a": 28883,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:24"
+  },
+  "A7R3_KEY_EYE_CONTACT": {
+   "k": "A7R3_KEY_EYE_CONTACT",
+   "r4": 28811,
+   "r4a": 28811,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:16"
+  },
+  "A7R3_KEY_FINDER_LCD": {
+   "k": "A7R3_KEY_FINDER_LCD",
+   "r4": 28815,
+   "r4a": 28815,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:17"
+  },
+  "A7R3_KEY_FN": {
+   "k": "A7R3_KEY_FN",
+   "r4": 28821,
+   "r4a": 28821,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:11"
+  },
+  "A7R3_KEY_LEFT": {
+   "k": "A7R3_KEY_LEFT",
+   "r4": 21,
+   "r4a": 21,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:7"
+  },
+  "A7R3_KEY_MENU": {
+   "k": "A7R3_KEY_MENU",
+   "r4": 427,
+   "r4a": 427,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:10"
+  },
+  "A7R3_KEY_PANEL_TILT": {
+   "k": "A7R3_KEY_PANEL_TILT",
+   "r4": 28911,
+   "r4a": 28911,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:20"
+  },
+  "A7R3_KEY_RIGHT": {
+   "k": "A7R3_KEY_RIGHT",
+   "r4": 431,
+   "r4a": 431,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:8"
+  },
+  "A7R3_KEY_TELE": {
+   "k": "A7R3_KEY_TELE",
+   "r4": 501,
+   "r4a": 501,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:12"
+  },
+  "A7R3_KEY_UP": {
+   "k": "A7R3_KEY_UP",
+   "r4": 3,
+   "r4a": 3,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:5"
+  },
+  "A7R3_KEY_WIDE": {
+   "k": "A7R3_KEY_WIDE",
+   "r4": 499,
+   "r4a": 499,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.h:13"
+  },
+  "A7R3_LIBOBJ_IOCTL_GOT": {
+   "k": "A7R3_LIBOBJ_IOCTL_GOT",
+   "r4": 20584444,
+   "r4a": 20657616,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=ioctl -> R4A slot 0x13b35d0",
+   "source": "src/core/a7r3_fb.h:17",
+   "prior_crosscheck": 20657616,
+   "prior_verdict": "FIX"
+  },
+  "A7R3_PA_FLIP_A": {
+   "k": "A7R3_PA_FLIP_A",
+   "r4": 598212608,
+   "r4a": 598212608,
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline",
+   "source": "src/core/a7r3_fb.h:13"
+  },
+  "A7R3_PA_FLIP_B": {
+   "k": "A7R3_PA_FLIP_B",
+   "r4": 598827008,
+   "r4a": 598827008,
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline",
+   "source": "src/core/a7r3_fb.h:14"
+  },
+  "A7R3_PA_RENDER": {
+   "k": "A7R3_PA_RENDER",
+   "r4": 539886080,
+   "r4a": 539886080,
+   "verdict": "CARRY_R4",
+   "evidence": "header-only R3 legacy macro not referenced by compiled addon modules; carried from upstream R4 baseline",
+   "source": "src/core/a7r3_fb.h:12"
+  },
+  "A7R4_BC_ID": {
+   "k": "A7R4_BC_ID",
+   "r4": 17239039,
+   "r4a": 17239039,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:1140"
+  },
+  "A7R4_LUT_CATALOG_ABORT": {
+   "k": "A7R4_LUT_CATALOG_ABORT",
+   "r4": 257,
+   "r4a": 257,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:112"
+  },
+  "A7R4_LUT_CATALOG_COMMIT": {
+   "k": "A7R4_LUT_CATALOG_COMMIT",
+   "r4": 256,
+   "r4a": 256,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:111"
+  },
+  "A7R4_LUT_CATALOG_HOT_ABORT": {
+   "k": "A7R4_LUT_CATALOG_HOT_ABORT",
+   "r4": 609,
+   "r4a": 609,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:117"
+  },
+  "A7R4_LUT_CATALOG_HOT_BEGIN": {
+   "k": "A7R4_LUT_CATALOG_HOT_BEGIN",
+   "r4": 512,
+   "r4a": 512,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:114"
+  },
+  "A7R4_LUT_CATALOG_HOT_COMMIT": {
+   "k": "A7R4_LUT_CATALOG_HOT_COMMIT",
+   "r4": 608,
+   "r4a": 608,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:116"
+  },
+  "A7R4_LUT_CATALOG_HOT_SEL": {
+   "k": "A7R4_LUT_CATALOG_HOT_SEL",
+   "r4": 576,
+   "r4a": 576,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:115"
+  },
+  "A7R4_LUT_CATALOG_MATCH": {
+   "k": "A7R4_LUT_CATALOG_MATCH",
+   "r4": 258,
+   "r4a": 258,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:113"
+  },
+  "A7R4_LUT_FD_ADJ": {
+   "k": "A7R4_LUT_FD_ADJ",
+   "r4": 32346,
+   "r4a": 32346,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:17"
+  },
+  "A7R4_LUT_FD_APPLY": {
+   "k": "A7R4_LUT_FD_APPLY",
+   "r4": 32349,
+   "r4a": 32349,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:20"
+  },
+  "A7R4_LUT_FD_ASPECT43": {
+   "k": "A7R4_LUT_FD_ASPECT43",
+   "r4": 32352,
+   "r4a": 32352,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:23"
+  },
+  "A7R4_LUT_FD_BANK": {
+   "k": "A7R4_LUT_FD_BANK",
+   "r4": 32353,
+   "r4a": 32353,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:24"
+  },
+  "A7R4_LUT_FD_BULB14": {
+   "k": "A7R4_LUT_FD_BULB14",
+   "r4": 32351,
+   "r4a": 32351,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:22"
+  },
+  "A7R4_LUT_FD_CATALOG": {
+   "k": "A7R4_LUT_FD_CATALOG",
+   "r4": 32350,
+   "r4a": 32350,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:21"
+  },
+  "A7R4_LUT_FD_LOAD": {
+   "k": "A7R4_LUT_FD_LOAD",
+   "r4": 32348,
+   "r4a": 32348,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:19"
+  },
+  "A7R4_LUT_FD_LONGEXP": {
+   "k": "A7R4_LUT_FD_LONGEXP",
+   "r4": 32356,
+   "r4a": 32356,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:27"
+  },
+  "A7R4_LUT_FD_MASK": {
+   "k": "A7R4_LUT_FD_MASK",
+   "r4": 32344,
+   "r4a": 32344,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:15"
+  },
+  "A7R4_LUT_FD_SEL": {
+   "k": "A7R4_LUT_FD_SEL",
+   "r4": 32343,
+   "r4a": 32343,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:14"
+  },
+  "A7R4_LUT_FD_STAPLE": {
+   "k": "A7R4_LUT_FD_STAPLE",
+   "r4": 32355,
+   "r4a": 32355,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:26"
+  },
+  "A7R4_LUT_FD_STAT": {
+   "k": "A7R4_LUT_FD_STAT",
+   "r4": 32345,
+   "r4a": 32345,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:16"
+  },
+  "A7R4_LUT_FD_TONE": {
+   "k": "A7R4_LUT_FD_TONE",
+   "r4": 32347,
+   "r4a": 32347,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:18"
+  },
+  "A7R4_LUT_FD_VIDEO": {
+   "k": "A7R4_LUT_FD_VIDEO",
+   "r4": 32354,
+   "r4a": 32354,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:25"
+  },
+  "A7R4_VID_MAGIC": {
+   "k": "A7R4_VID_MAGIC",
+   "r4": 1447642161,
+   "r4a": 1447642161,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "kmod/a7r4_fl4_abi.h:84"
+  },
+  "A7R4_VU2_BSS_OFF": {
+   "k": "A7R4_VU2_BSS_OFF",
+   "r4": 12220448,
+   "r4a": 12247816,
+   "verdict": "FIX",
+   "evidence": "R4A .bss sh_addr",
+   "source": "src/modules/a7r3_native_tab7.c:1811"
+  },
+  "A7R4_VU2_DRRO_OFF": {
+   "k": "A7R4_VU2_DRRO_OFF",
+   "r4": 10304160,
+   "r4a": 10330544,
+   "verdict": "FIX",
+   "evidence": "R4A .data.rel.ro sh_addr",
+   "source": "src/modules/a7r3_native_tab7.c:1809"
+  },
+  "A7R4_VU2_DRRO_SIZE": {
+   "k": "A7R4_VU2_DRRO_SIZE",
+   "r4": 582152,
+   "r4a": 582784,
+   "verdict": "FIX",
+   "evidence": "R4A .data.rel.ro sh_size",
+   "source": "src/modules/a7r3_native_tab7.c:1810"
+  },
+  "A7R4_VU2_RW_OFF": {
+   "k": "A7R4_VU2_RW_OFF",
+   "r4": 10297344,
+   "r4a": 10323708,
+   "verdict": "FIX",
+   "evidence": "R4A RW PT_LOAD vaddr",
+   "source": "src/modules/a7r3_native_tab7.c:1807"
+  },
+  "A7R4_VU2_RW_SIZE": {
+   "k": "A7R4_VU2_RW_SIZE",
+   "r4": 2481608,
+   "r4a": 2482720,
+   "verdict": "FIX",
+   "evidence": "R4A RW PT_LOAD memsz",
+   "source": "src/modules/a7r3_native_tab7.c:1808"
+  },
+  "ACT_GRID_OFF_DISABLED": {
+   "k": "ACT_GRID_OFF_DISABLED",
+   "r4": 2056,
+   "r4a": 2056,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:28"
+  },
+  "ACT_GRID_OFF_PAS_GRID": {
+   "k": "ACT_GRID_OFF_PAS_GRID",
+   "r4": 472,
+   "r4a": 472,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:27"
+  },
+  "ADF_DEST_ID": {
+   "k": "ADF_DEST_ID",
+   "r4": 5767231,
+   "r4a": 5767231,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_shutter_sfx.c:29",
+   "prior_crosscheck": 5767231,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "ADF_UNIT_ID": {
+   "k": "ADF_UNIT_ID",
+   "r4": 43,
+   "r4a": 43,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_shutter_sfx.c:69"
+  },
+  "APP_UNIT_TYPE": {
+   "k": "APP_UNIT_TYPE",
+   "r4": 460823,
+   "r4a": 460823,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_shutter_sfx.c:70",
+   "prior_crosscheck": 460823,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "BIZ_ADFCH_CTOR": {
+   "k": "BIZ_ADFCH_CTOR",
+   "r4": 240101,
+   "r4a": 240101,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfChC1Et (STT_FUNC) -> 0x3a9e5",
+   "source": "src/modules/a7r3_shutter_sfx.c:23",
+   "prior_crosscheck": 240101,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_ADFCH_DTOR": {
+   "k": "BIZ_ADFCH_DTOR",
+   "r4": 238497,
+   "r4a": 238497,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfChD1Ev (STT_FUNC) -> 0x3a3a1",
+   "source": "src/modules/a7r3_shutter_sfx.c:24",
+   "prior_crosscheck": 238497,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_ADFCH_SYS_REQUEST": {
+   "k": "BIZ_ADFCH_SYS_REQUEST",
+   "r4": 242973,
+   "r4a": 242973,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfCh10SysRequestEhhhj (STT_FUNC) -> 0x3b51d",
+   "source": "src/modules/a7r3_shutter_sfx.c:27",
+   "prior_crosscheck": 242973,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_ADFCH_SYS_SETPATH": {
+   "k": "BIZ_ADFCH_SYS_SETPATH",
+   "r4": 242697,
+   "r4a": 242697,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfCh10SysSetPathEh (STT_FUNC) -> 0x3b409",
+   "source": "src/modules/a7r3_shutter_sfx.c:26",
+   "prior_crosscheck": 242697,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_ADFCH_SYS_SETTABLE": {
+   "k": "BIZ_ADFCH_SYS_SETTABLE",
+   "r4": 242353,
+   "r4a": 242353,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfCh11SysSetTableEjtjjhhh (STT_FUNC) -> 0x3b2b1",
+   "source": "src/modules/a7r3_shutter_sfx.c:25",
+   "prior_crosscheck": 242353,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_ADFCH_SYS_SETVOL": {
+   "k": "BIZ_ADFCH_SYS_SETVOL",
+   "r4": 243265,
+   "r4a": 243265,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5AdfCh12SysSetVolumeEhh (STT_FUNC) -> 0x3b641",
+   "source": "src/modules/a7r3_shutter_sfx.c:28",
+   "prior_crosscheck": 243265,
+   "prior_verdict": "FIX"
+  },
+  "BIZ_DFCH_SND_ASYNC": {
+   "k": "BIZ_DFCH_SND_ASYNC",
+   "r4": 211497,
+   "r4a": 211497,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS15DataflowInfraCh19sndAsyncDataflowMsgEPvtjj (STT_FUNC) -> 0x33a29",
+   "source": "src/modules/a7r3_shutter_sfx.c:22",
+   "prior_crosscheck": 211497,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_ALLOC_NEW": {
+   "k": "BIZ_DMMCH_ALLOC_NEW",
+   "r4": 220185,
+   "r4a": 220185,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmCh8allocNewEP17dmm_comp_alc_unitjtj (STT_FUNC) -> 0x35c19",
+   "source": "src/modules/a7r3_shutter_sfx.c:33",
+   "prior_crosscheck": 220185,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_CLOSE": {
+   "k": "BIZ_DMMCH_CLOSE",
+   "r4": 221241,
+   "r4a": 221241,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmCh5closeEP19dmm_comp_close_unitt (STT_FUNC) -> 0x36039",
+   "source": "src/modules/a7r3_shutter_sfx.c:35",
+   "prior_crosscheck": 221241,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_CTOR": {
+   "k": "BIZ_DMMCH_CTOR",
+   "r4": 220073,
+   "r4a": 220073,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmChC1Et (STT_FUNC) -> 0x35ba9",
+   "source": "src/modules/a7r3_shutter_sfx.c:31",
+   "prior_crosscheck": 220073,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_DTOR": {
+   "k": "BIZ_DMMCH_DTOR",
+   "r4": 219989,
+   "r4a": 219989,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmChD1Ev (STT_FUNC) -> 0x35b55",
+   "source": "src/modules/a7r3_shutter_sfx.c:32",
+   "prior_crosscheck": 219989,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_FREE": {
+   "k": "BIZ_DMMCH_FREE",
+   "r4": 221489,
+   "r4a": 221489,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmCh4freeEP18dmm_comp_free_unittt (STT_FUNC) -> 0x36131",
+   "source": "src/modules/a7r3_shutter_sfx.c:36",
+   "prior_crosscheck": 221489,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_DMMCH_OPEN": {
+   "k": "BIZ_DMMCH_OPEN",
+   "r4": 220977,
+   "r4a": 220977,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17OBJAVBBCBASECLASS5DmmCh4openEP18dmm_comp_open_unitttj (STT_FUNC) -> 0x35f31",
+   "source": "src/modules/a7r3_shutter_sfx.c:34",
+   "prior_crosscheck": 220977,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_PHYCMEM_CTOR": {
+   "k": "BIZ_PHYCMEM_CTOR",
+   "r4": 202653,
+   "r4a": 202653,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN12AvbbcPhycMemC1EjjNS_10CACHE_MODEEj (STT_FUNC) -> 0x3179d",
+   "source": "src/modules/a7r3_shutter_sfx.c:38",
+   "prior_crosscheck": 202653,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_PHYCMEM_DTOR": {
+   "k": "BIZ_PHYCMEM_DTOR",
+   "r4": 202517,
+   "r4a": 202517,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN12AvbbcPhycMemD1Ev (STT_FUNC) -> 0x31715",
+   "source": "src/modules/a7r3_shutter_sfx.c:40",
+   "prior_crosscheck": 202517,
+   "prior_verdict": "PASS"
+  },
+  "BIZ_PHYCMEM_GETLOG": {
+   "k": "BIZ_PHYCMEM_GETLOG",
+   "r4": 202229,
+   "r4a": 202229,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN12AvbbcPhycMem10GetLogAddrEv (STT_FUNC) -> 0x315f5",
+   "source": "src/modules/a7r3_shutter_sfx.c:39",
+   "prior_crosscheck": 202229,
+   "prior_verdict": "PASS"
+  },
+  "BKID_SILENT_SHUTTER": {
+   "k": "BKID_SILENT_SHUTTER",
+   "r4": 17238828,
+   "r4a": 17238828,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_shutter_sfx.c:19",
+   "prior_crosscheck": 17238828,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "CAT_OFF_FLAG": {
+   "k": "CAT_OFF_FLAG",
+   "r4": 500,
+   "r4a": 500,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:44"
+  },
+  "CAT_OFF_PAGE": {
+   "k": "CAT_OFF_PAGE",
+   "r4": 488,
+   "r4a": 488,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:42"
+  },
+  "CAT_OFF_PAGE_ROWS": {
+   "k": "CAT_OFF_PAGE_ROWS",
+   "r4": 484,
+   "r4a": 484,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:41"
+  },
+  "CAT_OFF_ROW": {
+   "k": "CAT_OFF_ROW",
+   "r4": 492,
+   "r4a": 492,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:43"
+  },
+  "CB_ID_PLAY_STILL_SINGLE": {
+   "k": "CB_ID_PLAY_STILL_SINGLE",
+   "r4": 1073741858,
+   "r4a": 1073741858,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:37"
+  },
+  "CB_ID_READ_STILL_SINGLE": {
+   "k": "CB_ID_READ_STILL_SINGLE",
+   "r4": 1073741957,
+   "r4a": 1073741957,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:38"
+  },
+  "COORD_VA": {
+   "k": "COORD_VA",
+   "r4": 1675456782,
+   "r4a": 1675549436,
+   "verdict": "FIX",
+   "evidence": "R4A av-cam wrapper 0x63dedad6 block at 0x63dedafc; decodes bl 0x63b10f0c + mov/mov + bl 0x63dee282; callees match R4 roles",
+   "source": "kmod/a7r4_fl4.c:9"
+  },
+  "EV_STATUS_INVALID": {
+   "k": "EV_STATUS_INVALID",
+   "r4": 2147483647,
+   "r4a": 2147483647,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:19"
+  },
+  "EV_STATUS_NOT_FOUND": {
+   "k": "EV_STATUS_NOT_FOUND",
+   "r4": 2147483646,
+   "r4a": 2147483646,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:20"
+  },
+  "EV_SYNTH_TAG": {
+   "k": "EV_SYNTH_TAG",
+   "r4": 1514012672,
+   "r4a": 1514012672,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:18"
+  },
+  "EXIF_BUF_SIZE": {
+   "k": "EXIF_BUF_SIZE",
+   "r4": 131072,
+   "r4a": 131072,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:39",
+   "prior_crosscheck": 131072,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "F32_480": {
+   "k": "F32_480",
+   "r4": 1139802112,
+   "r4a": 1139802112,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:39"
+  },
+  "F32_640": {
+   "k": "F32_640",
+   "r4": 1142947840,
+   "r4a": 1142947840,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:38"
+  },
+  "FBR_KEY_S1": {
+   "k": "FBR_KEY_S1",
+   "r4": 436207630,
+   "r4a": 436207630,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_focus_bracket.c:15"
+  },
+  "FBR_KEY_S2": {
+   "k": "FBR_KEY_S2",
+   "r4": 436207631,
+   "r4a": 436207631,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_focus_bracket.c:16"
+  },
+  "FB_FALLBACK_FLIP_A": {
+   "k": "FB_FALLBACK_FLIP_A",
+   "r4": 581464064,
+   "r4a": 581464064,
+   "verdict": "CARRY_R4",
+   "evidence": "R4 fallback physical address carried; only used when <2 dmm units parsed; runtime fallback not observed",
+   "source": "src/modules/a7r4_fb.c:17"
+  },
+  "FB_FALLBACK_FLIP_B": {
+   "k": "FB_FALLBACK_FLIP_B",
+   "r4": 582078464,
+   "r4a": 582078464,
+   "verdict": "CARRY_R4",
+   "evidence": "R4 fallback physical address carried; only used when <2 dmm units parsed; runtime fallback not observed",
+   "source": "src/modules/a7r4_fb.c:18"
+  },
+  "FB_UNIT_TYPE_FLIP": {
+   "k": "FB_UNIT_TYPE_FLIP",
+   "r4": 264494,
+   "r4a": 264494,
+   "verdict": "CARRY_R4",
+   "evidence": "R4 baseline constant carried; /proc/udm/dmm_units dynamic parser preferred; R4A dmm.ko present and libObj display table equal; runtime unit list not observed",
+   "source": "src/modules/a7r4_fb.c:15"
+  },
+  "FSYS_GET_DEV_MUTEX_ID": {
+   "k": "FSYS_GET_DEV_MUTEX_ID",
+   "r4": 94285,
+   "r4a": 94393,
+   "verdict": "FIX",
+   "evidence": "dynsym fsys_GetDeviceMutexId (STT_FUNC) -> 0x170b9",
+   "source": "src/modules/a7r3_shutter_sfx.c:44",
+   "prior_crosscheck": 94393,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_GET_DRV_FROM_PATH": {
+   "k": "FSYS_GET_DRV_FROM_PATH",
+   "r4": 94509,
+   "r4a": 94617,
+   "verdict": "FIX",
+   "evidence": "dynsym fsys_GetDriveInfoFromPath (STT_FUNC) -> 0x17199",
+   "source": "src/modules/a7r3_shutter_sfx.c:43",
+   "prior_crosscheck": 94617,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_GET_MOUNT_DRIVES": {
+   "k": "FSYS_GET_MOUNT_DRIVES",
+   "r4": 100209,
+   "r4a": 100317,
+   "verdict": "FIX",
+   "evidence": "dynsym Fsys_GetMountDrives (STT_FUNC) -> 0x187dd",
+   "source": "src/modules/a7r3_shutter_sfx.c:47",
+   "prior_crosscheck": 100317,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_PF2_FCLOSE": {
+   "k": "FSYS_PF2_FCLOSE",
+   "r4": 190729,
+   "r4a": 190465,
+   "verdict": "FIX",
+   "evidence": "dynsym pf2_fclose (STT_FUNC) -> 0x2e801",
+   "source": "src/modules/a7r3_shutter_sfx.c:52",
+   "prior_crosscheck": 190465,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_PF2_FOPEN": {
+   "k": "FSYS_PF2_FOPEN",
+   "r4": 191125,
+   "r4a": 190861,
+   "verdict": "FIX",
+   "evidence": "dynsym pf2_fopen (STT_FUNC) -> 0x2e98d",
+   "source": "src/modules/a7r3_shutter_sfx.c:50",
+   "prior_crosscheck": 190861,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_PF2_FREAD": {
+   "k": "FSYS_PF2_FREAD",
+   "r4": 191297,
+   "r4a": 191033,
+   "verdict": "FIX",
+   "evidence": "dynsym pf2_fread (STT_FUNC) -> 0x2ea39",
+   "source": "src/modules/a7r3_shutter_sfx.c:51",
+   "prior_crosscheck": 191033,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_PLT0_OFF": {
+   "k": "FSYS_PLT0_OFF",
+   "r4": 64512,
+   "r4a": 64464,
+   "verdict": "FIX",
+   "evidence": "fsys .plt sh_addr: R4=0xfc00 (addon 0xfc00) R4A=0xfbd0",
+   "source": "src/modules/a7r3_shutter_sfx.c:59"
+  },
+  "FSYS_PRFILE_FSFIRST": {
+   "k": "FSYS_PRFILE_FSFIRST",
+   "r4": 137545,
+   "r4a": 137657,
+   "verdict": "FIX",
+   "evidence": "dynsym PrFILE_fsfirst (STT_FUNC) -> 0x219b9",
+   "source": "src/modules/a7r3_shutter_sfx.c:48",
+   "prior_crosscheck": 137657,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_PRFILE_FSNEXT": {
+   "k": "FSYS_PRFILE_FSNEXT",
+   "r4": 138045,
+   "r4a": 138157,
+   "verdict": "FIX",
+   "evidence": "dynsym PrFILE_fsnext (STT_FUNC) -> 0x21bad",
+   "source": "src/modules/a7r3_shutter_sfx.c:49",
+   "prior_crosscheck": 138157,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_SET_CONTEXT": {
+   "k": "FSYS_SET_CONTEXT",
+   "r4": 158229,
+   "r4a": 157965,
+   "verdict": "FIX",
+   "evidence": "dynsym fsysDep_SetContext (STT_FUNC) -> 0x2690d",
+   "source": "src/modules/a7r3_shutter_sfx.c:46",
+   "prior_crosscheck": 157965,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_CLOSEDIR_GOT": {
+   "k": "FSYS_TNTFS_CLOSEDIR_GOT",
+   "r4": 451188,
+   "r4a": 450564,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_closedir -> R4A slot 0x6e004",
+   "source": "src/modules/a7r3_shutter_sfx.c:58",
+   "prior_crosscheck": 450564,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_FCLOSE_GOT": {
+   "k": "FSYS_TNTFS_FCLOSE_GOT",
+   "r4": 450728,
+   "r4a": 450104,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_fclose -> R4A slot 0x6de38",
+   "source": "src/modules/a7r3_shutter_sfx.c:55",
+   "prior_crosscheck": 450104,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_FOPEN_GOT": {
+   "k": "FSYS_TNTFS_FOPEN_GOT",
+   "r4": 450392,
+   "r4a": 449768,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_fopen -> R4A slot 0x6dce8",
+   "source": "src/modules/a7r3_shutter_sfx.c:53",
+   "prior_crosscheck": 449768,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_FREAD_GOT": {
+   "k": "FSYS_TNTFS_FREAD_GOT",
+   "r4": 450948,
+   "r4a": 450324,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_fread -> R4A slot 0x6df14",
+   "source": "src/modules/a7r3_shutter_sfx.c:54",
+   "prior_crosscheck": 450324,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_OPENDIR_GOT": {
+   "k": "FSYS_TNTFS_OPENDIR_GOT",
+   "r4": 452576,
+   "r4a": 451948,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_opendir -> R4A slot 0x6e56c",
+   "source": "src/modules/a7r3_shutter_sfx.c:56",
+   "prior_crosscheck": 451948,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_TNTFS_READDIR_GOT": {
+   "k": "FSYS_TNTFS_READDIR_GOT",
+   "r4": 451040,
+   "r4a": 450416,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=mcmn_drv_tntfs_readdir -> R4A slot 0x6df70",
+   "source": "src/modules/a7r3_shutter_sfx.c:57",
+   "prior_crosscheck": 450416,
+   "prior_verdict": "FIX"
+  },
+  "FSYS_UNLOCK_DEVICE": {
+   "k": "FSYS_UNLOCK_DEVICE",
+   "r4": 157897,
+   "r4a": 157633,
+   "verdict": "FIX",
+   "evidence": "dynsym fsysDep_UnlockDevice (STT_FUNC) -> 0x267c1",
+   "source": "src/modules/a7r3_shutter_sfx.c:45",
+   "prior_crosscheck": 157633,
+   "prior_verdict": "FIX"
+  },
+  "GAMMA_APPLY_R4": {
+   "k": "GAMMA_APPLY_R4",
+   "r4": 1673671309,
+   "r4a": 1673748885,
+   "verdict": "FIX",
+   "evidence": "R4A inner gamma_apply 0x63c36194 | Thumb bit; same prologue/args as R4 0x63c2328d",
+   "source": "kmod/a7r4_fl4_stub.c:32"
+  },
+  "GAMMA_CAVE_VA": {
+   "k": "GAMMA_CAVE_VA",
+   "r4": 1671166108,
+   "r4a": 1671168208,
+   "verdict": "FIX",
+   "evidence": "12 zero bytes in 16-byte .text alignment gap; preceded by unconditional b.w at 0x639c00cc and followed by next function at 0x639c00e0",
+   "source": "kmod/a7r4_fl4.c:16"
+  },
+  "GAMMA_SITE_VA": {
+   "k": "GAMMA_SITE_VA",
+   "r4": 1675702516,
+   "r4a": 1675799628,
+   "verdict": "FIX",
+   "evidence": "R4A av-cam function tail b.w 0x63c36194; original bytes 0bf6a2ba; inner gamma_apply 0x63c36194 matches R4 0x63c2328c prologue",
+   "source": "kmod/a7r4_fl4.c:12"
+  },
+  "GEN_ICON_SET_IMG_VT_IDX": {
+   "k": "GEN_ICON_SET_IMG_VT_IDX",
+   "r4": 260,
+   "r4a": 260,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:29"
+  },
+  "GEN_LINES_OFF_LINENUM": {
+   "k": "GEN_LINES_OFF_LINENUM",
+   "r4": 492,
+   "r4a": 492,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:36"
+  },
+  "GEN_LINES_OFF_SPRITE": {
+   "k": "GEN_LINES_OFF_SPRITE",
+   "r4": 348,
+   "r4a": 348,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:35"
+  },
+  "GRID_VA": {
+   "k": "GRID_VA",
+   "r4": 1675470628,
+   "r4a": 1675564628,
+   "verdict": "FIX",
+   "evidence": "R4A av-cam exact 12-byte fingerprint match (same bytes as R4 0x63dda724; only subsequent thunk differs)",
+   "source": "kmod/a7r4_fl4.c:10"
+  },
+  "GRP_OFF_FLAG": {
+   "k": "GRP_OFF_FLAG",
+   "r4": 500,
+   "r4a": 500,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:54"
+  },
+  "GRP_OFF_PAGE": {
+   "k": "GRP_OFF_PAGE",
+   "r4": 484,
+   "r4a": 484,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:52"
+  },
+  "GRP_OFF_PAGE_ROWS": {
+   "k": "GRP_OFF_PAGE_ROWS",
+   "r4": 480,
+   "r4a": 480,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:51"
+  },
+  "GRP_OFF_ROW": {
+   "k": "GRP_OFF_ROW",
+   "r4": 488,
+   "r4a": 488,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:53"
+  },
+  "LIBOBJ_BACKUP_READ_GOT": {
+   "k": "LIBOBJ_BACKUP_READ_GOT",
+   "r4": 20581840,
+   "r4a": 20654996,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=Backup_read -> R4A slot 0x13b2b94",
+   "source": "src/modules/a7r3_shutter_sfx.c:10",
+   "prior_crosscheck": 20654996,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_BACKUP_WRITE_GOT": {
+   "k": "LIBOBJ_BACKUP_WRITE_GOT",
+   "r4": 20574496,
+   "r4a": 20647608,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=Backup_write -> R4A slot 0x13b0eb8",
+   "source": "src/modules/a7r3_shutter_sfx.c:1736"
+  },
+  "LIBOBJ_BACKUP_WRITE_PLT": {
+   "k": "LIBOBJ_BACKUP_WRITE_PLT",
+   "r4": 1081836,
+   "r4a": 1085740,
+   "verdict": "FIX",
+   "evidence": "PLT stub sym=Backup_write -> 0x10912c",
+   "source": "src/modules/a7r3_shutter_sfx.c:1737"
+  },
+  "LIBOBJ_GET_EV_GOT": {
+   "k": "LIBOBJ_GET_EV_GOT",
+   "r4": 20576472,
+   "r4a": 20649604,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN10InfraInput14GetEventStatusEiiP16_InfraInputEvent -> R4A slot 0x13b1684",
+   "source": "src/core/a7r3_input.c:10",
+   "prior_crosscheck": 20649604,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_GET_EV_REAL": {
+   "k": "LIBOBJ_GET_EV_REAL",
+   "r4": 9156633,
+   "r4a": 9237393,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN10InfraInput14GetEventStatusEiiP16_InfraInputEvent (STT_FUNC) -> 0x8cf391",
+   "source": "src/core/a7r3_input.c:12",
+   "prior_crosscheck": 9237393,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_GET_PHY_GOT": {
+   "k": "LIBOBJ_GET_PHY_GOT",
+   "r4": 20584116,
+   "r4a": 20657288,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN10InfraInput15GetPhyKeyStatusEiP21_InfraInputPhyKeyData -> R4A slot 0x13b3488",
+   "source": "src/core/a7r3_input.c:9",
+   "prior_crosscheck": 20657288,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_GET_PHY_REAL": {
+   "k": "LIBOBJ_GET_PHY_REAL",
+   "r4": 9152437,
+   "r4a": 9233197,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN10InfraInput15GetPhyKeyStatusEiP21_InfraInputPhyKeyData (STT_FUNC) -> 0x8ce32d",
+   "source": "src/core/a7r3_input.c:11",
+   "prior_crosscheck": 9233197,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_GET_RESID_GOT": {
+   "k": "LIBOBJ_GET_RESID_GOT",
+   "r4": 20574792,
+   "r4a": 20647904,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZNK5libra9RecordPtr8getResIDEv -> R4A slot 0x13b0fe0",
+   "source": "src/modules/a7r4_dual_hud.c:12",
+   "prior_crosscheck": 20647904,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_GET_RESID_REAL": {
+   "k": "LIBOBJ_GET_RESID_REAL",
+   "r4": 8391817,
+   "r4a": 8837857,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZNK5libra9RecordPtr8getResIDEv (STT_FUNC) -> 0x86dae1",
+   "source": "src/modules/a7r4_dual_hud.c:14",
+   "prior_crosscheck": 8837857,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_ICON_SET_FILTER": {
+   "k": "LIBOBJ_ICON_SET_FILTER",
+   "r4": 4238649,
+   "r4a": 1243913,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN8GEN_Icon14setImageFilterEb (STT_FUNC) -> 0x12fb09",
+   "source": "src/modules/a7r3_native_tab7.c:45",
+   "prior_crosscheck": 1243913,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_ICON_SET_SCALING": {
+   "k": "LIBOBJ_ICON_SET_SCALING",
+   "r4": 4238071,
+   "r4a": 1243335,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN8GEN_Icon14setScalingFlagEb (STT_FUNC) -> 0x12f8c7",
+   "source": "src/modules/a7r3_native_tab7.c:44",
+   "prior_crosscheck": 1243335,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_INFRAINPUT_PTR": {
+   "k": "LIBOBJ_INFRAINPUT_PTR",
+   "r4": 21360952,
+   "r4a": 21435644,
+   "verdict": "FIX",
+   "evidence": "getter:InfraInput#GetInstance _ZN10InfraInput11GetInstanceEv: R4 computes 0x145f138 (addon 0x145f138); R4A computes 0x14714fc",
+   "source": "src/core/a7r3_input.c:14",
+   "prior_crosscheck": 21435644,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_INFRATP_PTR": {
+   "k": "LIBOBJ_INFRATP_PTR",
+   "r4": 21360908,
+   "r4a": 21435600,
+   "verdict": "FIX",
+   "evidence": "getter:InfraTp#GetInstance _ZN7InfraTp11GetInstanceEv: R4 computes 0x145f10c (addon 0x145f10c); R4A computes 0x14714d0",
+   "source": "src/core/a7r3_input.c:13",
+   "prior_crosscheck": 21435600,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_IOCTL_GOT": {
+   "k": "LIBOBJ_IOCTL_GOT",
+   "r4": 20584444,
+   "r4a": 20657616,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=ioctl -> R4A slot 0x13b35d0",
+   "source": "src/modules/a7r4_fb.c:14"
+  },
+  "LIBOBJ_OBJMSG_GETID_GOT": {
+   "k": "LIBOBJ_OBJMSG_GETID_GOT",
+   "r4": 20581712,
+   "r4a": 20654864,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZNK3MWF6ObjMsg12GetMessageIdEv -> R4A slot 0x13b2b10",
+   "source": "src/modules/a7r3_shutter_sfx.c:8",
+   "prior_crosscheck": 20654864,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_OBJMSG_GETPRM_GOT": {
+   "k": "LIBOBJ_OBJMSG_GETPRM_GOT",
+   "r4": 20578656,
+   "r4a": 20651792,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZNK3MWF6ObjMsg8GetParamEjNS_5Param4TypeE -> R4A slot 0x13b1f10",
+   "source": "src/modules/a7r3_shutter_sfx.c:9",
+   "prior_crosscheck": 20651792,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_OSAL_FREE_GOT": {
+   "k": "LIBOBJ_OSAL_FREE_GOT",
+   "r4": 20583624,
+   "r4a": 20656788,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=osal_free_msg -> R4A slot 0x13b3294",
+   "source": "src/core/a7r3_input.c:6",
+   "prior_crosscheck": 20656788,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_OSAL_RCV_GOT": {
+   "k": "LIBOBJ_OSAL_RCV_GOT",
+   "r4": 20583916,
+   "r4a": 20657084,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=osal_rcv_msg_tmo -> R4A slot 0x13b33bc",
+   "source": "src/core/a7r3_input.c:5",
+   "prior_crosscheck": 20657084,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_OSAL_SND_GOT": {
+   "k": "LIBOBJ_OSAL_SND_GOT",
+   "r4": 20584388,
+   "r4a": 20657560,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=osal_snd_msg -> R4A slot 0x13b3598",
+   "source": "src/core/a7r3_input.c:8",
+   "prior_crosscheck": 20657560,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_OSAL_VALLOC_GOT": {
+   "k": "LIBOBJ_OSAL_VALLOC_GOT",
+   "r4": 20582504,
+   "r4a": 20655660,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=osal_valloc_msg_wait -> R4A slot 0x13b2e2c",
+   "source": "src/core/a7r3_input.c:7",
+   "prior_crosscheck": 20655660,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_PARSER_CALL_RET": {
+   "k": "LIBOBJ_PARSER_CALL_RET",
+   "r4": 6255938,
+   "r4a": 6251886,
+   "verdict": "STRUCT_OK",
+   "evidence": "PLT _ZNK5libra9RecordPtr8getResIDEv call-return: R4 owner 0x5f74ec site 0x5f753e -> R4A owner 0x5f6518 (sim=1.000) site 0x5f656a; offset R4=0x52 R4A=0x52",
+   "source": "src/modules/a7r4_dual_hud.c:16",
+   "prior_crosscheck": 6251886,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_PLAY_SINGLE_GOT": {
+   "k": "LIBOBJ_PLAY_SINGLE_GOT",
+   "r4": 20579608,
+   "r4a": 20652748,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN5MprIf15PlayStillSingleEmN3MPR7EntryIdEmPNS_13PlayStillCtrlEPNS0_10BufferAreaEbPNS0_14RawDevelopInfoE -> R4A slot 0x13b22cc",
+   "source": "src/modules/a7r4_pbctx.c:35",
+   "prior_crosscheck": 20652748,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_RECCNT_PARSE_REAL": {
+   "k": "LIBOBJ_RECCNT_PARSE_REAL",
+   "r4": 9257125,
+   "r4a": 9339069,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot LIBOBJ_RECCNT_PARSE_SLOT (R4A slot 0x139c418) word=0x8e80bd",
+   "source": "src/modules/a7r3_shutter_sfx.c:7",
+   "prior_crosscheck": 9339069,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_RECCNT_PARSE_SLOT": {
+   "k": "LIBOBJ_RECCNT_PARSE_SLOT",
+   "r4": 20489848,
+   "r4a": 20562968,
+   "verdict": "CROSS_VERIFIED",
+   "evidence": "libObj.so data.rel.ro slot candidate-set 16736; hypothesis 0x139c418 verified: target-sim=1.000, neighbor-sim>=0.95 x8/8; R4A slot=0x139c418 target=0x8e80bd",
+   "source": "src/modules/a7r3_shutter_sfx.c:6",
+   "prior_crosscheck": 20562968,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_REC_DTOR_GOT": {
+   "k": "LIBOBJ_REC_DTOR_GOT",
+   "r4": 20574628,
+   "r4a": 20647740,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN5libra9RecordPtrD1Ev -> R4A slot 0x13b0f3c",
+   "source": "src/modules/a7r4_dual_hud.c:13",
+   "prior_crosscheck": 20647740,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_REC_DTOR_REAL": {
+   "k": "LIBOBJ_REC_DTOR_REAL",
+   "r4": 8391803,
+   "r4a": 8837843,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN5libra9RecordPtrD1Ev (STT_FUNC) -> 0x86dad3",
+   "source": "src/modules/a7r4_dual_hud.c:15",
+   "prior_crosscheck": 8837843,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_RES_GET_IMG_SIZE": {
+   "k": "LIBOBJ_RES_GET_IMG_SIZE",
+   "r4": 6413305,
+   "r4a": 6416889,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN2ux6resmgr15ResourceManager12getImageSizeEjRtS2_ (STT_FUNC) -> 0x61e9f9",
+   "source": "src/modules/a7r3_native_tab7.c:46",
+   "prior_crosscheck": 6416889,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_SYSSND_RESUME_REAL": {
+   "k": "LIBOBJ_SYSSND_RESUME_REAL",
+   "r4": 2764041,
+   "r4a": 3206513,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot LIBOBJ_SYSSND_RESUME_SLOT (R4A slot 0x137d4f0) word=0x30ed71",
+   "source": "src/modules/a7r3_shutter_sfx.c:14",
+   "prior_crosscheck": 3206513,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_SYSSND_RESUME_SLOT": {
+   "k": "LIBOBJ_SYSSND_RESUME_SLOT",
+   "r4": 20333688,
+   "r4a": 20436208,
+   "verdict": "STRUCT_OK",
+   "evidence": "libObj.so data.rel.ro slot reloc-context scored 2 candidates, sim=1.000; R4A slot=0x137d4f0 target=0x30ed71",
+   "source": "src/modules/a7r3_shutter_sfx.c:13",
+   "prior_crosscheck": 20436208,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_SYSSND_STOP_REAL": {
+   "k": "LIBOBJ_SYSSND_STOP_REAL",
+   "r4": 2764325,
+   "r4a": 3206797,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot LIBOBJ_SYSSND_STOP_SLOT (R4A slot 0x137d4d0) word=0x30ee8d",
+   "source": "src/modules/a7r3_shutter_sfx.c:12",
+   "prior_crosscheck": 3206797,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_SYSSND_STOP_SLOT": {
+   "k": "LIBOBJ_SYSSND_STOP_SLOT",
+   "r4": 20333656,
+   "r4a": 20436176,
+   "verdict": "STRUCT_OK",
+   "evidence": "libObj.so data.rel.ro slot reloc-context scored 5 candidates, sim=1.000; R4A slot=0x137d4d0 target=0x30ee8d",
+   "source": "src/modules/a7r3_shutter_sfx.c:11",
+   "prior_crosscheck": 20436176,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_SYSSND_SUSPEND_REAL": {
+   "k": "LIBOBJ_SYSSND_SUSPEND_REAL",
+   "r4": 2763609,
+   "r4a": 3206081,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot LIBOBJ_SYSSND_SUSPEND_SLOT (R4A slot 0x137d4f4) word=0x30ebc1",
+   "source": "src/modules/a7r3_shutter_sfx.c:16",
+   "prior_crosscheck": 3206081,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_SYSSND_SUSPEND_SLOT": {
+   "k": "LIBOBJ_SYSSND_SUSPEND_SLOT",
+   "r4": 20333692,
+   "r4a": 20436212,
+   "verdict": "STRUCT_OK",
+   "evidence": "libObj.so data.rel.ro slot reloc-context scored 2 candidates, sim=1.000; R4A slot=0x137d4f4 target=0x30ebc1",
+   "source": "src/modules/a7r3_shutter_sfx.c:15",
+   "prior_crosscheck": 20436212,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "LIBOBJ_TEXT_SETSTR_CSTR_REAL": {
+   "k": "LIBOBJ_TEXT_SETSTR_CSTR_REAL",
+   "r4": 6502329,
+   "r4a": 6505913,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN2ux6gfxeng10TextSprite9setStringEPKc (STT_FUNC) -> 0x6345b9",
+   "source": "src/modules/a7r3_native_tab7.c:43",
+   "prior_crosscheck": 6505913,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_TEXT_SETSTR_ID_GOT": {
+   "k": "LIBOBJ_TEXT_SETSTR_ID_GOT",
+   "r4": 20576068,
+   "r4a": 20649192,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN2ux6gfxeng10TextSprite9setStringEj -> R4A slot 0x13b14e8",
+   "source": "src/modules/a7r3_native_tab7.c:41",
+   "prior_crosscheck": 20649192,
+   "prior_verdict": "FIX"
+  },
+  "LIBOBJ_TEXT_SETSTR_ID_REAL": {
+   "k": "LIBOBJ_TEXT_SETSTR_ID_REAL",
+   "r4": 6501921,
+   "r4a": 6505505,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN2ux6gfxeng10TextSprite9setStringEj (STT_FUNC) -> 0x634421",
+   "source": "src/modules/a7r3_native_tab7.c:42",
+   "prior_crosscheck": 6505505,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_CLOSEDIR": {
+   "k": "MC_TNTFS_CLOSEDIR",
+   "r4": 107461,
+   "r4a": 107461,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_closedir (STT_FUNC) -> 0x1a3c5",
+   "source": "src/modules/a7r3_shutter_sfx.c:63",
+   "prior_crosscheck": 107461,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_FCLOSE": {
+   "k": "MC_TNTFS_FCLOSE",
+   "r4": 109505,
+   "r4a": 109505,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_fclose (STT_FUNC) -> 0x1abc1",
+   "source": "src/modules/a7r3_shutter_sfx.c:66",
+   "prior_crosscheck": 109505,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_FOPEN": {
+   "k": "MC_TNTFS_FOPEN",
+   "r4": 109209,
+   "r4a": 109209,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_fopen (STT_FUNC) -> 0x1aa99",
+   "source": "src/modules/a7r3_shutter_sfx.c:65",
+   "prior_crosscheck": 109209,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_FREAD": {
+   "k": "MC_TNTFS_FREAD",
+   "r4": 109693,
+   "r4a": 109693,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_fread (STT_FUNC) -> 0x1ac7d",
+   "source": "src/modules/a7r3_shutter_sfx.c:67",
+   "prior_crosscheck": 109693,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_OPENDIR": {
+   "k": "MC_TNTFS_OPENDIR",
+   "r4": 107201,
+   "r4a": 107201,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_opendir (STT_FUNC) -> 0x1a2c1",
+   "source": "src/modules/a7r3_shutter_sfx.c:62",
+   "prior_crosscheck": 107201,
+   "prior_verdict": "FIX"
+  },
+  "MC_TNTFS_READDIR": {
+   "k": "MC_TNTFS_READDIR",
+   "r4": 107649,
+   "r4a": 107649,
+   "verdict": "FIX",
+   "evidence": "dynsym mcmn_drv_tntfs_readdir (STT_FUNC) -> 0x1a481",
+   "source": "src/modules/a7r3_shutter_sfx.c:64",
+   "prior_crosscheck": 107649,
+   "prior_verdict": "FIX"
+  },
+  "MLT_OFF_CAT": {
+   "k": "MLT_OFF_CAT",
+   "r4": 496,
+   "r4a": 496,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:31"
+  },
+  "MLT_OFF_CAT_FLAG": {
+   "k": "MLT_OFF_CAT_FLAG",
+   "r4": 512,
+   "r4a": 512,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:34"
+  },
+  "MLT_OFF_NAV_FLAG": {
+   "k": "MLT_OFF_NAV_FLAG",
+   "r4": 472,
+   "r4a": 472,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:33"
+  },
+  "MLT_OFF_PAGE": {
+   "k": "MLT_OFF_PAGE",
+   "r4": 500,
+   "r4a": 500,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:32"
+  },
+  "MPR_FEACORE_PTR_OFF": {
+   "k": "MPR_FEACORE_PTR_OFF",
+   "r4": 9177264,
+   "r4a": 9090112,
+   "verdict": "STRUCT_OK",
+   "evidence": "_ZN9MprIfMcmd15SetCoreInstanceEP7FeaCore: R4 literal=0x8c08b0->0x153c1b0 (addon 0x8c08b0); R4A literal=0x8ab440->0x152ac24",
+   "source": "src/modules/a7r4_pb_focus.c:21",
+   "prior_crosscheck": 9090112,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "MPR_FEACORE_SENDCB_REAL": {
+   "k": "MPR_FEACORE_SENDCB_REAL",
+   "r4": 5483001,
+   "r4a": 5419201,
+   "verdict": "STRUCT_OK",
+   "evidence": "FeaCore primary vptr R4=0xa71210 R4A=0xa5f6c0; slot[7] R4=0x53a9f9 (addon 0x53a9f9) R4A=0x52b0c1",
+   "source": "src/modules/a7r4_pb_focus.c:23",
+   "prior_crosscheck": 5419201,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "MPR_FEACORE_VPTR_OFF": {
+   "k": "MPR_FEACORE_VPTR_OFF",
+   "r4": 10949136,
+   "r4a": 10876608,
+   "verdict": "STRUCT_OK",
+   "evidence": "mpr FeaCore primary-vptr=0xa5f6c0; R4 slot off=+0x0; R4A slot=0xa5f6c0 target=0x52afc5 token-sim=1.000",
+   "source": "src/modules/a7r4_pb_focus.c:22",
+   "prior_crosscheck": 10876608,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "MPR_PLAY_SINGLE_REAL": {
+   "k": "MPR_PLAY_SINGLE_REAL",
+   "r4": 9236645,
+   "r4a": 9060073,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN5MprIf15PlayStillSingleEmN3MPR7EntryIdEmPNS_13PlayStillCtrlEPNS0_10BufferAreaEbPNS0_14RawDevelopInfoE (STT_FUNC) -> 0x8a3ee9",
+   "source": "src/modules/a7r4_pbctx.c:36",
+   "prior_crosscheck": 9060073,
+   "prior_verdict": "FIX"
+  },
+  "OBJ_GET_EVENT_ID": {
+   "k": "OBJ_GET_EVENT_ID",
+   "r4": 4442365,
+   "r4a": 1452993,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZNK20LayoutableWidgetBase10GetEventIdEv (STT_FUNC) -> 0x162bc1",
+   "source": "src/modules/a7r3_frame_mask.c:20",
+   "prior_crosscheck": 1452993,
+   "prior_verdict": "FIX"
+  },
+  "OBJ_LINES_DRAW": {
+   "k": "OBJ_LINES_DRAW",
+   "r4": 4481293,
+   "r4a": 1493685,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN9GEN_Lines8drawLineEhN2ux4core7Vector2Eff (STT_FUNC) -> 0x16cab5",
+   "source": "src/modules/a7r3_frame_mask.c:22",
+   "prior_crosscheck": 1493685,
+   "prior_verdict": "FIX"
+  },
+  "OBJ_LINES_SET_NUM": {
+   "k": "OBJ_LINES_SET_NUM",
+   "r4": 4481685,
+   "r4a": 1494077,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN9GEN_Lines10setLineNumEh (STT_FUNC) -> 0x16cc3d",
+   "source": "src/modules/a7r3_frame_mask.c:23",
+   "prior_crosscheck": 1494077,
+   "prior_verdict": "FIX"
+  },
+  "OBJ_SET_DISP_STATE": {
+   "k": "OBJ_SET_DISP_STATE",
+   "r4": 4443169,
+   "r4a": 1453797,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN20LayoutableWidgetBase12setDispStateEb (STT_FUNC) -> 0x162ee5",
+   "source": "src/modules/a7r3_frame_mask.c:21",
+   "prior_crosscheck": 1453797,
+   "prior_verdict": "FIX"
+  },
+  "OBJ_SPRITE_SET_COLOR": {
+   "k": "OBJ_SPRITE_SET_COLOR",
+   "r4": 6525821,
+   "r4a": 6529405,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN2ux6gfxeng6Sprite12setRectColorEtRKN6stella6CColorE (STT_FUNC) -> 0x63a17d",
+   "source": "src/modules/a7r3_frame_mask.c:24",
+   "prior_crosscheck": 6529405,
+   "prior_verdict": "FIX"
+  },
+  "PAS_GRID_OFF_DISPSTATE": {
+   "k": "PAS_GRID_OFF_DISPSTATE",
+   "r4": 348,
+   "r4a": 348,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:29"
+  },
+  "PAS_GRID_OFF_GH": {
+   "k": "PAS_GRID_OFF_GH",
+   "r4": 488,
+   "r4a": 488,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:31"
+  },
+  "PAS_GRID_OFF_GW": {
+   "k": "PAS_GRID_OFF_GW",
+   "r4": 484,
+   "r4a": 484,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:30"
+  },
+  "PAS_GRID_OFF_GX": {
+   "k": "PAS_GRID_OFF_GX",
+   "r4": 1552,
+   "r4a": 1552,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:33"
+  },
+  "PAS_GRID_OFF_GY": {
+   "k": "PAS_GRID_OFF_GY",
+   "r4": 1556,
+   "r4a": 1556,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:34"
+  },
+  "PAS_GRID_OFF_LINES": {
+   "k": "PAS_GRID_OFF_LINES",
+   "r4": 496,
+   "r4a": 496,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_frame_mask.c:32"
+  },
+  "PGAMMA_VA": {
+   "k": "PGAMMA_VA",
+   "r4": 1675651276,
+   "r4a": 1675744106,
+   "verdict": "FIX",
+   "evidence": "R4A av-cam exact 14-byte fingerprint match (same bytes as R4 0x63e068cc; preview continues after blx at 0x63e1d378 -> 0x63e1d37c)",
+   "source": "kmod/a7r4_fl4.c:11"
+  },
+  "PROC_ID_EXT_BASE": {
+   "k": "PROC_ID_EXT_BASE",
+   "r4": 32513,
+   "r4a": 32513,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:60"
+  },
+  "PROC_ID_EXT_DUAL_HUD": {
+   "k": "PROC_ID_EXT_DUAL_HUD",
+   "r4": 32514,
+   "r4a": 32514,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:62"
+  },
+  "PROC_ID_EXT_EV_SHIELD": {
+   "k": "PROC_ID_EXT_EV_SHIELD",
+   "r4": 32513,
+   "r4a": 32513,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:61"
+  },
+  "PROC_ID_EXT_FB_COUNT": {
+   "k": "PROC_ID_EXT_FB_COUNT",
+   "r4": 32535,
+   "r4a": 32535,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:83"
+  },
+  "PROC_ID_EXT_FB_DIR": {
+   "k": "PROC_ID_EXT_FB_DIR",
+   "r4": 32537,
+   "r4a": 32537,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:85"
+  },
+  "PROC_ID_EXT_FB_START": {
+   "k": "PROC_ID_EXT_FB_START",
+   "r4": 32538,
+   "r4a": 32538,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:86"
+  },
+  "PROC_ID_EXT_FB_STEP": {
+   "k": "PROC_ID_EXT_FB_STEP",
+   "r4": 32536,
+   "r4a": 32536,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:84"
+  },
+  "PROC_ID_EXT_FB_STOP": {
+   "k": "PROC_ID_EXT_FB_STOP",
+   "r4": 32539,
+   "r4a": 32539,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:87"
+  },
+  "PROC_ID_EXT_FRAME_MASK": {
+   "k": "PROC_ID_EXT_FRAME_MASK",
+   "r4": 32523,
+   "r4a": 32523,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:71"
+  },
+  "PROC_ID_EXT_FRAME_MASK_STYLE": {
+   "k": "PROC_ID_EXT_FRAME_MASK_STYLE",
+   "r4": 32524,
+   "r4a": 32524,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:72"
+  },
+  "PROC_ID_EXT_LUT_CONTRAST": {
+   "k": "PROC_ID_EXT_LUT_CONTRAST",
+   "r4": 32527,
+   "r4a": 32527,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:75"
+  },
+  "PROC_ID_EXT_LUT_ENABLE": {
+   "k": "PROC_ID_EXT_LUT_ENABLE",
+   "r4": 32540,
+   "r4a": 32540,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:88"
+  },
+  "PROC_ID_EXT_LUT_FADE": {
+   "k": "PROC_ID_EXT_LUT_FADE",
+   "r4": 32529,
+   "r4a": 32529,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:77"
+  },
+  "PROC_ID_EXT_LUT_HIGHLIGHTS": {
+   "k": "PROC_ID_EXT_LUT_HIGHLIGHTS",
+   "r4": 32530,
+   "r4a": 32530,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:78"
+  },
+  "PROC_ID_EXT_LUT_MODE": {
+   "k": "PROC_ID_EXT_LUT_MODE",
+   "r4": 32534,
+   "r4a": 32534,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:82"
+  },
+  "PROC_ID_EXT_LUT_PACK": {
+   "k": "PROC_ID_EXT_LUT_PACK",
+   "r4": 32532,
+   "r4a": 32532,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:80"
+  },
+  "PROC_ID_EXT_LUT_RESCAN": {
+   "k": "PROC_ID_EXT_LUT_RESCAN",
+   "r4": 32533,
+   "r4a": 32533,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:81"
+  },
+  "PROC_ID_EXT_LUT_SAT": {
+   "k": "PROC_ID_EXT_LUT_SAT",
+   "r4": 32528,
+   "r4a": 32528,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:76"
+  },
+  "PROC_ID_EXT_LUT_SELECT": {
+   "k": "PROC_ID_EXT_LUT_SELECT",
+   "r4": 32525,
+   "r4a": 32525,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:73"
+  },
+  "PROC_ID_EXT_LUT_SHADOWS": {
+   "k": "PROC_ID_EXT_LUT_SHADOWS",
+   "r4": 32531,
+   "r4a": 32531,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:79"
+  },
+  "PROC_ID_EXT_LUT_STRENGTH": {
+   "k": "PROC_ID_EXT_LUT_STRENGTH",
+   "r4": 32526,
+   "r4a": 32526,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:74"
+  },
+  "PROC_ID_EXT_MAX": {
+   "k": "PROC_ID_EXT_MAX",
+   "r4": 32540,
+   "r4a": 32540,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:89"
+  },
+  "PROC_ID_EXT_MENU_TOUCH": {
+   "k": "PROC_ID_EXT_MENU_TOUCH",
+   "r4": 32522,
+   "r4a": 32522,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:70"
+  },
+  "PROC_ID_EXT_PB_FOCUS": {
+   "k": "PROC_ID_EXT_PB_FOCUS",
+   "r4": 32515,
+   "r4a": 32515,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:63"
+  },
+  "PROC_ID_EXT_RESET_ALL": {
+   "k": "PROC_ID_EXT_RESET_ALL",
+   "r4": 32521,
+   "r4a": 32521,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:69"
+  },
+  "PROC_ID_EXT_SFX_ENABLE": {
+   "k": "PROC_ID_EXT_SFX_ENABLE",
+   "r4": 32516,
+   "r4a": 32516,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:64"
+  },
+  "PROC_ID_EXT_SFX_PREVIEW": {
+   "k": "PROC_ID_EXT_SFX_PREVIEW",
+   "r4": 32518,
+   "r4a": 32518,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:66"
+  },
+  "PROC_ID_EXT_SFX_RESCAN": {
+   "k": "PROC_ID_EXT_SFX_RESCAN",
+   "r4": 32520,
+   "r4a": 32520,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:68"
+  },
+  "PROC_ID_EXT_SFX_SELECT": {
+   "k": "PROC_ID_EXT_SFX_SELECT",
+   "r4": 32519,
+   "r4a": 32519,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:67"
+  },
+  "PROC_ID_EXT_SFX_VOL": {
+   "k": "PROC_ID_EXT_SFX_VOL",
+   "r4": 32517,
+   "r4a": 32517,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:65"
+  },
+  "QID_INPUT_ALT": {
+   "k": "QID_INPUT_ALT",
+   "r4": 8028236,
+   "r4a": 8028236,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:17"
+  },
+  "QID_INPUT_MAIN": {
+   "k": "QID_INPUT_MAIN",
+   "r4": 7995424,
+   "r4a": 7995424,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:15",
+   "prior_crosscheck": 7995424,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "QID_TP_MAIN": {
+   "k": "QID_TP_MAIN",
+   "r4": 8060966,
+   "r4a": 8060966,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/core/a7r3_input.c:16",
+   "prior_crosscheck": 8060966,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "RES_ID_LEVEL_OUTER": {
+   "k": "RES_ID_LEVEL_OUTER",
+   "r4": 33587241,
+   "r4a": 33587241,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_dual_hud.c:24",
+   "prior_crosscheck": 33587241,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_ICON_OFF": {
+   "k": "SONY_ICON_OFF",
+   "r4": 34399356,
+   "r4a": 34399356,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:55",
+   "prior_crosscheck": 34399356,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_ICON_ON": {
+   "k": "SONY_ICON_ON",
+   "r4": 34399358,
+   "r4a": 34399358,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:54",
+   "prior_crosscheck": 34399358,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_STAT_OFF": {
+   "k": "SONY_STAT_OFF",
+   "r4": 34399377,
+   "r4a": 34399377,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:57",
+   "prior_crosscheck": 34399377,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_STAT_ON": {
+   "k": "SONY_STAT_ON",
+   "r4": 34399357,
+   "r4a": 34399357,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:56",
+   "prior_crosscheck": 34399357,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_STR_OFF": {
+   "k": "SONY_STR_OFF",
+   "r4": 33874130,
+   "r4a": 33874130,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:53",
+   "prior_crosscheck": 33874130,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_STR_ON": {
+   "k": "SONY_STR_ON",
+   "r4": 33874185,
+   "r4a": 33874185,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:52",
+   "prior_crosscheck": 33874185,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_TAB7_BG_NORM": {
+   "k": "SONY_TAB7_BG_NORM",
+   "r4": 33937845,
+   "r4a": 33937845,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:48",
+   "prior_crosscheck": 33937845,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_TAB7_FG_ICON": {
+   "k": "SONY_TAB7_FG_ICON",
+   "r4": 33934201,
+   "r4a": 33934201,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:49",
+   "prior_crosscheck": 33934201,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "SONY_TAB_BG_6TAB": {
+   "k": "SONY_TAB_BG_6TAB",
+   "r4": 34390342,
+   "r4a": 34390342,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:30",
+   "prior_crosscheck": 34390342,
+   "prior_verdict": "CONST_KEEP"
+  },
+  "STR_SYN_BASE": {
+   "k": "STR_SYN_BASE",
+   "r4": 2130771968,
+   "r4a": 2130771968,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:92"
+  },
+  "STR_SYN_DUAL_HUD_G": {
+   "k": "STR_SYN_DUAL_HUD_G",
+   "r4": 2130771973,
+   "r4a": 2130771973,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:97"
+  },
+  "STR_SYN_DUAL_HUD_T": {
+   "k": "STR_SYN_DUAL_HUD_T",
+   "r4": 2130771972,
+   "r4a": 2130771972,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:96"
+  },
+  "STR_SYN_EV_SHIELD_G": {
+   "k": "STR_SYN_EV_SHIELD_G",
+   "r4": 2130771971,
+   "r4a": 2130771971,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:95"
+  },
+  "STR_SYN_EV_SHIELD_T": {
+   "k": "STR_SYN_EV_SHIELD_T",
+   "r4": 2130771970,
+   "r4a": 2130771970,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:94"
+  },
+  "STR_SYN_FB_CANCEL": {
+   "k": "STR_SYN_FB_CANCEL",
+   "r4": 2130772450,
+   "r4a": 2130772450,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:183"
+  },
+  "STR_SYN_FB_COUNT_BASE": {
+   "k": "STR_SYN_FB_COUNT_BASE",
+   "r4": 2130772416,
+   "r4a": 2130772416,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:180"
+  },
+  "STR_SYN_FB_COUNT_G": {
+   "k": "STR_SYN_FB_COUNT_G",
+   "r4": 2130772369,
+   "r4a": 2130772369,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:169"
+  },
+  "STR_SYN_FB_COUNT_T": {
+   "k": "STR_SYN_FB_COUNT_T",
+   "r4": 2130772368,
+   "r4a": 2130772368,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:168"
+  },
+  "STR_SYN_FB_DIR_BASE": {
+   "k": "STR_SYN_FB_DIR_BASE",
+   "r4": 2130772388,
+   "r4a": 2130772388,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:179"
+  },
+  "STR_SYN_FB_DIR_G": {
+   "k": "STR_SYN_FB_DIR_G",
+   "r4": 2130772373,
+   "r4a": 2130772373,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:173"
+  },
+  "STR_SYN_FB_DIR_T": {
+   "k": "STR_SYN_FB_DIR_T",
+   "r4": 2130772372,
+   "r4a": 2130772372,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:172"
+  },
+  "STR_SYN_FB_GO": {
+   "k": "STR_SYN_FB_GO",
+   "r4": 2130772448,
+   "r4a": 2130772448,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:181"
+  },
+  "STR_SYN_FB_START_G": {
+   "k": "STR_SYN_FB_START_G",
+   "r4": 2130772375,
+   "r4a": 2130772375,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:175"
+  },
+  "STR_SYN_FB_START_T": {
+   "k": "STR_SYN_FB_START_T",
+   "r4": 2130772374,
+   "r4a": 2130772374,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:174"
+  },
+  "STR_SYN_FB_STEP_BASE": {
+   "k": "STR_SYN_FB_STEP_BASE",
+   "r4": 2130772384,
+   "r4a": 2130772384,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:178"
+  },
+  "STR_SYN_FB_STEP_G": {
+   "k": "STR_SYN_FB_STEP_G",
+   "r4": 2130772371,
+   "r4a": 2130772371,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:171"
+  },
+  "STR_SYN_FB_STEP_T": {
+   "k": "STR_SYN_FB_STEP_T",
+   "r4": 2130772370,
+   "r4a": 2130772370,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:170"
+  },
+  "STR_SYN_FB_STOPGO": {
+   "k": "STR_SYN_FB_STOPGO",
+   "r4": 2130772449,
+   "r4a": 2130772449,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:182"
+  },
+  "STR_SYN_FB_STOP_G": {
+   "k": "STR_SYN_FB_STOP_G",
+   "r4": 2130772377,
+   "r4a": 2130772377,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:177"
+  },
+  "STR_SYN_FB_STOP_T": {
+   "k": "STR_SYN_FB_STOP_T",
+   "r4": 2130772376,
+   "r4a": 2130772376,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:176"
+  },
+  "STR_SYN_LUT_CON_G": {
+   "k": "STR_SYN_LUT_CON_G",
+   "r4": 2130772133,
+   "r4a": 2130772133,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:143"
+  },
+  "STR_SYN_LUT_CON_T": {
+   "k": "STR_SYN_LUT_CON_T",
+   "r4": 2130772132,
+   "r4a": 2130772132,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:142"
+  },
+  "STR_SYN_LUT_EN_G": {
+   "k": "STR_SYN_LUT_EN_G",
+   "r4": 2130772453,
+   "r4a": 2130772453,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:185"
+  },
+  "STR_SYN_LUT_EN_T": {
+   "k": "STR_SYN_LUT_EN_T",
+   "r4": 2130772452,
+   "r4a": 2130772452,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:184"
+  },
+  "STR_SYN_LUT_FADE_BASE": {
+   "k": "STR_SYN_LUT_FADE_BASE",
+   "r4": 2130772336,
+   "r4a": 2130772336,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:164"
+  },
+  "STR_SYN_LUT_FADE_G": {
+   "k": "STR_SYN_LUT_FADE_G",
+   "r4": 2130772137,
+   "r4a": 2130772137,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:147"
+  },
+  "STR_SYN_LUT_FADE_T": {
+   "k": "STR_SYN_LUT_FADE_T",
+   "r4": 2130772136,
+   "r4a": 2130772136,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:146"
+  },
+  "STR_SYN_LUT_HL_G": {
+   "k": "STR_SYN_LUT_HL_G",
+   "r4": 2130772139,
+   "r4a": 2130772139,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:149"
+  },
+  "STR_SYN_LUT_HL_T": {
+   "k": "STR_SYN_LUT_HL_T",
+   "r4": 2130772138,
+   "r4a": 2130772138,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:148"
+  },
+  "STR_SYN_LUT_ITEM_BASE": {
+   "k": "STR_SYN_LUT_ITEM_BASE",
+   "r4": 2130772176,
+   "r4a": 2130772176,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:160"
+  },
+  "STR_SYN_LUT_LVL_BASE": {
+   "k": "STR_SYN_LUT_LVL_BASE",
+   "r4": 2130772320,
+   "r4a": 2130772320,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:163"
+  },
+  "STR_SYN_LUT_MODE_BASE": {
+   "k": "STR_SYN_LUT_MODE_BASE",
+   "r4": 2130772352,
+   "r4a": 2130772352,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:165"
+  },
+  "STR_SYN_LUT_MODE_G": {
+   "k": "STR_SYN_LUT_MODE_G",
+   "r4": 2130772149,
+   "r4a": 2130772149,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:159"
+  },
+  "STR_SYN_LUT_MODE_T": {
+   "k": "STR_SYN_LUT_MODE_T",
+   "r4": 2130772148,
+   "r4a": 2130772148,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:158"
+  },
+  "STR_SYN_LUT_PACK_BASE": {
+   "k": "STR_SYN_LUT_PACK_BASE",
+   "r4": 2130772256,
+   "r4a": 2130772256,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:161"
+  },
+  "STR_SYN_LUT_PACK_G": {
+   "k": "STR_SYN_LUT_PACK_G",
+   "r4": 2130772143,
+   "r4a": 2130772143,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:153"
+  },
+  "STR_SYN_LUT_PACK_T": {
+   "k": "STR_SYN_LUT_PACK_T",
+   "r4": 2130772142,
+   "r4a": 2130772142,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:152"
+  },
+  "STR_SYN_LUT_SAT_G": {
+   "k": "STR_SYN_LUT_SAT_G",
+   "r4": 2130772135,
+   "r4a": 2130772135,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:145"
+  },
+  "STR_SYN_LUT_SAT_T": {
+   "k": "STR_SYN_LUT_SAT_T",
+   "r4": 2130772134,
+   "r4a": 2130772134,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:144"
+  },
+  "STR_SYN_LUT_SCAN_DONE": {
+   "k": "STR_SYN_LUT_SCAN_DONE",
+   "r4": 2130772146,
+   "r4a": 2130772146,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:156"
+  },
+  "STR_SYN_LUT_SCAN_G": {
+   "k": "STR_SYN_LUT_SCAN_G",
+   "r4": 2130772145,
+   "r4a": 2130772145,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:155"
+  },
+  "STR_SYN_LUT_SCAN_OK": {
+   "k": "STR_SYN_LUT_SCAN_OK",
+   "r4": 2130772147,
+   "r4a": 2130772147,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:157"
+  },
+  "STR_SYN_LUT_SCAN_T": {
+   "k": "STR_SYN_LUT_SCAN_T",
+   "r4": 2130772144,
+   "r4a": 2130772144,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:154"
+  },
+  "STR_SYN_LUT_SEL_G": {
+   "k": "STR_SYN_LUT_SEL_G",
+   "r4": 2130772129,
+   "r4a": 2130772129,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:139"
+  },
+  "STR_SYN_LUT_SEL_T": {
+   "k": "STR_SYN_LUT_SEL_T",
+   "r4": 2130772128,
+   "r4a": 2130772128,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:138"
+  },
+  "STR_SYN_LUT_SH_G": {
+   "k": "STR_SYN_LUT_SH_G",
+   "r4": 2130772141,
+   "r4a": 2130772141,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:151"
+  },
+  "STR_SYN_LUT_SH_T": {
+   "k": "STR_SYN_LUT_SH_T",
+   "r4": 2130772140,
+   "r4a": 2130772140,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:150"
+  },
+  "STR_SYN_LUT_STR_BASE": {
+   "k": "STR_SYN_LUT_STR_BASE",
+   "r4": 2130772288,
+   "r4a": 2130772288,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:162"
+  },
+  "STR_SYN_LUT_STR_G": {
+   "k": "STR_SYN_LUT_STR_G",
+   "r4": 2130772131,
+   "r4a": 2130772131,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:141"
+  },
+  "STR_SYN_LUT_STR_T": {
+   "k": "STR_SYN_LUT_STR_T",
+   "r4": 2130772130,
+   "r4a": 2130772130,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:140"
+  },
+  "STR_SYN_MASK_11": {
+   "k": "STR_SYN_MASK_11",
+   "r4": 2130772003,
+   "r4a": 2130772003,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:127"
+  },
+  "STR_SYN_MASK_235": {
+   "k": "STR_SYN_MASK_235",
+   "r4": 2130772004,
+   "r4a": 2130772004,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:128"
+  },
+  "STR_SYN_MASK_43": {
+   "k": "STR_SYN_MASK_43",
+   "r4": 2130772005,
+   "r4a": 2130772005,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:129"
+  },
+  "STR_SYN_MASK_G": {
+   "k": "STR_SYN_MASK_G",
+   "r4": 2130772002,
+   "r4a": 2130772002,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:126"
+  },
+  "STR_SYN_MASK_STYLE_G": {
+   "k": "STR_SYN_MASK_STYLE_G",
+   "r4": 2130772007,
+   "r4a": 2130772007,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:131"
+  },
+  "STR_SYN_MASK_STYLE_LINE": {
+   "k": "STR_SYN_MASK_STYLE_LINE",
+   "r4": 2130772010,
+   "r4a": 2130772010,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:134"
+  },
+  "STR_SYN_MASK_STYLE_SEMI": {
+   "k": "STR_SYN_MASK_STYLE_SEMI",
+   "r4": 2130772008,
+   "r4a": 2130772008,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:132"
+  },
+  "STR_SYN_MASK_STYLE_SOLID": {
+   "k": "STR_SYN_MASK_STYLE_SOLID",
+   "r4": 2130772009,
+   "r4a": 2130772009,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:133"
+  },
+  "STR_SYN_MASK_STYLE_T": {
+   "k": "STR_SYN_MASK_STYLE_T",
+   "r4": 2130772006,
+   "r4a": 2130772006,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:130"
+  },
+  "STR_SYN_MASK_T": {
+   "k": "STR_SYN_MASK_T",
+   "r4": 2130772001,
+   "r4a": 2130772001,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:125"
+  },
+  "STR_SYN_OFF": {
+   "k": "STR_SYN_OFF",
+   "r4": 2130772012,
+   "r4a": 2130772012,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:136"
+  },
+  "STR_SYN_ON": {
+   "k": "STR_SYN_ON",
+   "r4": 2130772011,
+   "r4a": 2130772011,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:135"
+  },
+  "STR_SYN_PB_FOCUS_G": {
+   "k": "STR_SYN_PB_FOCUS_G",
+   "r4": 2130771975,
+   "r4a": 2130771975,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:99"
+  },
+  "STR_SYN_PB_FOCUS_T": {
+   "k": "STR_SYN_PB_FOCUS_T",
+   "r4": 2130771974,
+   "r4a": 2130771974,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:98"
+  },
+  "STR_SYN_PB_LARGE": {
+   "k": "STR_SYN_PB_LARGE",
+   "r4": 2130772000,
+   "r4a": 2130772000,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:124"
+  },
+  "STR_SYN_PB_SMALL": {
+   "k": "STR_SYN_PB_SMALL",
+   "r4": 2130771999,
+   "r4a": 2130771999,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:123"
+  },
+  "STR_SYN_RESET_G": {
+   "k": "STR_SYN_RESET_G",
+   "r4": 2130771987,
+   "r4a": 2130771987,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:111"
+  },
+  "STR_SYN_RESET_T": {
+   "k": "STR_SYN_RESET_T",
+   "r4": 2130771986,
+   "r4a": 2130771986,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:110"
+  },
+  "STR_SYN_SFX_EN_G": {
+   "k": "STR_SYN_SFX_EN_G",
+   "r4": 2130771977,
+   "r4a": 2130771977,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:101"
+  },
+  "STR_SYN_SFX_EN_T": {
+   "k": "STR_SYN_SFX_EN_T",
+   "r4": 2130771976,
+   "r4a": 2130771976,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:100"
+  },
+  "STR_SYN_SFX_ITEM_BASE": {
+   "k": "STR_SYN_SFX_ITEM_BASE",
+   "r4": 2130772096,
+   "r4a": 2130772096,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:137"
+  },
+  "STR_SYN_SFX_MODE_BOTH": {
+   "k": "STR_SYN_SFX_MODE_BOTH",
+   "r4": 2130771996,
+   "r4a": 2130771996,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:120"
+  },
+  "STR_SYN_SFX_MODE_ESHUT": {
+   "k": "STR_SYN_SFX_MODE_ESHUT",
+   "r4": 2130771995,
+   "r4a": 2130771995,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:119"
+  },
+  "STR_SYN_SFX_MODE_MECH": {
+   "k": "STR_SYN_SFX_MODE_MECH",
+   "r4": 2130771994,
+   "r4a": 2130771994,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:118"
+  },
+  "STR_SYN_SFX_MODE_OFF": {
+   "k": "STR_SYN_SFX_MODE_OFF",
+   "r4": 2130771993,
+   "r4a": 2130771993,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:117"
+  },
+  "STR_SYN_SFX_PREV_G": {
+   "k": "STR_SYN_SFX_PREV_G",
+   "r4": 2130771981,
+   "r4a": 2130771981,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:105"
+  },
+  "STR_SYN_SFX_PREV_T": {
+   "k": "STR_SYN_SFX_PREV_T",
+   "r4": 2130771980,
+   "r4a": 2130771980,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:104"
+  },
+  "STR_SYN_SFX_SCAN_DONE": {
+   "k": "STR_SYN_SFX_SCAN_DONE",
+   "r4": 2130771997,
+   "r4a": 2130771997,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:121"
+  },
+  "STR_SYN_SFX_SCAN_G": {
+   "k": "STR_SYN_SFX_SCAN_G",
+   "r4": 2130771985,
+   "r4a": 2130771985,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:109"
+  },
+  "STR_SYN_SFX_SCAN_OK": {
+   "k": "STR_SYN_SFX_SCAN_OK",
+   "r4": 2130771998,
+   "r4a": 2130771998,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:122"
+  },
+  "STR_SYN_SFX_SCAN_T": {
+   "k": "STR_SYN_SFX_SCAN_T",
+   "r4": 2130771984,
+   "r4a": 2130771984,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:108"
+  },
+  "STR_SYN_SFX_SEL_G": {
+   "k": "STR_SYN_SFX_SEL_G",
+   "r4": 2130771983,
+   "r4a": 2130771983,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:107"
+  },
+  "STR_SYN_SFX_SEL_T": {
+   "k": "STR_SYN_SFX_SEL_T",
+   "r4": 2130771982,
+   "r4a": 2130771982,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:106"
+  },
+  "STR_SYN_SFX_VOL_G": {
+   "k": "STR_SYN_SFX_VOL_G",
+   "r4": 2130771979,
+   "r4a": 2130771979,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:103"
+  },
+  "STR_SYN_SFX_VOL_T": {
+   "k": "STR_SYN_SFX_VOL_T",
+   "r4": 2130771978,
+   "r4a": 2130771978,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:102"
+  },
+  "STR_SYN_TAB_TITLE": {
+   "k": "STR_SYN_TAB_TITLE",
+   "r4": 2130771969,
+   "r4a": 2130771969,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:93"
+  },
+  "STR_SYN_TOUCH_G": {
+   "k": "STR_SYN_TOUCH_G",
+   "r4": 2130771992,
+   "r4a": 2130771992,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:116"
+  },
+  "STR_SYN_TOUCH_T": {
+   "k": "STR_SYN_TOUCH_T",
+   "r4": 2130771991,
+   "r4a": 2130771991,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:115"
+  },
+  "STR_SYN_VOL_HIGH": {
+   "k": "STR_SYN_VOL_HIGH",
+   "r4": 2130771990,
+   "r4a": 2130771990,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:114"
+  },
+  "STR_SYN_VOL_LOW": {
+   "k": "STR_SYN_VOL_LOW",
+   "r4": 2130771988,
+   "r4a": 2130771988,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:112"
+  },
+  "STR_SYN_VOL_MID": {
+   "k": "STR_SYN_VOL_MID",
+   "r4": 2130771989,
+   "r4a": 2130771989,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:113"
+  },
+  "VSM_OBJ_SIZE": {
+   "k": "VSM_OBJ_SIZE",
+   "r4": 372,
+   "r4a": 372,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:24"
+  },
+  "VSM_OFF_CAT": {
+   "k": "VSM_OFF_CAT",
+   "r4": 352,
+   "r4a": 352,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:21"
+  },
+  "VSM_OFF_LEVEL": {
+   "k": "VSM_OFF_LEVEL",
+   "r4": 348,
+   "r4a": 348,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:20"
+  },
+  "VSM_OFF_OPT": {
+   "k": "VSM_OFF_OPT",
+   "r4": 364,
+   "r4a": 364,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:23"
+  },
+  "VSM_OFF_ROW": {
+   "k": "VSM_OFF_ROW",
+   "r4": 360,
+   "r4a": 360,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:22"
+  },
+  "VSM_OFF_STATE": {
+   "k": "VSM_OFF_STATE",
+   "r4": 4,
+   "r4a": 4,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:19"
+  },
+  "VU2_BELT_VPTR": {
+   "k": "VU2_BELT_VPTR",
+   "r4": 10811936,
+   "r4a": 10839904,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuDataSelectBelt primary-vptr=0xa56760; R4 slot off=+0x0; R4A slot=0xa56760 target=0x6fbd71 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:56",
+   "prior_crosscheck": 10839904,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAT_NAV_REAL": {
+   "k": "VU2_CAT_NAV_REAL",
+   "r4": 7604521,
+   "r4a": 7647609,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_CAT_NAV_SLOT (R4A slot 0xa63460) word=0x74b179",
+   "source": "src/modules/a7r3_menu_touch.c:40",
+   "prior_crosscheck": 7647609,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAT_NAV_SLOT": {
+   "k": "VU2_CAT_NAV_SLOT",
+   "r4": 10864416,
+   "r4a": 10892384,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem primary-vptr=0xa632b0; R4 slot off=+0x1b0; R4A slot=0xa63460 target=0x74b179 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:38",
+   "prior_crosscheck": 10892384,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAT_UPD_REAL": {
+   "k": "VU2_CAT_UPD_REAL",
+   "r4": 7607157,
+   "r4a": 7650245,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_CAT_UPD_SLOT (R4A slot 0xa6345c) word=0x74bbc5",
+   "source": "src/modules/a7r3_menu_touch.c:39",
+   "prior_crosscheck": 7650245,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAT_UPD_SLOT": {
+   "k": "VU2_CAT_UPD_SLOT",
+   "r4": 10864412,
+   "r4a": 10892380,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem primary-vptr=0xa632b0; R4 slot off=+0x1ac; R4A slot=0xa6345c target=0x74bbc5 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:37",
+   "prior_crosscheck": 10892380,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAT_VPTR": {
+   "k": "VU2_CAT_VPTR",
+   "r4": 10863984,
+   "r4a": 10891952,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem primary-vptr=0xa632b0; R4 slot off=+0x0; R4A slot=0xa632b0 target=0x74a0f1 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:36",
+   "prior_crosscheck": 10891952,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_CAUTION_WORD_OFF": {
+   "k": "VU2_CAUTION_WORD_OFF",
+   "r4": 12321540,
+   "r4a": 12348948,
+   "verdict": "FIX",
+   "evidence": "getter:getCautionModeStatus _ZN27CmnForUseMultipleViewStatus20getCautionModeStatusEv: R4 GOT-global 0xbc0304 (addon 0xbc0304); R4A GOT-global 0xbc6e14",
+   "source": "src/modules/a7r3_menu_touch.c:9",
+   "prior_crosscheck": 12348948,
+   "prior_verdict": "FIX"
+  },
+  "VU2_CONT_PB_GRP_OFF": {
+   "k": "VU2_CONT_PB_GRP_OFF",
+   "r4": 12330919,
+   "r4a": 12358357,
+   "verdict": "FIX",
+   "evidence": "method:setContPbGroupStatus _ZN18CmnViewPbContGroup20setContPbGroupStatusEi: R4 method touches 0xbc27ad (addon 0xbc27a7); R4A touches 0xbc92d5",
+   "source": "src/modules/a7r4_pb_focus.c:35",
+   "prior_crosscheck": 12358357,
+   "prior_verdict": "FIX",
+   "note": "addon R4 offset differs from R4 method write target (0xbc27a7 vs 0xbc27ad); using semantically matched R4A method target"
+  },
+  "VU2_CUR_PB_BASE_OFF": {
+   "k": "VU2_CUR_PB_BASE_OFF",
+   "r4": 12321540,
+   "r4a": 12348948,
+   "verdict": "FIX",
+   "evidence": "getter:getCautionModeStatus _ZN27CmnForUseMultipleViewStatus20getCautionModeStatusEv: R4 GOT-global 0xbc0304 (addon 0xbc0304); R4A GOT-global 0xbc6e14",
+   "source": "src/modules/a7r4_pb_focus.c:27",
+   "prior_crosscheck": 12348948,
+   "prior_verdict": "FIX"
+  },
+  "VU2_FN_PARAMINT_CTR": {
+   "k": "VU2_FN_PARAMINT_CTR",
+   "r4": 1566377,
+   "r4a": 1569697,
+   "verdict": "STRUCT_OK",
+   "evidence": "caller-disambiguated: target=0x17f3a0 hits=20 sim=1.000 (runners: [('0x17f2e8', 8, 0.933)])",
+   "source": "src/modules/a7r4_focus_bracket.c:29"
+  },
+  "VU2_FN_REQ_EXEC": {
+   "k": "VU2_FN_REQ_EXEC",
+   "r4": 4349913,
+   "r4a": 4383209,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN21CmnViewModelIfWrapper19requestModelExecuteEimP9ParamList (STT_FUNC) -> 0x42e1e9",
+   "source": "src/modules/a7r4_focus_bracket.c:30"
+  },
+  "VU2_GATE1_CALL_RET": {
+   "k": "VU2_GATE1_CALL_RET",
+   "r4": 2106332,
+   "r4a": 2183268,
+   "verdict": "STRUCT_OK",
+   "evidence": "PLT _ZN15ViewBaseProduct17UserGetLayoutModeEi call-return: R4 owner 0x2023c8 site 0x2023d8 -> R4A owner 0x215050 (sim=1.000) site 0x215060; offset R4=0x10 R4A=0x10",
+   "source": "src/modules/a7r4_dual_hud.c:22",
+   "prior_crosscheck": 2183268,
+   "prior_verdict": "FIX"
+  },
+  "VU2_GET_DISP_TYPE_GOT": {
+   "k": "VU2_GET_DISP_TYPE_GOT",
+   "r4": 10893880,
+   "r4a": 10920924,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN18CmnViewPbContGroup24getDisplayTypeOfSinglePbEv -> R4A slot 0xa6a3dc",
+   "source": "src/modules/a7r4_pb_focus.c:32",
+   "prior_crosscheck": 10920924,
+   "prior_verdict": "FIX"
+  },
+  "VU2_GET_DISP_TYPE_REAL": {
+   "k": "VU2_GET_DISP_TYPE_REAL",
+   "r4": 4447985,
+   "r4a": 4481909,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN18CmnViewPbContGroup24getDisplayTypeOfSinglePbEv (STT_FUNC) -> 0x446375",
+   "source": "src/modules/a7r4_pb_focus.c:33",
+   "prior_crosscheck": 4481909,
+   "prior_verdict": "FIX"
+  },
+  "VU2_GET_LAYOUT_MODE_GOT": {
+   "k": "VU2_GET_LAYOUT_MODE_GOT",
+   "r4": 10895912,
+   "r4a": 10922968,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN15ViewBaseProduct17UserGetLayoutModeEi -> R4A slot 0xa6abd8",
+   "source": "src/modules/a7r4_dual_hud.c:18",
+   "prior_crosscheck": 10922968,
+   "prior_verdict": "FIX"
+  },
+  "VU2_GET_LAYOUT_REAL": {
+   "k": "VU2_GET_LAYOUT_REAL",
+   "r4": 4195925,
+   "r4a": 4229377,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN15ViewBaseProduct17UserGetLayoutModeEi (STT_FUNC) -> 0x408901",
+   "source": "src/modules/a7r4_dual_hud.c:19",
+   "prior_crosscheck": 4229377,
+   "prior_verdict": "FIX"
+  },
+  "VU2_GRID_DTOR0_REAL": {
+   "k": "VU2_GRID_DTOR0_REAL",
+   "r4": 6826053,
+   "r4a": 6869109,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_GRID_VT_DTOR0 (R4A slot 0xa4a9a4) word=0x68d075",
+   "source": "src/modules/a7r3_frame_mask.c:13",
+   "prior_crosscheck": 6869109,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_DTOR1_REAL": {
+   "k": "VU2_GRID_DTOR1_REAL",
+   "r4": 6825977,
+   "r4a": 6869033,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_GRID_VT_DTOR1 (R4A slot 0xa4a9a0) word=0x68d029",
+   "source": "src/modules/a7r3_frame_mask.c:12",
+   "prior_crosscheck": 6869033,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_HAS_DIRTY": {
+   "k": "VU2_GRID_HAS_DIRTY",
+   "r4": 6474409,
+   "r4a": 6517409,
+   "verdict": "STRUCT_OK",
+   "evidence": "UPDATE wrapper local call target: R4=['0x62caa9'] R4A=['0x6372a1']",
+   "source": "src/modules/a7r3_frame_mask.c:16",
+   "prior_crosscheck": 6517409,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_UPDATE_IMPL": {
+   "k": "VU2_GRID_UPDATE_IMPL",
+   "r4": 6473873,
+   "r4a": 6516873,
+   "verdict": "STRUCT_OK",
+   "evidence": "UPDATE wrapper tail b target: R4=['0x62c890'] R4A=['0x637088']",
+   "source": "src/modules/a7r3_frame_mask.c:15",
+   "prior_crosscheck": 6516873,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_UPDATE_REAL": {
+   "k": "VU2_GRID_UPDATE_REAL",
+   "r4": 6474497,
+   "r4a": 6517497,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_GRID_VT_UPDATE (R4A slot 0xa4aae0) word=0x6372f9",
+   "source": "src/modules/a7r3_frame_mask.c:14",
+   "prior_crosscheck": 6517497,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_VT_DTOR0": {
+   "k": "VU2_GRID_VT_DTOR0",
+   "r4": 10763364,
+   "r4a": 10791332,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ACT_IconGridLine primary-vptr=0xa4a9a0; R4 slot off=+0x4; R4A slot=0xa4a9a4 target=0x68d075 token-sim=1.000",
+   "source": "src/modules/a7r3_frame_mask.c:10",
+   "prior_crosscheck": 10791332,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_VT_DTOR1": {
+   "k": "VU2_GRID_VT_DTOR1",
+   "r4": 10763360,
+   "r4a": 10791328,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ACT_IconGridLine primary-vptr=0xa4a9a0; R4 slot off=+0x0; R4A slot=0xa4a9a0 target=0x68d029 token-sim=1.000",
+   "source": "src/modules/a7r3_frame_mask.c:9",
+   "prior_crosscheck": 10791328,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRID_VT_UPDATE": {
+   "k": "VU2_GRID_VT_UPDATE",
+   "r4": 10763680,
+   "r4a": 10791648,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ACT_IconGridLine primary-vptr=0xa4a9a0; R4 slot off=+0x140; R4A slot=0xa4aae0 target=0x6372f9 token-sim=1.000",
+   "source": "src/modules/a7r3_frame_mask.c:11",
+   "prior_crosscheck": 10791648,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GROUP_PB_STAT_OFF": {
+   "k": "VU2_GROUP_PB_STAT_OFF",
+   "r4": 12330918,
+   "r4a": 12358356,
+   "verdict": "FIX",
+   "evidence": "method:setGroupPBStatus _ZN18CmnViewPbContGroup16setGroupPBStatusEi: R4 method touches 0xbc27ac (addon 0xbc27a6); R4A touches 0xbc92d4",
+   "source": "src/modules/a7r4_pb_focus.c:34",
+   "prior_crosscheck": 12358356,
+   "prior_verdict": "FIX",
+   "note": "addon R4 offset differs from R4 method write target (0xbc27a6 vs 0xbc27ac); using semantically matched R4A method target"
+  },
+  "VU2_GRP_NAV_REAL": {
+   "k": "VU2_GRP_NAV_REAL",
+   "r4": 7262957,
+   "r4a": 7306013,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_GRP_NAV_SLOT (R4A slot 0xa55a58) word=0x6f7b1d",
+   "source": "src/modules/a7r3_menu_touch.c:50",
+   "prior_crosscheck": 7306013,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRP_NAV_SLOT": {
+   "k": "VU2_GRP_NAV_SLOT",
+   "r4": 10808600,
+   "r4a": 10836568,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem primary-vptr=0xa558a8; R4 slot off=+0x1b0; R4A slot=0xa55a58 target=0x6f7b1d token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:48",
+   "prior_crosscheck": 10836568,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRP_UPD_REAL": {
+   "k": "VU2_GRP_UPD_REAL",
+   "r4": 7263513,
+   "r4a": 7306569,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_GRP_UPD_SLOT (R4A slot 0xa55a54) word=0x6f7d49",
+   "source": "src/modules/a7r3_menu_touch.c:49",
+   "prior_crosscheck": 7306569,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRP_UPD_SLOT": {
+   "k": "VU2_GRP_UPD_SLOT",
+   "r4": 10808596,
+   "r4a": 10836564,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem primary-vptr=0xa558a8; R4 slot off=+0x1ac; R4A slot=0xa55a54 target=0x6f7d49 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:47",
+   "prior_crosscheck": 10836564,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_GRP_VPTR": {
+   "k": "VU2_GRP_VPTR",
+   "r4": 10808168,
+   "r4a": 10836136,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem primary-vptr=0xa558a8; R4 slot off=+0x0; R4A slot=0xa558a8 target=0x6f6ab5 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:46",
+   "prior_crosscheck": 10836136,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_LEVEL_ROUTE_REAL": {
+   "k": "VU2_LEVEL_ROUTE_REAL",
+   "r4": 1889437,
+   "r4a": 1679253,
+   "verdict": "STRUCT_OK",
+   "evidence": "slot word R4A=0x199f95",
+   "source": "src/modules/a7r4_dual_hud.c:21",
+   "prior_crosscheck": 1679253,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_LEVEL_ROUTE_SLOT": {
+   "k": "VU2_LEVEL_ROUTE_SLOT",
+   "r4": 10418748,
+   "r4a": 10430156,
+   "verdict": "CROSS_VERIFIED",
+   "evidence": "vu2 data.rel.ro slot candidate-set 303; hypothesis 0x9f26cc verified: target-sim=0.745, neighbor-sim>=0.95 x4/5; R4A slot=0x9f26cc target=0x199f95",
+   "source": "src/modules/a7r4_dual_hud.c:20",
+   "prior_crosscheck": 10430156,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MENU_ROOT_OFF": {
+   "k": "VU2_MENU_ROOT_OFF",
+   "r4": 10820704,
+   "r4a": 12278396,
+   "verdict": "CROSS_CHECK_UNUSED",
+   "evidence": "unused macro in addon source (defined only, never referenced); value from prior R3A->R4A 1.11 port cross-check; not used at runtime",
+   "source": "src/modules/a7r3_native_tab7.c:13",
+   "prior_crosscheck": 12278396,
+   "prior_verdict": "FIX"
+  },
+  "VU2_MLT_CAT_REAL": {
+   "k": "VU2_MLT_CAT_REAL",
+   "r4": 7174539,
+   "r4a": 7217595,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_MLT_CAT_SLOT (R4A slot 0xa52624) word=0x6e21bb",
+   "source": "src/modules/a7r3_menu_touch.c:30",
+   "prior_crosscheck": 7217595,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_CAT_SLOT": {
+   "k": "VU2_MLT_CAT_SLOT",
+   "r4": 10795236,
+   "r4a": 10823204,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab primary-vptr=0xa52470; R4 slot off=+0x1b4; R4A slot=0xa52624 target=0x6e21bb token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:28",
+   "prior_crosscheck": 10823204,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_CUR_CAT_OFF": {
+   "k": "VU2_MLT_CUR_CAT_OFF",
+   "r4": 496,
+   "r4a": 496,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:19"
+  },
+  "VU2_MLT_CUR_PAGE_OFF": {
+   "k": "VU2_MLT_CUR_PAGE_OFF",
+   "r4": 500,
+   "r4a": 500,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:20"
+  },
+  "VU2_MLT_GET_ROW_CNT_REAL": {
+   "k": "VU2_MLT_GET_ROW_CNT_REAL",
+   "r4": 7170147,
+   "r4a": 7213203,
+   "verdict": "STRUCT_OK",
+   "evidence": "caller-disambiguated: target=0x6e1092 hits=2 sim=1.000 (runners: [('0x6d8f54', 2, 0.958)])",
+   "source": "src/modules/a7r3_native_tab7.c:17",
+   "prior_crosscheck": 7213203,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_NAV_REAL": {
+   "k": "VU2_MLT_NAV_REAL",
+   "r4": 7174611,
+   "r4a": 7217667,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_MLT_NAV_SLOT (R4A slot 0xa52620) word=0x6e2203",
+   "source": "src/modules/a7r3_menu_touch.c:29",
+   "prior_crosscheck": 7217667,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_NAV_SLOT": {
+   "k": "VU2_MLT_NAV_SLOT",
+   "r4": 10795232,
+   "r4a": 10823200,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab primary-vptr=0xa52470; R4 slot off=+0x1b0; R4A slot=0xa52620 target=0x6e2203 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:27",
+   "prior_crosscheck": 10823200,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_PLACE_WGT_REAL": {
+   "k": "VU2_MLT_PLACE_WGT_REAL",
+   "r4": 7170491,
+   "r4a": 7213547,
+   "verdict": "STRUCT_OK",
+   "evidence": "caller-disambiguated: target=0x6e11ea hits=21 sim=1.000 (runners: [('0x6d90aa', 5, 1.0), ('0x6e12a8', 3, 1.0), ('0x720110', 2, 1.0)])",
+   "source": "src/modules/a7r3_native_tab7.c:16",
+   "prior_crosscheck": 7213547,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_POPUP_OFF": {
+   "k": "VU2_MLT_POPUP_OFF",
+   "r4": 64288,
+   "r4a": 64288,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:59"
+  },
+  "VU2_MLT_TAB6_BAR_OFF": {
+   "k": "VU2_MLT_TAB6_BAR_OFF",
+   "r4": 10044,
+   "r4a": 10044,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:28"
+  },
+  "VU2_MLT_TAB6_ICON_OFF": {
+   "k": "VU2_MLT_TAB6_ICON_OFF",
+   "r4": 6236,
+   "r4a": 6236,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:27"
+  },
+  "VU2_MLT_TAB_BG_OFF": {
+   "k": "VU2_MLT_TAB_BG_OFF",
+   "r4": 2428,
+   "r4a": 2428,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:26"
+  },
+  "VU2_MLT_TAB_COUNT_OFF": {
+   "k": "VU2_MLT_TAB_COUNT_OFF",
+   "r4": 484,
+   "r4a": 484,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_native_tab7.c:18"
+  },
+  "VU2_MLT_UPDATE_REAL": {
+   "k": "VU2_MLT_UPDATE_REAL",
+   "r4": 7177609,
+   "r4a": 7220665,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_MLT_UPDATE_SLOT (R4A slot 0xa5261c) word=0x6e2db9",
+   "source": "src/modules/a7r3_native_tab7.c:15",
+   "prior_crosscheck": 7220665,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_UPDATE_SLOT": {
+   "k": "VU2_MLT_UPDATE_SLOT",
+   "r4": 10795228,
+   "r4a": 10823196,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab primary-vptr=0xa52470; R4 slot off=+0x1ac; R4A slot=0xa5261c target=0x6e2db9 token-sim=1.000",
+   "source": "src/modules/a7r3_native_tab7.c:14",
+   "prior_crosscheck": 10823196,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MLT_VPTR": {
+   "k": "VU2_MLT_VPTR",
+   "r4": 10794800,
+   "r4a": 10822768,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab primary-vptr=0xa52470; R4 slot off=+0x0; R4A slot=0xa52470 target=0x6e0d4d token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:26",
+   "prior_crosscheck": 10822768,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_MOVIE_PB_OFF": {
+   "k": "VU2_MOVIE_PB_OFF",
+   "r4": 12321592,
+   "r4a": 12349004,
+   "verdict": "FIX",
+   "evidence": "getter:getMoviePlaybackStatus _ZN27CmnForUseMultipleViewStatus22getMoviePlaybackStatusEv: R4 GOT-global 0xbc0338 (addon 0xbc0338); R4A GOT-global 0xbc6e4c",
+   "source": "src/modules/a7r4_pb_focus.c:28",
+   "prior_crosscheck": 12349004,
+   "prior_verdict": "FIX"
+  },
+  "VU2_OVERLAY_HIDE_MASK": {
+   "k": "VU2_OVERLAY_HIDE_MASK",
+   "r4": 2,
+   "r4a": 2,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:31"
+  },
+  "VU2_PAS_GRID_SET_SIZE": {
+   "k": "VU2_PAS_GRID_SET_SIZE",
+   "r4": 7438319,
+   "r4a": 7481407,
+   "verdict": "STRUCT_OK",
+   "evidence": "token match sim=1.000 targets=[(1.0, '0x72283e')]; Thumb bit -> 0x72283f",
+   "source": "src/modules/a7r3_frame_mask.c:17",
+   "prior_crosscheck": 7481407,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_PB_BASE_MASK": {
+   "k": "VU2_PB_BASE_MASK",
+   "r4": 240,
+   "r4a": 240,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:29"
+  },
+  "VU2_PB_BASE_SINGLE": {
+   "k": "VU2_PB_BASE_SINGLE",
+   "r4": 16,
+   "r4a": 16,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_pb_focus.c:30"
+  },
+  "VU2_POPUP_MAX_VIS_OFF": {
+   "k": "VU2_POPUP_MAX_VIS_OFF",
+   "r4": 90016,
+   "r4a": 90016,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:60"
+  },
+  "VU2_POPUP_OPEN_GOT": {
+   "k": "VU2_POPUP_OPEN_GOT",
+   "r4": 10892404,
+   "r4a": 10919448,
+   "verdict": "FIX",
+   "evidence": "reloc type 22 sym=_ZN17PAS_MenuListPopup13openMenuPopupERNS_8OpenInfoEP18CmnViewSettingNode -> R4A slot 0xa69e18",
+   "source": "src/modules/a7r3_native_tab7.c:36",
+   "prior_crosscheck": 10919448,
+   "prior_verdict": "FIX"
+  },
+  "VU2_POPUP_OPEN_OFF": {
+   "k": "VU2_POPUP_OPEN_OFF",
+   "r4": 90030,
+   "r4a": 90030,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:62"
+  },
+  "VU2_POPUP_OPEN_PLT0": {
+   "k": "VU2_POPUP_OPEN_PLT0",
+   "r4": 1523048,
+   "r4a": 1526216,
+   "verdict": "FIX",
+   "evidence": "vu2 .plt sh_addr: R4=0x173d68 (addon 0x173d68) R4A=0x1749c8",
+   "source": "src/modules/a7r3_native_tab7.c:38",
+   "prior_crosscheck": 1526216,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_POPUP_OPEN_REAL": {
+   "k": "VU2_POPUP_OPEN_REAL",
+   "r4": 7203281,
+   "r4a": 7246337,
+   "verdict": "FIX",
+   "evidence": "dynsym _ZN17PAS_MenuListPopup13openMenuPopupERNS_8OpenInfoEP18CmnViewSettingNode (STT_FUNC) -> 0x6e9201",
+   "source": "src/modules/a7r3_native_tab7.c:37",
+   "prior_crosscheck": 7246337,
+   "prior_verdict": "FIX"
+  },
+  "VU2_POPUP_TOP_OFF": {
+   "k": "VU2_POPUP_TOP_OFF",
+   "r4": 90028,
+   "r4a": 90028,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r3_menu_touch.c:61"
+  },
+  "VU2_PROC_MGR_GUARD": {
+   "k": "VU2_PROC_MGR_GUARD",
+   "r4": 10783500,
+   "r4a": 12247820,
+   "verdict": "CROSS_CHECK_UNUSED",
+   "evidence": "unused macro in addon source (defined only, never referenced); value from prior R3A->R4A 1.11 port cross-check; not used at runtime",
+   "source": "src/modules/a7r3_native_tab7.c:32",
+   "prior_crosscheck": 12247820,
+   "prior_verdict": "FIX"
+  },
+  "VU2_PROC_MGR_INST": {
+   "k": "VU2_PROC_MGR_INST",
+   "r4": 10783504,
+   "r4a": 12247824,
+   "verdict": "CROSS_CHECK_UNUSED",
+   "evidence": "unused macro in addon source (defined only, never referenced); value from prior R3A->R4A 1.11 port cross-check; not used at runtime",
+   "source": "src/modules/a7r3_native_tab7.c:33",
+   "prior_crosscheck": 12247824,
+   "prior_verdict": "FIX"
+  },
+  "VU2_PROC_MGR_VPTR": {
+   "k": "VU2_PROC_MGR_VPTR",
+   "r4": 10449416,
+   "r4a": 10477144,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 CmnViewProcessDataMgr primary-vptr=0x9fde58; R4 slot off=+0x0; R4A slot=0x9fde58 target=0x364fb5 token-sim=1.000",
+   "source": "src/modules/a7r3_native_tab7.c:34",
+   "prior_crosscheck": 10477144,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_STUB_NEW": {
+   "k": "VU2_STUB_NEW",
+   "r4": 1526968,
+   "r4a": 1530176,
+   "verdict": "FIX",
+   "evidence": "PLT stub sym=_Znwj -> 0x175940",
+   "source": "src/modules/a7r4_focus_bracket.c:26"
+  },
+  "VU2_STUB_PL_ADD": {
+   "k": "VU2_STUB_PL_ADD",
+   "r4": 1544872,
+   "r4a": 1548132,
+   "verdict": "FIX",
+   "evidence": "PLT stub sym=_ZN9ParamList3addEmP9ParamBase -> 0x179f64",
+   "source": "src/modules/a7r4_focus_bracket.c:28"
+  },
+  "VU2_STUB_PL_CTOR": {
+   "k": "VU2_STUB_PL_CTOR",
+   "r4": 1547672,
+   "r4a": 1550932,
+   "verdict": "FIX",
+   "evidence": "PLT stub sym=_ZN9ParamListC1Ej -> 0x17aa54",
+   "source": "src/modules/a7r4_focus_bracket.c:27"
+  },
+  "VU2_VIEW_SETTING_D0_REAL": {
+   "k": "VU2_VIEW_SETTING_D0_REAL",
+   "r4": 2511965,
+   "r4a": 2525833,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VIEW_SETTING_D0_SLOT (R4A slot 0x9fa3c4) word=0x268a89",
+   "source": "src/modules/a7r3_menu_touch.c:16",
+   "prior_crosscheck": 2525833,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_D0_SLOT": {
+   "k": "VU2_VIEW_SETTING_D0_SLOT",
+   "r4": 10434044,
+   "r4a": 10462148,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu primary-vptr=0x9fa3a0; R4 slot off=+0x24; R4A slot=0x9fa3c4 target=0x268a89 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:13",
+   "prior_crosscheck": 10462148,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_D1_REAL": {
+   "k": "VU2_VIEW_SETTING_D1_REAL",
+   "r4": 2511857,
+   "r4a": 2525725,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VIEW_SETTING_D1_SLOT (R4A slot 0x9fa3c0) word=0x268a1d",
+   "source": "src/modules/a7r3_menu_touch.c:15",
+   "prior_crosscheck": 2525725,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_D1_SLOT": {
+   "k": "VU2_VIEW_SETTING_D1_SLOT",
+   "r4": 10434040,
+   "r4a": 10462144,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu primary-vptr=0x9fa3a0; R4 slot off=+0x20; R4A slot=0x9fa3c0 target=0x268a1d token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:12",
+   "prior_crosscheck": 10462144,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_EV_REAL": {
+   "k": "VU2_VIEW_SETTING_EV_REAL",
+   "r4": 2571553,
+   "r4a": 2585593,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VIEW_SETTING_EV_SLOT (R4A slot 0x9fa4c0) word=0x2773f9",
+   "source": "src/modules/a7r3_menu_touch.c:17",
+   "prior_crosscheck": 2585593,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_EV_SLOT": {
+   "k": "VU2_VIEW_SETTING_EV_SLOT",
+   "r4": 10434288,
+   "r4a": 10462400,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu primary-vptr=0x9fa3a0; R4 slot off=+0x118; R4A slot=0x9fa4c0 target=0x2773f9 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:14",
+   "prior_crosscheck": 10462400,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VIEW_SETTING_VPTR": {
+   "k": "VU2_VIEW_SETTING_VPTR",
+   "r4": 10434008,
+   "r4a": 10462112,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu primary-vptr=0x9fa3a0; R4 slot off=+0x0; R4A slot=0x9fa3a0 target=0x0 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:11",
+   "prior_crosscheck": 10462112,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_ACT_REAL": {
+   "k": "VU2_VSPB_ACT_REAL",
+   "r4": 2427929,
+   "r4a": 1660497,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_ACT (R4A slot 0x9f1914) word=0x195651",
+   "source": "src/modules/a7r4_pbctx.c:33",
+   "prior_crosscheck": 1660497,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_CLOSE_REAL": {
+   "k": "VU2_VSPB_CLOSE_REAL",
+   "r4": 2411871,
+   "r4a": 1643919,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_CLOSE (R4A slot 0x9f18c8) word=0x19158f",
+   "source": "src/modules/a7r4_pbctx.c:30",
+   "prior_crosscheck": 1643919,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_DTOR1_REAL": {
+   "k": "VU2_VSPB_DTOR1_REAL",
+   "r4": 2364069,
+   "r4a": 1595689,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_DTOR1 (R4A slot 0x9f1808) word=0x185929",
+   "source": "src/modules/a7r4_pbctx.c:27",
+   "prior_crosscheck": 1595689,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_DTOR2_REAL": {
+   "k": "VU2_VSPB_DTOR2_REAL",
+   "r4": 2364157,
+   "r4a": 1595777,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_DTOR2 (R4A slot 0x9f180c) word=0x185981",
+   "source": "src/modules/a7r4_pbctx.c:28",
+   "prior_crosscheck": 1595777,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_EV_REAL": {
+   "k": "VU2_VSPB_EV_REAL",
+   "r4": 2418361,
+   "r4a": 1650409,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_EV (R4A slot 0x9f1908) word=0x192ee9",
+   "source": "src/modules/a7r4_pbctx.c:32",
+   "prior_crosscheck": 1650409,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_EXIT_REAL": {
+   "k": "VU2_VSPB_EXIT_REAL",
+   "r4": 2413609,
+   "r4a": 1645657,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_EXIT (R4A slot 0x9f18d8) word=0x191c59",
+   "source": "src/modules/a7r4_pbctx.c:31",
+   "prior_crosscheck": 1645657,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_OPEN_REAL": {
+   "k": "VU2_VSPB_OPEN_REAL",
+   "r4": 2411709,
+   "r4a": 1643757,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU2_VSPB_SLOT_OPEN (R4A slot 0x9f18c4) word=0x1914ed",
+   "source": "src/modules/a7r4_pbctx.c:29",
+   "prior_crosscheck": 1643757,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_ACT": {
+   "k": "VU2_VSPB_SLOT_ACT",
+   "r4": 10424076,
+   "r4a": 10426644,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0x124; R4A slot=0x9f1914 target=0x195651 token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:26",
+   "prior_crosscheck": 10426644,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_CLOSE": {
+   "k": "VU2_VSPB_SLOT_CLOSE",
+   "r4": 10424000,
+   "r4a": 10426568,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0xd8; R4A slot=0x9f18c8 target=0x19158f token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:23",
+   "prior_crosscheck": 10426568,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_DTOR1": {
+   "k": "VU2_VSPB_SLOT_DTOR1",
+   "r4": 10423816,
+   "r4a": 10426376,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0x20; R4A slot=0x9f1808 target=0x185929 token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:20",
+   "prior_crosscheck": 10426376,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_DTOR2": {
+   "k": "VU2_VSPB_SLOT_DTOR2",
+   "r4": 10423820,
+   "r4a": 10426380,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0x24; R4A slot=0x9f180c target=0x185981 token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:21",
+   "prior_crosscheck": 10426380,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_EV": {
+   "k": "VU2_VSPB_SLOT_EV",
+   "r4": 10424064,
+   "r4a": 10426632,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0x118; R4A slot=0x9f1908 target=0x192ee9 token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:25",
+   "prior_crosscheck": 10426632,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_EXIT": {
+   "k": "VU2_VSPB_SLOT_EXIT",
+   "r4": 10424016,
+   "r4a": 10426584,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0xe8; R4A slot=0x9f18d8 target=0x191c59 token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:24",
+   "prior_crosscheck": 10426584,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU2_VSPB_SLOT_OPEN": {
+   "k": "VU2_VSPB_SLOT_OPEN",
+   "r4": 10423996,
+   "r4a": 10426564,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb primary-vptr=0x9f17e8; R4 slot off=+0xd4; R4A slot=0x9f18c4 target=0x1914ed token-sim=1.000",
+   "source": "src/modules/a7r4_pbctx.c:22",
+   "prior_crosscheck": 10426564,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_D0_REAL": {
+   "k": "VU7_VIEW_WB_D0_REAL",
+   "r4": 354641,
+   "r4a": 354937,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU7_VIEW_WB_D0_SLOT (R4A slot 0x72ad4) word=0x56a79",
+   "source": "src/modules/a7r3_menu_touch.c:70",
+   "prior_crosscheck": 354937,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_D0_SLOT": {
+   "k": "VU7_VIEW_WB_D0_SLOT",
+   "r4": 469340,
+   "r4a": 469716,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance primary-vptr=0x72ab0; R4 slot off=+0x24; R4A slot=0x72ad4 target=0x56a79 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:67",
+   "prior_crosscheck": 469716,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_D1_REAL": {
+   "k": "VU7_VIEW_WB_D1_REAL",
+   "r4": 354569,
+   "r4a": 354865,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU7_VIEW_WB_D1_SLOT (R4A slot 0x72ad0) word=0x56a31",
+   "source": "src/modules/a7r3_menu_touch.c:69",
+   "prior_crosscheck": 354865,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_D1_SLOT": {
+   "k": "VU7_VIEW_WB_D1_SLOT",
+   "r4": 469336,
+   "r4a": 469712,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance primary-vptr=0x72ab0; R4 slot off=+0x20; R4A slot=0x72ad0 target=0x56a31 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:66",
+   "prior_crosscheck": 469712,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_EV_REAL": {
+   "k": "VU7_VIEW_WB_EV_REAL",
+   "r4": 368773,
+   "r4a": 369069,
+   "verdict": "STRUCT_OK",
+   "evidence": "derived from slot VU7_VIEW_WB_EV_SLOT (R4A slot 0x72bd0) word=0x5a1ad",
+   "source": "src/modules/a7r3_menu_touch.c:71",
+   "prior_crosscheck": 369069,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_EV_SLOT": {
+   "k": "VU7_VIEW_WB_EV_SLOT",
+   "r4": 469584,
+   "r4a": 469968,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance primary-vptr=0x72ab0; R4 slot off=+0x118; R4A slot=0x72bd0 target=0x5a1ad token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:68",
+   "prior_crosscheck": 469968,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "VU7_VIEW_WB_VPTR": {
+   "k": "VU7_VIEW_WB_VPTR",
+   "r4": 469304,
+   "r4a": 469680,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance primary-vptr=0x72ab0; R4 slot off=+0x0; R4A slot=0x72ab0 target=0x0 token-sim=1.000",
+   "source": "src/modules/a7r3_menu_touch.c:65",
+   "prior_crosscheck": 469680,
+   "prior_verdict": "STRUCT_OK"
+  },
+  "WID_HISTOGRAM": {
+   "k": "WID_HISTOGRAM",
+   "r4": 3379400156,
+   "r4a": 3379400156,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_dual_hud.c:25"
+  },
+  "WID_NEW_MASTER": {
+   "k": "WID_NEW_MASTER",
+   "r4": 3507829031,
+   "r4a": 3507829031,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_dual_hud.c:26"
+  },
+  "WID_ROOT_MASTER": {
+   "k": "WID_ROOT_MASTER",
+   "r4": 2554664640,
+   "r4a": 2554664640,
+   "verdict": "CONST_KEEP",
+   "evidence": "non-address constant / R4 struct offset kept (R4-derived)",
+   "source": "src/modules/a7r4_dual_hud.c:27"
+  }
+ },
+ "inline": [
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 42,
+   "lib": "libObj.so",
+   "label": "RECCNT_PARSE",
+   "old_slot": 20489848,
+   "new_slot": 20562968,
+   "old_real": 9257125,
+   "new_real": 9339069,
+   "verdict": "STRUCT_OK",
+   "evidence": "libObj.so ObjCntMgr slot+0x158 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 43,
+   "lib": "libObj.so",
+   "label": "SYSSND_STOP",
+   "old_slot": 20333656,
+   "new_slot": 20436176,
+   "old_real": 2764325,
+   "new_real": 3206797,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_STOP_SLOT=0x137d4d0, LIBOBJ_SYSSND_STOP_REAL=0x30ee8d"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 44,
+   "lib": "libObj.so",
+   "label": "SYSSND_RESUME",
+   "old_slot": 20333688,
+   "new_slot": 20436208,
+   "old_real": 2764041,
+   "new_real": 3206513,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_RESUME_SLOT=0x137d4f0, LIBOBJ_SYSSND_RESUME_REAL=0x30ed71"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 45,
+   "lib": "libObj.so",
+   "label": "SYSSND_SUSPEND",
+   "old_slot": 20333692,
+   "new_slot": 20436212,
+   "old_real": 2763609,
+   "new_real": 3206081,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_SUSPEND_SLOT=0x137d4f4, LIBOBJ_SYSSND_SUSPEND_REAL=0x30ebc1"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 47,
+   "lib": "viewUnified2.so",
+   "label": "MLT_UPDATE",
+   "old_slot": 10795228,
+   "new_slot": 10823196,
+   "old_real": 7177609,
+   "new_real": 7220665,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 48,
+   "lib": "viewUnified2.so",
+   "label": "MLT_NAV",
+   "old_slot": 10795232,
+   "new_slot": 10823200,
+   "old_real": 7174611,
+   "new_real": 7217667,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 49,
+   "lib": "viewUnified2.so",
+   "label": "MLT_CAT",
+   "old_slot": 10795236,
+   "new_slot": 10823204,
+   "old_real": 7174539,
+   "new_real": 7217595,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1b4 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 51,
+   "lib": "viewUnified2.so",
+   "label": "CAT_UPD",
+   "old_slot": 10864412,
+   "new_slot": 10892380,
+   "old_real": 7607157,
+   "new_real": 7650245,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 52,
+   "lib": "viewUnified2.so",
+   "label": "CAT_NAV",
+   "old_slot": 10864416,
+   "new_slot": 10892384,
+   "old_real": 7604521,
+   "new_real": 7647609,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 53,
+   "lib": "viewUnified2.so",
+   "label": "GRP_UPD",
+   "old_slot": 10808596,
+   "new_slot": 10836564,
+   "old_real": 7263513,
+   "new_real": 7306569,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 54,
+   "lib": "viewUnified2.so",
+   "label": "GRP_NAV",
+   "old_slot": 10808600,
+   "new_slot": 10836568,
+   "old_real": 7262957,
+   "new_real": 7306013,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 56,
+   "lib": "viewUnified2.so",
+   "label": "VS_D1",
+   "old_slot": 10434040,
+   "new_slot": 10462144,
+   "old_real": 2511857,
+   "new_real": 2525725,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 57,
+   "lib": "viewUnified2.so",
+   "label": "VS_D0",
+   "old_slot": 10434044,
+   "new_slot": 10462148,
+   "old_real": 2511965,
+   "new_real": 2525833,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 58,
+   "lib": "viewUnified2.so",
+   "label": "VS_EV",
+   "old_slot": 10434288,
+   "new_slot": 10462400,
+   "old_real": 2571553,
+   "new_real": 2585593,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 60,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_D1",
+   "old_slot": 10423816,
+   "new_slot": 10426376,
+   "old_real": 2364069,
+   "new_real": 1595689,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 61,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_D0",
+   "old_slot": 10423820,
+   "new_slot": 10426380,
+   "old_real": 2364157,
+   "new_real": 1595777,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 62,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_OPEN",
+   "old_slot": 10423996,
+   "new_slot": 10426564,
+   "old_real": 2411709,
+   "new_real": 1643757,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xd4 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 63,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_CLOSE",
+   "old_slot": 10424000,
+   "new_slot": 10426568,
+   "old_real": 2411871,
+   "new_real": 1643919,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xd8 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 64,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_EXIT",
+   "old_slot": 10424016,
+   "new_slot": 10426584,
+   "old_real": 2413609,
+   "new_real": 1645657,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xe8 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 65,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_EV",
+   "old_slot": 10424064,
+   "new_slot": 10426632,
+   "old_real": 2418361,
+   "new_real": 1650409,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 66,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_ACT",
+   "old_slot": 10424076,
+   "new_slot": 10426644,
+   "old_real": 2427929,
+   "new_real": 1660497,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x124 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 68,
+   "lib": "viewUnified7.so",
+   "label": "WB_D1",
+   "old_slot": 469336,
+   "new_slot": 469712,
+   "old_real": 354569,
+   "new_real": 354865,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 69,
+   "lib": "viewUnified7.so",
+   "label": "WB_D0",
+   "old_slot": 469340,
+   "new_slot": 469716,
+   "old_real": 354641,
+   "new_real": 354937,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 70,
+   "lib": "viewUnified7.so",
+   "label": "WB_EV",
+   "old_slot": 469584,
+   "new_slot": 469968,
+   "old_real": 368773,
+   "new_real": 369069,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 72,
+   "lib": "libmpr.so",
+   "label": "FEACORE_SENDCB",
+   "old_slot": 10949164,
+   "new_slot": 10876636,
+   "old_real": 5483001,
+   "new_real": 5419201,
+   "verdict": "STRUCT_OK",
+   "evidence": "mpr FeaCore slot+0x1c sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 83,
+   "lib": "libObj.so",
+   "label": "GOT_TEXT_SETSTR",
+   "old": 20576068,
+   "new": 20649192,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN2ux6gfxeng10TextSprite9setStringEj"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 84,
+   "lib": "libObj.so",
+   "label": "GOT_PLAY_SINGLE",
+   "old": 20579608,
+   "new": 20652748,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN5MprIf15PlayStillSingleEmN3MPR7EntryIdEmPNS_13PlayStillCtrlEPNS0_10BufferAreaEbPNS0_14RawDevelopInfoE"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 85,
+   "lib": "libObj.so",
+   "label": "GOT_OBJMSG_GETID",
+   "old": 20581712,
+   "new": 20654864,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK3MWF6ObjMsg12GetMessageIdEv"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 86,
+   "lib": "libObj.so",
+   "label": "GOT_OBJMSG_GETPRM",
+   "old": 20578656,
+   "new": 20651792,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK3MWF6ObjMsg8GetParamEjNS_5Param4TypeE"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 87,
+   "lib": "libObj.so",
+   "label": "GOT_BACKUP_READ",
+   "old": 20581840,
+   "new": 20654996,
+   "verdict": "FIX",
+   "evidence": "GOT Backup_read"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 88,
+   "lib": "libObj.so",
+   "label": "GOT_GET_RESID",
+   "old": 20574792,
+   "new": 20647904,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK5libra9RecordPtr8getResIDEv"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 89,
+   "lib": "libObj.so",
+   "label": "GOT_REC_DTOR",
+   "old": 20574628,
+   "new": 20647740,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN5libra9RecordPtrD1Ev"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 90,
+   "lib": "libObj.so",
+   "label": "INFRATP_PTR",
+   "old": 21360908,
+   "new": 21435600,
+   "verdict": "FIX",
+   "evidence": "from define LIBOBJ_INFRATP_PTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 91,
+   "lib": "libObj.so",
+   "label": "INFRAINPUT_PTR",
+   "old": 21360952,
+   "new": 21435644,
+   "verdict": "FIX",
+   "evidence": "from define LIBOBJ_INFRAINPUT_PTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 92,
+   "lib": "viewUnified2.so",
+   "label": "VPTR_VIEW_SETTING",
+   "old": 10434008,
+   "new": 10462112,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU2_VIEW_SETTING_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 93,
+   "lib": "viewUnified2.so",
+   "label": "VPTR_PROC_MGR",
+   "old": 10449416,
+   "new": 10477144,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU2_PROC_MGR_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 94,
+   "lib": "viewUnified2.so",
+   "label": "POPUP_OPEN_GOT",
+   "old": 10892404,
+   "new": 10919448,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN17PAS_MenuListPopup13openMenuPopupERNS_8OpenInfoEP18CmnViewSettingNode"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 95,
+   "lib": "viewUnified7.so",
+   "label": "VPTR_WB",
+   "old": 469304,
+   "new": 469680,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU7_VIEW_WB_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage1.c",
+   "line": 96,
+   "lib": "libmpr.so",
+   "label": "VPTR_FEACORE",
+   "old": 10949136,
+   "new": 10876608,
+   "verdict": "STRUCT_OK",
+   "evidence": "vtable slot FeaCore"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 54,
+   "lib": "libObj.so",
+   "label": "RECCNT_PARSE",
+   "old_slot": 20489848,
+   "new_slot": 20562968,
+   "old_real": 9257125,
+   "new_real": 9339069,
+   "verdict": "STRUCT_OK",
+   "evidence": "libObj.so ObjCntMgr slot+0x158 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 55,
+   "lib": "libObj.so",
+   "label": "SYSSND_STOP",
+   "old_slot": 20333656,
+   "new_slot": 20436176,
+   "old_real": 2764325,
+   "new_real": 3206797,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_STOP_SLOT=0x137d4d0, LIBOBJ_SYSSND_STOP_REAL=0x30ee8d"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 56,
+   "lib": "libObj.so",
+   "label": "SYSSND_RESUME",
+   "old_slot": 20333688,
+   "new_slot": 20436208,
+   "old_real": 2764041,
+   "new_real": 3206513,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_RESUME_SLOT=0x137d4f0, LIBOBJ_SYSSND_RESUME_REAL=0x30ed71"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 57,
+   "lib": "libObj.so",
+   "label": "SYSSND_SUSPEND",
+   "old_slot": 20333692,
+   "new_slot": 20436212,
+   "old_real": 2763609,
+   "new_real": 3206081,
+   "verdict": "STRUCT_OK",
+   "evidence": "Recovered from full-port audit: upstream self-check row still held R4 literals; slot/real values resolved through STRUCT_OK entries LIBOBJ_SYSSND_SUSPEND_SLOT=0x137d4f4, LIBOBJ_SYSSND_SUSPEND_REAL=0x30ebc1"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 59,
+   "lib": "viewUnified2.so",
+   "label": "MLT_UPDATE",
+   "old_slot": 10795228,
+   "new_slot": 10823196,
+   "old_real": 7177609,
+   "new_real": 7220665,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 60,
+   "lib": "viewUnified2.so",
+   "label": "MLT_NAV",
+   "old_slot": 10795232,
+   "new_slot": 10823200,
+   "old_real": 7174611,
+   "new_real": 7217667,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 61,
+   "lib": "viewUnified2.so",
+   "label": "MLT_CAT",
+   "old_slot": 10795236,
+   "new_slot": 10823204,
+   "old_real": 7174539,
+   "new_real": 7217595,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListTab slot+0x1b4 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 63,
+   "lib": "viewUnified2.so",
+   "label": "CAT_UPD",
+   "old_slot": 10864412,
+   "new_slot": 10892380,
+   "old_real": 7607157,
+   "new_real": 7650245,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 64,
+   "lib": "viewUnified2.so",
+   "label": "CAT_NAV",
+   "old_slot": 10864416,
+   "new_slot": 10892384,
+   "old_real": 7604521,
+   "new_real": 7647609,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListCategorizedItem slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 65,
+   "lib": "viewUnified2.so",
+   "label": "GRP_UPD",
+   "old_slot": 10808596,
+   "new_slot": 10836564,
+   "old_real": 7263513,
+   "new_real": 7306569,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem slot+0x1ac sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 66,
+   "lib": "viewUnified2.so",
+   "label": "GRP_NAV",
+   "old_slot": 10808600,
+   "new_slot": 10836568,
+   "old_real": 7262957,
+   "new_real": 7306013,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 PAS_MenuListGroupedItem slot+0x1b0 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 68,
+   "lib": "viewUnified2.so",
+   "label": "VS_D1",
+   "old_slot": 10434040,
+   "new_slot": 10462144,
+   "old_real": 2511857,
+   "new_real": 2525725,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 69,
+   "lib": "viewUnified2.so",
+   "label": "VS_D0",
+   "old_slot": 10434044,
+   "new_slot": 10462148,
+   "old_real": 2511965,
+   "new_real": 2525833,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 70,
+   "lib": "viewUnified2.so",
+   "label": "VS_EV",
+   "old_slot": 10434288,
+   "new_slot": 10462400,
+   "old_real": 2571553,
+   "new_real": 2585593,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSettingMenu slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 72,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_D1",
+   "old_slot": 10423816,
+   "new_slot": 10426376,
+   "old_real": 2364069,
+   "new_real": 1595689,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 73,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_D0",
+   "old_slot": 10423820,
+   "new_slot": 10426380,
+   "old_real": 2364157,
+   "new_real": 1595777,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 74,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_OPEN",
+   "old_slot": 10423996,
+   "new_slot": 10426564,
+   "old_real": 2411709,
+   "new_real": 1643757,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xd4 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 75,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_CLOSE",
+   "old_slot": 10424000,
+   "new_slot": 10426568,
+   "old_real": 2411871,
+   "new_real": 1643919,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xd8 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 76,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_EXIT",
+   "old_slot": 10424016,
+   "new_slot": 10426584,
+   "old_real": 2413609,
+   "new_real": 1645657,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0xe8 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 77,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_EV",
+   "old_slot": 10424064,
+   "new_slot": 10426632,
+   "old_real": 2418361,
+   "new_real": 1650409,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 78,
+   "lib": "viewUnified2.so",
+   "label": "VSPB_ACT",
+   "old_slot": 10424076,
+   "new_slot": 10426644,
+   "old_real": 2427929,
+   "new_real": 1660497,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu2 ViewSinglePb slot+0x124 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 80,
+   "lib": "viewUnified7.so",
+   "label": "WB_D1",
+   "old_slot": 469336,
+   "new_slot": 469712,
+   "old_real": 354569,
+   "new_real": 354865,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x20 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 81,
+   "lib": "viewUnified7.so",
+   "label": "WB_D0",
+   "old_slot": 469340,
+   "new_slot": 469716,
+   "old_real": 354641,
+   "new_real": 354937,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x24 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 82,
+   "lib": "viewUnified7.so",
+   "label": "WB_EV",
+   "old_slot": 469584,
+   "new_slot": 469968,
+   "old_real": 368773,
+   "new_real": 369069,
+   "verdict": "STRUCT_OK",
+   "evidence": "vu7 ViewWhiteBalance slot+0x118 sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 84,
+   "lib": "libmpr.so",
+   "label": "FEACORE_SENDCB",
+   "old_slot": 10949164,
+   "new_slot": 10876636,
+   "old_real": 5483001,
+   "new_real": 5419201,
+   "verdict": "STRUCT_OK",
+   "evidence": "mpr FeaCore slot+0x1c sim=1.000"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 95,
+   "lib": "libObj.so",
+   "label": "GOT_TEXT_SETSTR",
+   "old": 20576068,
+   "new": 20649192,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN2ux6gfxeng10TextSprite9setStringEj"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 96,
+   "lib": "libObj.so",
+   "label": "GOT_PLAY_SINGLE",
+   "old": 20579608,
+   "new": 20652748,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN5MprIf15PlayStillSingleEmN3MPR7EntryIdEmPNS_13PlayStillCtrlEPNS0_10BufferAreaEbPNS0_14RawDevelopInfoE"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 97,
+   "lib": "libObj.so",
+   "label": "GOT_OBJMSG_GETID",
+   "old": 20581712,
+   "new": 20654864,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK3MWF6ObjMsg12GetMessageIdEv"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 98,
+   "lib": "libObj.so",
+   "label": "GOT_OBJMSG_GETPRM",
+   "old": 20578656,
+   "new": 20651792,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK3MWF6ObjMsg8GetParamEjNS_5Param4TypeE"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 99,
+   "lib": "libObj.so",
+   "label": "GOT_BACKUP_READ",
+   "old": 20581840,
+   "new": 20654996,
+   "verdict": "FIX",
+   "evidence": "GOT Backup_read"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 100,
+   "lib": "libObj.so",
+   "label": "GOT_GET_RESID",
+   "old": 20574792,
+   "new": 20647904,
+   "verdict": "FIX",
+   "evidence": "GOT _ZNK5libra9RecordPtr8getResIDEv"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 101,
+   "lib": "libObj.so",
+   "label": "GOT_REC_DTOR",
+   "old": 20574628,
+   "new": 20647740,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN5libra9RecordPtrD1Ev"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 102,
+   "lib": "libObj.so",
+   "label": "INFRATP_PTR",
+   "old": 21360908,
+   "new": 21435600,
+   "verdict": "FIX",
+   "evidence": "from define LIBOBJ_INFRATP_PTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 103,
+   "lib": "libObj.so",
+   "label": "INFRAINPUT_PTR",
+   "old": 21360952,
+   "new": 21435644,
+   "verdict": "FIX",
+   "evidence": "from define LIBOBJ_INFRAINPUT_PTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 104,
+   "lib": "viewUnified2.so",
+   "label": "VPTR_VIEW_SETTING",
+   "old": 10434008,
+   "new": 10462112,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU2_VIEW_SETTING_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 105,
+   "lib": "viewUnified2.so",
+   "label": "VPTR_PROC_MGR",
+   "old": 10449416,
+   "new": 10477144,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU2_PROC_MGR_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 106,
+   "lib": "viewUnified2.so",
+   "label": "POPUP_OPEN_GOT",
+   "old": 10892404,
+   "new": 10919448,
+   "verdict": "FIX",
+   "evidence": "GOT _ZN17PAS_MenuListPopup13openMenuPopupERNS_8OpenInfoEP18CmnViewSettingNode"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 107,
+   "lib": "viewUnified7.so",
+   "label": "VPTR_WB",
+   "old": 469304,
+   "new": 469680,
+   "verdict": "STRUCT_OK",
+   "evidence": "from define VU7_VIEW_WB_VPTR"
+  },
+  {
+   "file": "src/entries/a7r4_stage2.c",
+   "line": 108,
+   "lib": "libmpr.so",
+   "label": "VPTR_FEACORE",
+   "old": 10949136,
+   "new": 10876608,
+   "verdict": "STRUCT_OK",
+   "evidence": "vtable slot FeaCore"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2188,
+   "lib": "/viewUnified2.so",
+   "old": 10297344,
+   "new": 10323708,
+   "old_size": 2481608,
+   "new_size": 2482720,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2189,
+   "lib": "/CautionConfig.so",
+   "old": 14503936,
+   "new": 14503936,
+   "old_size": 2288756,
+   "new_size": 2288916,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2190,
+   "lib": "/viewUnified4.so",
+   "old": 2994176,
+   "new": 3010560,
+   "old_size": 204376,
+   "new_size": 206252,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2191,
+   "lib": "/viewUnified3.so",
+   "old": 856172,
+   "new": 857272,
+   "old_size": 57212,
+   "new_size": 57484,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2192,
+   "lib": "/viewUnified7.so",
+   "old": 454464,
+   "new": 454760,
+   "old_size": 135276,
+   "new_size": 135364,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2193,
+   "lib": "/viewUnified6.so",
+   "old": 532564,
+   "new": 562364,
+   "old_size": 61776,
+   "new_size": 63412,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  },
+  {
+   "file": "src/modules/a7r3_native_tab7.c",
+   "line": 2194,
+   "lib": "/viewUnified8.so",
+   "old": 286720,
+   "new": 286720,
+   "old_size": 19152,
+   "new_size": 19260,
+   "verdict": "FIX",
+   "evidence": "RW PT_LOAD vaddr/memsz from R4A ELF"
+  }
+ ],
+ "base_offsets_sha256": "436ef36d7559cd2dd6fe40243f70f07291715c83307dcf7bddff76130e8f18c4",
+ "full_port_evidence": {
+  "COORD_VA": {
+   "va": "0x63dedafc",
+   "bytes": "23f506fa2846214600f0bdfb"
+  },
+  "GRID_VA": {
+   "va": "0x63df1654",
+   "bytes": "38b50c46054650b101f19901"
+  },
+  "PGAMMA_VA": {
+   "va": "0x63e1d36a",
+   "bytes": "21464ff4c072c7f8240407f51f70"
+  },
+  "GAMMA_SITE_VA": {
+   "va": "0x63e2ac4c",
+   "bytes": "0bf6a2ba"
+  },
+  "GAMMA_CAVE_VA": {
+   "va": "0x639c00d0",
+   "bytes": "000000000000000000000000"
+  },
+  "structure": {
+   "coord": "0x63dedafc: bl 0x63b10f0c; mov r0,r5; mov r1,r4; bl 0x63dee282",
+   "gamma_site": "0x63e2ac4c: b.w 0x63c36194 (inner gamma_apply R4A)",
+   "gamma_cave": "0x639c00d0: 16-byte zero gap between b.w at 0x639c00cc and prologue at 0x639c00e0"
+  },
+  "viewStlrec": {
+   "bytes": 33852,
+   "sha256": "a62041d8f252b40d0a1576be3947e160b145942f1ad3db2bc3571ff4f306b9c2",
+   "r4_equal": true,
+   "path": "/share/app/viewStlrec.uxc"
+  },
+  "libObj_display_table": {
+   "r4_offset": "0x13b3d38",
+   "r4a_offset": "0x13c5bd0",
+   "span": 360,
+   "equal": true
+  },
+  "inline_supplement": {
+   "rows_added": 6,
+   "total_inline_rows": 85,
+   "files": [
+    "src/entries/a7r4_stage1.c",
+    "src/entries/a7r4_stage2.c"
+   ],
+   "reason": "prior 79-row inline table omitted the 3 SYSSND self-check rows in each stage (36/39 rows)"
+  }
+ }
+}
