@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import os
 import re
 import struct
 import sys
@@ -33,6 +34,21 @@ for _anc in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents)
 for _dep_dir in reversed(_REPO_VENDOR_DIRS):
     if str(_dep_dir) not in sys.path:
         sys.path.insert(0, str(_dep_dir))
+
+# Windows: if the pip-installed libusb-package is present, expose its bundled
+# libusb-1.0.dll to PyUSB's default backend lookup (ctypes/WinDLL).
+if sys.platform == "win32":
+    try:
+        import libusb_package  # type: ignore
+        _libusb_path = libusb_package.get_library_path()
+        if _libusb_path is not None:
+            _libusb_dir = str(Path(_libusb_path).parent)
+            if _libusb_dir not in os.environ.get("PATH", "").split(os.pathsep):
+                os.environ["PATH"] = _libusb_dir + os.pathsep + os.environ.get("PATH", "")
+            if hasattr(os, "add_dll_directory"):
+                os.add_dll_directory(_libusb_dir)
+    except Exception:
+        pass
 
 try:
     from env_config import load_local_env  # type: ignore
